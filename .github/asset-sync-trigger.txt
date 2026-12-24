@@ -1,1 +1,1 @@
-Permanent-only Clash of Clans asset sync; 12 squads, canonical English names, mode-specific IDs and supplementary icon checks. Requested 2026-12-24.
+Restore all permanent Builder Base troop icons and portraits with canonical English names, while excluding seasonal Home Village troops. 2026-12-24 validation.
