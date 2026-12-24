@@ -36,5 +36,7 @@ jobs:
           git add -A originals web manifest.json
           if ! git diff --staged --quiet; then
             git commit -m "Sync CoC game icons and optimized WebP variants"
-            git push
+            git fetch origin main
+            git rebase origin/main
+            git push origin HEAD:main
           fi
