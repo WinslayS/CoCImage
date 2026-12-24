@@ -142,7 +142,7 @@ def convert(entry: dict) -> dict:
     else:
         name_en = str(upstream_name or name_slug.replace("_", " ")).strip()
         kind = "hall" if category in {"town_halls", "builder_halls", "capital_halls"} else "image"
-    level_match = re.search(r"(?:hall_)(\\d+)(?:_|$)", name_slug)
+    level_match = re.search(r"(?:hall_)(\d+)(?:_|$)", name_slug)
     return {
         "id": f"{category}/{name_slug}",
         "slug": name_slug,
