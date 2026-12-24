@@ -76,14 +76,14 @@ revive_spell skeleton_spell totem_spell
 """.split())
 
 
-def get_bytes(url: str) -> bytes:
+def get_bytes(url: str, max_attempts: int = 4) -> bytes:
     request = Request(url, headers={"User-Agent": "CoCImage-fan-asset-sync", "Accept": "application/octet-stream"})
-    for attempt in range(4):
+    for attempt in range(max_attempts):
         try:
             with urlopen(request, timeout=35) as response:
                 return response.read()
         except (HTTPError, URLError, TimeoutError) as exc:
-            if attempt == 3:
+            if attempt == max_attempts - 1:
                 raise RuntimeError(f"Download failed: {url}") from exc
             time.sleep(1.5 * (attempt + 1))
     raise RuntimeError(url)
@@ -186,7 +186,7 @@ def convert(entry: dict) -> dict:
     destination = asset_location(entry)
     original = ROOT / "originals" / destination
     web_base = ROOT / "web" / destination.with_suffix("")
-    raw = get_bytes(entry.get("source_url", SOURCE_RAW + entry["path"]))
+    raw = get_bytes(entry.get("source_url", SOURCE_RAW + entry["path"]), max_attempts=1 if entry.get("source_url") else 4)
     if entry.get("expected_sha256") and hashlib.sha256(raw).hexdigest() != entry["expected_sha256"]:
         raise RuntimeError(f"Image checksum mismatch: {entry['path']}")
     original.parent.mkdir(parents=True, exist_ok=True)
