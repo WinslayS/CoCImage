@@ -186,7 +186,7 @@ def main() -> None:
             except Exception as error:
                 failures.append({"path": path, "error": str(error)})
                 print(f"FAILED {path}: {error}", flush=True)
-    files.sort(key=lambda f: f["path"])
+    files.sort(key=lambda f: f["id"])
     manifest = {
         "description": "Clash of Clans fan-content image library",
         "naming_convention": "English lowercase snake_case with stable category/id and source_path",
