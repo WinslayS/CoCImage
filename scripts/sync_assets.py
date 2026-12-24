@@ -48,8 +48,15 @@ def include(path: str) -> bool:
         return True
     if cat == "skins" or cat == "sceneries":
         return file == "icon.webp"
+    # For base progression only the primary halls matter: no defenses,
+    # traps, resource buildings, or district halls.
     if cat == "buildings":
-        return file == "level_1.webp"
+        return (
+            path.startswith("assets/buildings/home-village/town_hall/")
+            or path.startswith("assets/buildings/builder-base/builder_hall/")
+        )
+    if cat == "capital-base":
+        return path.startswith("assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_")
     return False
 
 
