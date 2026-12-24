@@ -4,6 +4,9 @@ name: Sync Clash of Clans game assets
 # Avoid repeated mail notifications from every script edit.
 on:
   workflow_dispatch:
+  push:
+    paths:
+      - ".github/asset-sync-trigger.txt"
 
 permissions:
   contents: write
