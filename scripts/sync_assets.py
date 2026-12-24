@@ -7,6 +7,8 @@ import hashlib
 import io
 import json
 import os
+import re
+import unicodedata
 from pathlib import Path
 import time
 from urllib.request import Request, urlopen
@@ -60,10 +62,38 @@ def include(path: str) -> bool:
     return False
 
 
+def slug(text: str) -> str:
+    # English ASCII, lowercase, stable in URLs, imports, and filenames.
+    normalized = unicodedata.normalize("NFKD", text).encode("ascii", "ignore").decode("ascii")
+    return re.sub(r"_+", "_", re.sub(r"[^a-z0-9]+", "_", normalized.lower())).strip("_")
+
+
+def asset_location(entry: dict) -> Path:
+    source = Path(entry["path"][len("assets/"):])
+    category = source.parts[0]
+    if category == "buildings":
+        if source.parts[1:3] == ("home-village", "town_hall"):
+            target_cat, hall = "town_halls", "town_hall"
+        elif source.parts[1:3] == ("builder-base", "builder_hall"):
+            target_cat, hall = "builder_halls", "builder_hall"
+        else:
+            raise ValueError("Unexpected non-hall building: " + entry["path"])
+        return Path(target_cat) / f"{hall}_{slug(source.stem.removeprefix('level_'))}{source.suffix.lower()}"
+    if category == "capital-base":
+        if not source.stem.startswith("Building_CC_Capital_Hall_level_"):
+            raise ValueError("Unexpected non-capital-hall: " + entry["path"])
+        level = source.stem.removeprefix("Building_CC_Capital_Hall_level_")
+        return Path("capital_halls") / f"capital_hall_{slug(level)}{source.suffix.lower()}"
+    # Preserve troop / hero / pet type as part of the filename instead of 100s of icon.webp files.
+    base = "_".join(source.with_suffix("").parts[1:])
+    return Path(category) / f"{slug(base)}{source.suffix.lower()}"
+
+
 def convert(entry: dict) -> dict:
     rel = entry["path"][len("assets/"):]
-    original = ROOT / "originals" / rel
-    web_base = ROOT / "web" / Path(rel).with_suffix("")
+    destination = asset_location(entry)
+    original = ROOT / "originals" / destination
+    web_base = ROOT / "web" / destination.with_suffix("")
     raw = get_bytes(SOURCE_RAW + entry["path"])
     original.parent.mkdir(parents=True, exist_ok=True)
     original.write_bytes(raw)
@@ -90,8 +120,38 @@ def convert(entry: dict) -> dict:
             default.write_bytes((ROOT / variants[pick]).read_bytes())
         else:
             image.save(default, "WEBP", quality=82, method=6, exact=True)
+    # Migrate previously imported original paths only AFTER replacement is created.
+    legacy_original = ROOT / "originals" / rel
+    legacy_base = ROOT / "web" / Path(rel).with_suffix("")
+    if legacy_original != original:
+        legacy_original.unlink(missing_ok=True)
+    legacy_web = legacy_base.parent / (legacy_base.name + ".webp")
+    if legacy_web != default:
+        legacy_web.unlink(missing_ok=True)
+        for obsolete in legacy_base.parent.glob(legacy_base.name + "-*.webp"):
+            obsolete.unlink(missing_ok=True)
+
+    source_parts = Path(rel).parts
+    category = destination.parts[0]
+    name_slug = destination.stem
+    # The original English label is retained from upstream when provided; the slug is our stable key.
+    upstream_name = entry.get("display_name")
+    if source_parts[-1] in {"icon.webp", "portrait.webp"}:
+        name_en = source_parts[-2].replace("_", " ").replace("-", " ").title()
+        kind = Path(source_parts[-1]).stem
+    else:
+        name_en = str(upstream_name or name_slug.replace("_", " ")).strip()
+        kind = "hall" if category in {"town_halls", "builder_halls", "capital_halls"} else "image"
+    level_match = re.search(r"(?:hall_)(\\d+)(?:_|$)", name_slug)
     return {
-        "path": rel,
+        "id": f"{category}/{name_slug}",
+        "slug": name_slug,
+        "category": category,
+        "name_en": name_en,
+        "kind": kind,
+        "level": int(level_match.group(1)) if level_match and kind == "hall" else None,
+        "source_path": entry["path"],
+        "source_display_name": upstream_name,
         "original": str(original.relative_to(ROOT)),
         "web": str(default.relative_to(ROOT)),
         "variants": variants,
@@ -104,10 +164,16 @@ def convert(entry: dict) -> dict:
 
 def main() -> None:
     upstream_manifest = json.loads(get_bytes(SOURCE_TREE))
-    entries = [{"type": "blob", "path": "assets/" + item["path"]}
+    entries = [{"type": "blob", "path": "assets/" + item["path"], "display_name": item.get("display_name")}
                for group in upstream_manifest["assets"].values()
                for item in group if include("assets/" + item["path"])]
     entries.sort(key=lambda item: item["path"])
+    seen_paths = {}
+    for item in entries:
+        dest = str(asset_location(item)).lower()
+        if dest in seen_paths:
+            raise RuntimeError(f"Destination collision: {seen_paths[dest]} and {item['path']} -> {dest}")
+        seen_paths[dest] = item["path"]
     print(f"Syncing {len(entries)} upstream assets", flush=True)
     files, failures = [], []
     with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
@@ -122,6 +188,7 @@ def main() -> None:
     files.sort(key=lambda f: f["path"])
     manifest = {
         "description": "Clash of Clans fan-content image library",
+        "naming_convention": "English lowercase snake_case with stable category/id and source_path",
         "source_repository": f"https://github.com/{SOURCE_REPO}",
         "source_manifest_version": upstream_manifest.get("version"),
         "copyright": "Clash of Clans game imagery © Supercell",
