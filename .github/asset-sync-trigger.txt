@@ -1,0 +1,1 @@
+Initial verified import of Clash of Clans assets using current scripts/sync_assets.py.
