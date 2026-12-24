@@ -58,7 +58,16 @@ def include(path: str) -> bool:
             or path.startswith("assets/buildings/builder-base/builder_hall/")
         )
     if cat == "capital-base":
-        return path.startswith("assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_")
+        return (
+            path.startswith("assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_")
+            or path.startswith("assets/capital-base/troop-pics/")
+            or path.startswith("assets/capital-base/spell-pics/")
+        )
+    if cat == "leagues":
+        return parts[2] in {"builder-base", "capital-leagues", "cwl", "league-tier"}
+    if cat == "icons":
+        # Battle, stars, shields, war, raid, trophies, rank and related UI symbols.
+        return file.startswith(("Icon_HV_", "Icon_BB_", "Icon_CC_", "Icon_DC_"))
     return False
 
 
@@ -80,10 +89,35 @@ def asset_location(entry: dict) -> Path:
             raise ValueError("Unexpected non-hall building: " + entry["path"])
         return Path(target_cat) / f"{hall}_{slug(source.stem.removeprefix('level_'))}{source.suffix.lower()}"
     if category == "capital-base":
-        if not source.stem.startswith("Building_CC_Capital_Hall_level_"):
-            raise ValueError("Unexpected non-capital-hall: " + entry["path"])
-        level = source.stem.removeprefix("Building_CC_Capital_Hall_level_")
-        return Path("capital_halls") / f"capital_hall_{slug(level)}{source.suffix.lower()}"
+        if source.parts[1] == "capital-hall-pics":
+            if not source.stem.startswith("Building_CC_Capital_Hall_level_"):
+                raise ValueError("Unexpected non-capital-hall: " + entry["path"])
+            level = source.stem.removeprefix("Building_CC_Capital_Hall_level_")
+            return Path("capital_halls") / f"capital_hall_{slug(level)}{source.suffix.lower()}"
+        if source.parts[1] in {"troop-pics", "spell-pics"}:
+            subcategory = "troops" if source.parts[1] == "troop-pics" else "spells"
+            prefix = "Icon_CC_Troop_" if subcategory == "troops" else "Icon_CC_Spell_"
+            if subcategory == "troops":
+                clean = source.stem.removeprefix("Icon_CC_Mega_Troop_").removeprefix(prefix)
+            else:
+                clean = source.stem.removeprefix(prefix)
+            return Path("clan_capital") / subcategory / f"{slug(clean)}_icon{source.suffix.lower()}"
+        raise ValueError("Unsupported Capital asset: " + entry["path"])
+    if category == "leagues":
+        return Path("leagues") / source.parts[1] / f"{slug(source.stem)}{source.suffix.lower()}"
+    if category == "icons":
+        return Path("battle_ui") / f"{slug(source.stem)}{source.suffix.lower()}"
+    # Clearly identifiable Builder Base-exclusive troops are kept in their own namespace.
+    # Shared names such as Baby Dragon need a validated separate source before being duplicated.
+    builder_only = {
+        "raged_barbarian", "sneaky_archer", "boxer_giant", "beta_minion",
+        "bomber", "cannon_cart", "night_witch", "drop_ship",
+        "power_pekka", "hog_glider", "electrofire_wizard",
+    }
+    if category == "troops" and source.parts[1] in builder_only:
+        return Path("builder_base") / "troops" / f"{slug(source.parts[1])}_{slug(source.stem)}{source.suffix.lower()}"
+    if category == "heroes" and source.parts[1] in {"battle_machine", "battle_copter"}:
+        return Path("builder_base") / "heroes" / f"{slug(source.parts[1])}_{slug(source.stem)}{source.suffix.lower()}"
     # Preserve troop / hero / pet type as part of the filename instead of 100s of icon.webp files.
     base = "_".join(source.with_suffix("").parts[1:])
     return Path(category) / f"{slug(base)}{source.suffix.lower()}"
@@ -143,6 +177,8 @@ def convert(entry: dict) -> dict:
     else:
         name_en = str(upstream_name or name_slug.replace("_", " ")).strip()
         kind = "hall" if category in {"town_halls", "builder_halls", "capital_halls"} else "image"
+        if category == "clan_capital":
+            kind = destination.parent.name.rstrip("s") + "_icon"
     level_match = re.search(r"(?:hall_)(\d+)(?:_|$)", name_slug)
     return {
         "id": f"{category}/{name_slug}",
