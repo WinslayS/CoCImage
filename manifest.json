@@ -4,7 +4,7 @@
   "source_repository": "https://github.com/ClashKingInc/ClashKingAssets",
   "source_manifest_version": 2,
   "copyright": "Clash of Clans game imagery © Supercell",
-  "asset_count": 925,
+  "asset_count": 947,
   "failed_count": 0,
   "files": [
     {
@@ -883,6 +883,524 @@
       "bytes": 74898,
       "sha256": "71d5ca93d9bb4cd424da3073373ba7860b4699615e4ad197b7c65683f7494aa4",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/battle_machine/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/beta_minion_icon",
+      "slug": "beta_minion_icon",
+      "category": "builder_base",
+      "name_en": "Beta Minion",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/beta_minion/icon.webp",
+      "source_display_name": "beta minion",
+      "original": "originals/builder_base/troops/beta_minion_icon.webp",
+      "web": "web/builder_base/troops/beta_minion_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/beta_minion_icon-64.webp",
+        "128": "web/builder_base/troops/beta_minion_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        170
+      ],
+      "bytes": 10824,
+      "sha256": "539f9fbfe8ee297984511922c81692531a0a6d05a1ba8a46e645ad5a7a399ad0",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/beta_minion/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/beta_minion_portrait",
+      "slug": "beta_minion_portrait",
+      "category": "builder_base",
+      "name_en": "Beta Minion",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/beta_minion/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/beta_minion_portrait.webp",
+      "web": "web/builder_base/troops/beta_minion_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/beta_minion_portrait-64.webp",
+        "128": "web/builder_base/troops/beta_minion_portrait-128.webp",
+        "256": "web/builder_base/troops/beta_minion_portrait-256.webp"
+      },
+      "dimensions": [
+        482,
+        325
+      ],
+      "bytes": 45294,
+      "sha256": "8cde6643b24051c329aa2a0925c911f25a5d58aeeea4ac6d6e1e4a5ebd4b981e",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/beta_minion/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/bomber_icon",
+      "slug": "bomber_icon",
+      "category": "builder_base",
+      "name_en": "Bomber",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/bomber/icon.webp",
+      "source_display_name": "bomber",
+      "original": "originals/builder_base/troops/bomber_icon.webp",
+      "web": "web/builder_base/troops/bomber_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/bomber_icon-64.webp",
+        "128": "web/builder_base/troops/bomber_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        172
+      ],
+      "bytes": 11908,
+      "sha256": "91d7b255d70d2c045c8530c402a5f44228bb385bdee46618c898214add27cdba",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/bomber/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/bomber_portrait",
+      "slug": "bomber_portrait",
+      "category": "builder_base",
+      "name_en": "Bomber",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/bomber/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/bomber_portrait.webp",
+      "web": "web/builder_base/troops/bomber_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/bomber_portrait-64.webp",
+        "128": "web/builder_base/troops/bomber_portrait-128.webp",
+        "256": "web/builder_base/troops/bomber_portrait-256.webp"
+      },
+      "dimensions": [
+        317,
+        413
+      ],
+      "bytes": 39136,
+      "sha256": "164c1693246bead53f9e107567d14707d911a038d0a683094b24a33070b6177a",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/bomber/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/boxer_giant_icon",
+      "slug": "boxer_giant_icon",
+      "category": "builder_base",
+      "name_en": "Boxer Giant",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/boxer_giant/icon.webp",
+      "source_display_name": "boxer giant",
+      "original": "originals/builder_base/troops/boxer_giant_icon.webp",
+      "web": "web/builder_base/troops/boxer_giant_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/boxer_giant_icon-64.webp",
+        "128": "web/builder_base/troops/boxer_giant_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        172
+      ],
+      "bytes": 9374,
+      "sha256": "02920c621f38ecc9d3121a5324c4325527558e6439d8fcd2d42e10a901806a6c",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/boxer_giant/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/boxer_giant_portrait",
+      "slug": "boxer_giant_portrait",
+      "category": "builder_base",
+      "name_en": "Boxer Giant",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/boxer_giant/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/boxer_giant_portrait.webp",
+      "web": "web/builder_base/troops/boxer_giant_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/boxer_giant_portrait-64.webp",
+        "128": "web/builder_base/troops/boxer_giant_portrait-128.webp",
+        "256": "web/builder_base/troops/boxer_giant_portrait-256.webp"
+      },
+      "dimensions": [
+        441,
+        490
+      ],
+      "bytes": 38638,
+      "sha256": "9128da87aefdf2d206a64543b1f1d20d336bf32b344301dbeec25451f89aa42c",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/boxer_giant/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/cannon_cart_icon",
+      "slug": "cannon_cart_icon",
+      "category": "builder_base",
+      "name_en": "Cannon Cart",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/cannon_cart/icon.webp",
+      "source_display_name": "cannon cart",
+      "original": "originals/builder_base/troops/cannon_cart_icon.webp",
+      "web": "web/builder_base/troops/cannon_cart_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/cannon_cart_icon-64.webp",
+        "128": "web/builder_base/troops/cannon_cart_icon-128.webp"
+      },
+      "dimensions": [
+        170,
+        155
+      ],
+      "bytes": 9474,
+      "sha256": "113b68b54ff9654b42286e3ccdde67c59603a4cb8ea0cfe3812554b53286e598",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/cannon_cart/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/cannon_cart_portrait",
+      "slug": "cannon_cart_portrait",
+      "category": "builder_base",
+      "name_en": "Cannon Cart",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/cannon_cart/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/cannon_cart_portrait.webp",
+      "web": "web/builder_base/troops/cannon_cart_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/cannon_cart_portrait-64.webp",
+        "128": "web/builder_base/troops/cannon_cart_portrait-128.webp",
+        "256": "web/builder_base/troops/cannon_cart_portrait-256.webp"
+      },
+      "dimensions": [
+        344,
+        274
+      ],
+      "bytes": 24788,
+      "sha256": "302982f5e2449ca034c8a9ac526db60ca3b896f347c3a9b9d9146c30c736db4d",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/cannon_cart/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/drop_ship_icon",
+      "slug": "drop_ship_icon",
+      "category": "builder_base",
+      "name_en": "Drop Ship",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/drop_ship/icon.webp",
+      "source_display_name": "drop ship",
+      "original": "originals/builder_base/troops/drop_ship_icon.webp",
+      "web": "web/builder_base/troops/drop_ship_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/drop_ship_icon-64.webp",
+        "128": "web/builder_base/troops/drop_ship_icon-128.webp"
+      },
+      "dimensions": [
+        170,
+        169
+      ],
+      "bytes": 17866,
+      "sha256": "7ca965b45211c4a0df470ea00fa0f3653341b860a7dc7ddd924310f04c0d9241",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/drop_ship/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/drop_ship_portrait",
+      "slug": "drop_ship_portrait",
+      "category": "builder_base",
+      "name_en": "Drop Ship",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/drop_ship/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/drop_ship_portrait.webp",
+      "web": "web/builder_base/troops/drop_ship_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/drop_ship_portrait-64.webp",
+        "128": "web/builder_base/troops/drop_ship_portrait-128.webp",
+        "256": "web/builder_base/troops/drop_ship_portrait-256.webp"
+      },
+      "dimensions": [
+        355,
+        409
+      ],
+      "bytes": 43906,
+      "sha256": "f27409108f4c7e5c0e3785efcf065f421f914b5ae0cb3c5ae3ec089892db6a8d",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/drop_ship/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/electrofire_wizard_icon",
+      "slug": "electrofire_wizard_icon",
+      "category": "builder_base",
+      "name_en": "Electrofire Wizard",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/electrofire_wizard/icon.webp",
+      "source_display_name": "electrofire wizard",
+      "original": "originals/builder_base/troops/electrofire_wizard_icon.webp",
+      "web": "web/builder_base/troops/electrofire_wizard_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/electrofire_wizard_icon-64.webp",
+        "128": "web/builder_base/troops/electrofire_wizard_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        170
+      ],
+      "bytes": 12296,
+      "sha256": "0c17fb666092e8a762ab9ba1a635a1b1cf7e83365d7bfc4cb2256e38a4ccb6ba",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/electrofire_wizard/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/electrofire_wizard_portrait",
+      "slug": "electrofire_wizard_portrait",
+      "category": "builder_base",
+      "name_en": "Electrofire Wizard",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/electrofire_wizard/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/electrofire_wizard_portrait.webp",
+      "web": "web/builder_base/troops/electrofire_wizard_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/electrofire_wizard_portrait-64.webp",
+        "128": "web/builder_base/troops/electrofire_wizard_portrait-128.webp",
+        "256": "web/builder_base/troops/electrofire_wizard_portrait-256.webp",
+        "512": "web/builder_base/troops/electrofire_wizard_portrait-512.webp"
+      },
+      "dimensions": [
+        469,
+        548
+      ],
+      "bytes": 63212,
+      "sha256": "3a8351def1d49da5bc1a44cc293f465d5d3c7aceb657ea9b9570a789717c07f8",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/electrofire_wizard/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/hog_glider_icon",
+      "slug": "hog_glider_icon",
+      "category": "builder_base",
+      "name_en": "Hog Glider",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/hog_glider/icon.webp",
+      "source_display_name": "hog glider",
+      "original": "originals/builder_base/troops/hog_glider_icon.webp",
+      "web": "web/builder_base/troops/hog_glider_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/hog_glider_icon-64.webp",
+        "128": "web/builder_base/troops/hog_glider_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        170
+      ],
+      "bytes": 11418,
+      "sha256": "c77a361d06ae0784ae24e99157954a3cb7ffd1e6977b97501241a7945a786ac9",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_glider/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/hog_glider_portrait",
+      "slug": "hog_glider_portrait",
+      "category": "builder_base",
+      "name_en": "Hog Glider",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/hog_glider/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/hog_glider_portrait.webp",
+      "web": "web/builder_base/troops/hog_glider_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/hog_glider_portrait-64.webp",
+        "128": "web/builder_base/troops/hog_glider_portrait-128.webp",
+        "256": "web/builder_base/troops/hog_glider_portrait-256.webp"
+      },
+      "dimensions": [
+        487,
+        257
+      ],
+      "bytes": 33340,
+      "sha256": "e7e15a695201181e86d51f9ff0804cbec520183ca3a9beccd3ff06af2fab2af2",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_glider/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/night_witch_icon",
+      "slug": "night_witch_icon",
+      "category": "builder_base",
+      "name_en": "Night Witch",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/night_witch/icon.webp",
+      "source_display_name": "night witch",
+      "original": "originals/builder_base/troops/night_witch_icon.webp",
+      "web": "web/builder_base/troops/night_witch_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/night_witch_icon-64.webp",
+        "128": "web/builder_base/troops/night_witch_icon-128.webp"
+      },
+      "dimensions": [
+        171,
+        172
+      ],
+      "bytes": 8922,
+      "sha256": "ff9df18b164f658aaa57a8082bfbdbf6f5759942b7596da3f541abf8230daa30",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/night_witch/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/night_witch_portrait",
+      "slug": "night_witch_portrait",
+      "category": "builder_base",
+      "name_en": "Night Witch",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/night_witch/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/night_witch_portrait.webp",
+      "web": "web/builder_base/troops/night_witch_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/night_witch_portrait-64.webp",
+        "128": "web/builder_base/troops/night_witch_portrait-128.webp",
+        "256": "web/builder_base/troops/night_witch_portrait-256.webp"
+      },
+      "dimensions": [
+        411,
+        415
+      ],
+      "bytes": 46020,
+      "sha256": "2f59c845492d5b9fad50dfacd7862defaeee7287a6113fe6f78be476806f9f48",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/night_witch/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/power_pekka_icon",
+      "slug": "power_pekka_icon",
+      "category": "builder_base",
+      "name_en": "Power P.E.K.K.A.",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/power_pekka/icon.webp",
+      "source_display_name": "power pekka",
+      "original": "originals/builder_base/troops/power_pekka_icon.webp",
+      "web": "web/builder_base/troops/power_pekka_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/power_pekka_icon-64.webp",
+        "128": "web/builder_base/troops/power_pekka_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        165
+      ],
+      "bytes": 10980,
+      "sha256": "7494deb208c6472e790f2cf55350df31abc38bfc483a93c370fe9fcdf7654648",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/power_pekka/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/power_pekka_portrait",
+      "slug": "power_pekka_portrait",
+      "category": "builder_base",
+      "name_en": "Power P.E.K.K.A.",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/power_pekka/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/power_pekka_portrait.webp",
+      "web": "web/builder_base/troops/power_pekka_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/power_pekka_portrait-64.webp",
+        "128": "web/builder_base/troops/power_pekka_portrait-128.webp",
+        "256": "web/builder_base/troops/power_pekka_portrait-256.webp"
+      },
+      "dimensions": [
+        484,
+        455
+      ],
+      "bytes": 57244,
+      "sha256": "6aaccf7922f8283fdf195dd3abb5005b17d2b69fe36912aa9504fa09939da944",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/power_pekka/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/raged_barbarian_icon",
+      "slug": "raged_barbarian_icon",
+      "category": "builder_base",
+      "name_en": "Raged Barbarian",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/raged_barbarian/icon.webp",
+      "source_display_name": "raged barbarian",
+      "original": "originals/builder_base/troops/raged_barbarian_icon.webp",
+      "web": "web/builder_base/troops/raged_barbarian_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/raged_barbarian_icon-64.webp",
+        "128": "web/builder_base/troops/raged_barbarian_icon-128.webp"
+      },
+      "dimensions": [
+        170,
+        171
+      ],
+      "bytes": 9304,
+      "sha256": "0380a70e6f0bdff6495d75323a3f23fb6a58e67cad8ffa7f4facfdf5d9523769",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/raged_barbarian/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/raged_barbarian_portrait",
+      "slug": "raged_barbarian_portrait",
+      "category": "builder_base",
+      "name_en": "Raged Barbarian",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/raged_barbarian/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/raged_barbarian_portrait.webp",
+      "web": "web/builder_base/troops/raged_barbarian_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/raged_barbarian_portrait-64.webp",
+        "128": "web/builder_base/troops/raged_barbarian_portrait-128.webp",
+        "256": "web/builder_base/troops/raged_barbarian_portrait-256.webp"
+      },
+      "dimensions": [
+        413,
+        437
+      ],
+      "bytes": 42008,
+      "sha256": "284ac30b00feb7b4354d8a71962eaae531c24bbcede79554dc0deb39b536d1bd",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/raged_barbarian/portrait.webp"
+    },
+    {
+      "id": "builder_base/troops/sneaky_archer_icon",
+      "slug": "sneaky_archer_icon",
+      "category": "builder_base",
+      "name_en": "Sneaky Archer",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/troops/sneaky_archer/icon.webp",
+      "source_display_name": "sneaky archer",
+      "original": "originals/builder_base/troops/sneaky_archer_icon.webp",
+      "web": "web/builder_base/troops/sneaky_archer_icon.webp",
+      "variants": {
+        "64": "web/builder_base/troops/sneaky_archer_icon-64.webp",
+        "128": "web/builder_base/troops/sneaky_archer_icon-128.webp"
+      },
+      "dimensions": [
+        172,
+        171
+      ],
+      "bytes": 10746,
+      "sha256": "4625e1f224c91321f7c28cf1af3f80508f0303c361abed83fc3b3a1c52fe4f7d",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/sneaky_archer/icon.webp"
+    },
+    {
+      "id": "builder_base/troops/sneaky_archer_portrait",
+      "slug": "sneaky_archer_portrait",
+      "category": "builder_base",
+      "name_en": "Sneaky Archer",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "assets/troops/sneaky_archer/portrait.webp",
+      "source_display_name": "portrait",
+      "original": "originals/builder_base/troops/sneaky_archer_portrait.webp",
+      "web": "web/builder_base/troops/sneaky_archer_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/troops/sneaky_archer_portrait-64.webp",
+        "128": "web/builder_base/troops/sneaky_archer_portrait-128.webp",
+        "256": "web/builder_base/troops/sneaky_archer_portrait-256.webp"
+      },
+      "dimensions": [
+        318,
+        313
+      ],
+      "bytes": 27112,
+      "sha256": "2af98695192628e611a1ce75f8a6666dc9e98d789f05a5a51d33966cfd2d7846",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/sneaky_archer/portrait.webp"
     },
     {
       "id": "builder_halls/builder_hall_1",
@@ -3528,7 +4046,7 @@
       "id": "helpers/builder_s_apprentice_portrait",
       "slug": "builder_s_apprentice_portrait",
       "category": "helpers",
-      "name_en": "Builder's Apprentice Portrait",
+      "name_en": "Builder's Apprentice",
       "kind": "portrait",
       "level": null,
       "source_path": "assets/helpers/builder_s_apprentice/portrait.webp",
@@ -21474,14 +21992,14 @@
   "failures": [],
   "unavailable_supplementary": [
     {
-      "path": "external/builder_base/baby_dragon_icon.png",
-      "url": "https://media.githubusercontent.com/media/LOST-Family/LOSTAssets/main/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
-      "reason": "Image checksum mismatch: external/builder_base/baby_dragon_icon.png"
-    },
-    {
       "path": "external/equipment/blizzard_axe.png",
       "url": "https://clashcalc.com/assets/equipment/barbarian_king/BK_blizzard_axe.png",
       "reason": "Download failed: https://clashcalc.com/assets/equipment/barbarian_king/BK_blizzard_axe.png"
+    },
+    {
+      "path": "external/builder_base/baby_dragon_icon.png",
+      "url": "https://media.githubusercontent.com/media/LOST-Family/LOSTAssets/main/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
+      "reason": "Image checksum mismatch: external/builder_base/baby_dragon_icon.png"
     }
   ],
   "temporary_troops_excluded": true
