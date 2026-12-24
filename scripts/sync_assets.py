@@ -198,19 +198,36 @@ def convert(entry: dict) -> dict:
     source_parts = Path(rel).parts
     category = destination.parts[0]
     name_slug = destination.stem
-    # The original English label is retained from upstream when provided; the slug is our stable key.
     upstream_name = entry.get("display_name")
-    if source_parts[-1] in {"icon.webp", "portrait.webp"}:
-        name_en = source_parts[-2].replace("_", " ").replace("-", " ").title()
-        kind = Path(source_parts[-1]).stem
-    else:
-        name_en = str(upstream_name or name_slug.replace("_", " ")).strip()
-        kind = "hall" if category in {"town_halls", "builder_halls", "capital_halls"} else "image"
-        if category == "clan_capital":
-            kind = destination.parent.name.rstrip("s") + "_icon"
+
+    def humanize(value: str) -> str:
+        value = value.replace("_", " ").replace("-", " ").title()
+        return value.replace("P E K K A", "P.E.K.K.A.").replace("2X", "2x").replace("3X", "3x").replace("4X", "4x")
+
     level_match = re.search(r"(?:hall_)(\d+)(?:_|$)", name_slug)
+    if entry.get("target"):
+        name_en = entry["display_name"]
+        kind = "icon"
+    elif category in {"town_halls", "builder_halls", "capital_halls"}:
+        noun = {"town_halls": "Town Hall", "builder_halls": "Builder Hall", "capital_halls": "Capital Hall"}[category]
+        level = level_match.group(1) if level_match else "Unknown"
+        suffix = name_slug.split(f"hall_{level}_", 1)[-1] if f"hall_{level}_" in name_slug else ""
+        name_en = f"{noun} {level}" + (f" — {humanize(suffix)}" if suffix else "")
+        kind = "hall"
+    elif source_parts[-1] in {"icon.webp", "portrait.webp"}:
+        name_en = humanize(source_parts[-2])
+        kind = Path(source_parts[-1]).stem
+    elif category == "clan_capital":
+        name_en = humanize(name_slug.removesuffix("_icon"))
+        kind = destination.parent.name.rstrip("s") + "_icon"
+    elif category == "leagues":
+        name_en = humanize(name_slug)
+        kind = "league"
+    else:
+        name_en = str(upstream_name or humanize(name_slug)).strip()
+        kind = "image"
     return {
-        "id": f"{category}/{name_slug}",
+        "id": destination.with_suffix("").as_posix(),
         "slug": name_slug,
         "category": category,
         "name_en": name_en,
