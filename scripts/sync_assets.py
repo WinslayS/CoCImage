@@ -96,6 +96,7 @@ def convert(entry: dict) -> dict:
     web_base = ROOT / "web" / destination.with_suffix("")
     raw = get_bytes(SOURCE_RAW + entry["path"])
     original.parent.mkdir(parents=True, exist_ok=True)
+    web_base.parent.mkdir(parents=True, exist_ok=True)
     original.write_bytes(raw)
 
     with Image.open(io.BytesIO(raw)) as opened:
