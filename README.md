@@ -23,7 +23,7 @@ Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `ki
 
 ### Scope
 
-- Troops, heroes, equipment, pets, guardians, spells, permanent magic items, skins and relevant icons.
+- Troops, heroes, equipment, pets, guardians, spells, permanent magic items, permanent Magic Snacks, and relevant icons. Hero skins, sceneries, temporary event-only content and retired items are excluded. Equipment introduced through events remains in scope when it is permanently usable. Mixed item categories use explicit permanent-item allowlists; review new permanent items before adding them.
 - Three game contexts are kept separate whenever their in-game artwork differs: regular troop icons under `troops/`, identifiable Builder Base-exclusive troops and heroes under `builder_base/`, and dedicated Capital army/spell icons under `clan_capital/`. Do not assume identical names mean identical icons.
 - League badges for the Home Village, Builder Base, Clan War Leagues and Clan Capital under `leagues/`, plus game attack/war/raid/trophy/shield UI icons under `battle_ui/`.
 - Gold, elixir, dark elixir, builder resources, capital resources, ores and medals under `resources/`.

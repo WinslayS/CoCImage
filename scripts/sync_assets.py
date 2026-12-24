@@ -76,6 +76,24 @@ revive_spell skeleton_spell totem_spell
 """.split())
 
 
+# Mixed upstream categories contain retired and event-only items.
+# Only confirmed permanent items are accepted; review new items before adding them.
+PERMANENT_ITEMS = {
+    "chests": set("""
+chest epic_chest rare_chest legendary_chest ore_chest snack_pack 2_star_snack_pack 5_star_snack_pack
+""".split()),
+    "magic_snacks": set("""
+2x_battle_bake 3x_battle_bake 4x_battle_bake builder_bite clan_castle_cake clan_castle_slice mighty_morsel power_pancakes star_bonus_snack study_soup loot_cart_lolly
+""".split()),
+    "magic_items": set("""
+book_of_building book_of_everything book_of_fighting book_of_heroes book_of_spells builder_potion builder_star_jar clock_tower_potion hammer_of_building hammer_of_fighting hammer_of_heroes hammer_of_spells hero_potion pet_potion power_potion research_potion resource_potion rune_of_builder_elixir rune_of_builder_gold rune_of_dark_elixir rune_of_elixir rune_of_gold shovel_of_obstacles super_potion wall_ring
+""".split()),
+    "resources": set("""
+builder_elixir builder_gold capital_gold dark_elixir elixir gems glowy_ore gold league_medals raid_medals ranked_medals shiny_ore sparky_stones starry_ore
+""".split()),
+}
+
+
 def get_bytes(url: str, max_attempts: int = 4) -> bytes:
     request = Request(url, headers={"User-Agent": "CoCImage-fan-asset-sync", "Accept": "application/octet-stream"})
     for attempt in range(max_attempts):
@@ -101,11 +119,12 @@ def include(path: str) -> bool:
         return file in {"icon.webp", "portrait.webp"}
     if cat == "spells":
         return Path(file).stem in PERMANENT_SPELLS
-    if cat in {"equipment", "magic_items", "magic_snacks", "helpers",
-               "resources", "chests", "clan_labels", "player_labels"}:
+    if cat in {"skins", "sceneries"}:
+        return False
+    if cat in PERMANENT_ITEMS:
+        return Path(file).stem in PERMANENT_ITEMS[cat]
+    if cat in {"equipment", "helpers", "clan_labels", "player_labels"}:
         return True
-    if cat == "skins" or cat == "sceneries":
-        return file == "icon.webp"
     # For base progression only the primary halls matter: no defenses,
     # traps, resource buildings, or district halls.
     if cat == "buildings":
@@ -359,6 +378,8 @@ def main() -> None:
         "failures": failures,
         "unavailable_supplementary": unavailable_supplementary,
         "temporary_troops_excluded": True,
+        "cosmetics_excluded": True,
+        "event_only_items_excluded": True,
     }
     (ROOT / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Synced {len(files)} files; failed {len(failures)}", flush=True)
