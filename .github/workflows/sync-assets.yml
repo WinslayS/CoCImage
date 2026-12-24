@@ -31,6 +31,18 @@ jobs:
         run: python -m pip install "Pillow>=11,<13"
       - name: Fetch originals and generate responsive WebP sizes
         run: python scripts/sync_assets.py
+      - name: Validate complete manifest and downloaded originals
+        run: |
+          python - <<'PY'
+          import json
+          from pathlib import Path
+          manifest = json.loads(Path("manifest.json").read_text())
+          files = manifest["files"]
+          assert manifest["failed_count"] == 0, f"Failed imports: {manifest['failed_count']}"
+          assert manifest["asset_count"] == len(files), "Manifest count mismatch"
+          assert all(Path(item["original"]).is_file() and Path(item["web"]).is_file() for item in files), "Missing files"
+          print(f"Validated {len(files)} assets, originals and WebP defaults")
+          PY
       - name: Commit images and manifest
         run: |
           git config user.name "github-actions[bot]"
@@ -38,7 +50,15 @@ jobs:
           git add -A originals web manifest.json
           if ! git diff --staged --quiet; then
             git commit -m "Sync CoC game icons and optimized WebP variants"
-            git fetch origin main
-            git rebase origin/main
-            git push origin HEAD:main
+            for attempt in 1 2 3 4 5; do
+              git fetch origin main
+              git rebase origin/main
+              if git push origin HEAD:main; then
+                exit 0
+              fi
+              echo "Push attempt $attempt failed; retrying after remote update"
+              sleep 4
+            done
+            echo "Failed to push imported assets after 5 attempts" >&2
+            exit 1
           fi
