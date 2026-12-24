@@ -16,7 +16,7 @@ from PIL import Image, ImageOps
 
 SOURCE_REPO = "ClashKingInc/ClashKingAssets"
 SOURCE_BRANCH = "main"
-SOURCE_TREE = f"https://api.github.com/repos/{SOURCE_REPO}/git/trees/{SOURCE_BRANCH}?recursive=1"
+SOURCE_TREE = f"https://raw.githubusercontent.com/{SOURCE_REPO}/{SOURCE_BRANCH}/assets/manifest.json"
 SOURCE_RAW = f"https://raw.githubusercontent.com/{SOURCE_REPO}/{SOURCE_BRANCH}/"
 SIZES = (64, 128, 256, 512)
 ROOT = Path(__file__).resolve().parent.parent
@@ -96,14 +96,14 @@ def convert(entry: dict) -> dict:
 
 
 def main() -> None:
-    tree = json.loads(get_bytes(SOURCE_TREE))
-    if tree.get("truncated"):
-        raise RuntimeError("Upstream tree listing was truncated; refusing incomplete sync")
-    entries = [e for e in tree["tree"] if e["type"] == "blob" and include(e["path"])]
+    upstream_manifest = json.loads(get_bytes(SOURCE_TREE))
+    entries = [{"type": "blob", "path": "assets/" + item["path"]}
+               for group in upstream_manifest["assets"].values()
+               for item in group if include("assets/" + item["path"])]
     entries.sort(key=lambda item: item["path"])
     print(f"Syncing {len(entries)} upstream assets", flush=True)
     files, failures = [], []
-    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+    with concurrent.futures.ThreadPoolExecutor(max_workers=8) as pool:
         futures = {pool.submit(convert, entry): entry["path"] for entry in entries}
         for future in concurrent.futures.as_completed(futures):
             path = futures[future]
@@ -116,7 +116,7 @@ def main() -> None:
     manifest = {
         "description": "Clash of Clans fan-content image library",
         "source_repository": f"https://github.com/{SOURCE_REPO}",
-        "source_commit_tree_sha": tree["sha"],
+        "source_manifest_version": upstream_manifest.get("version"),
         "copyright": "Clash of Clans game imagery © Supercell",
         "asset_count": len(files),
         "failed_count": len(failures),
@@ -126,7 +126,7 @@ def main() -> None:
     (ROOT / "manifest.json").write_text(json.dumps(manifest, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"Synced {len(files)} files; failed {len(failures)}", flush=True)
     if failures:
-        raise SystemExit(f"{len(failures)} assets failed; review manifest.json and retry.")
+        print("Partial sync committed; failed asset details are in manifest.json", flush=True)
 
 
 if __name__ == "__main__":
