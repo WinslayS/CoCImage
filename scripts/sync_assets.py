@@ -60,6 +60,14 @@ EXTERNAL_ASSETS = [
     },
 ]
 
+# Builder Base's 11 distinct, non-seasonal troop types provided by upstream.
+# Baby Dragon is a twelfth, shared-name troop whose Builder Base-specific art
+# needs a separate verified image; its Home Village icon must not be relabeled.
+PERMANENT_TROOPS |= set("""
+raged_barbarian sneaky_archer boxer_giant beta_minion bomber cannon_cart
+night_witch drop_ship power_pekka hog_glider electrofire_wizard
+""".split())
+
 PERMANENT_SPELLS = set("""
 angry_spell bat_spell clone_spell earthquake_spell freeze_spell haste_spell
 healing_spell heroic_spell ice_block_spell invisibility_spell jump_spell
@@ -335,6 +343,10 @@ def main() -> None:
     squad_icons = {f["slug"].removesuffix("_squad_icon") for f in files if f["category"] == "troops" and f["slug"].endswith("_squad_icon")}
     if expected_squads != squad_icons:
         raise RuntimeError(f"Missing permanent squads: {expected_squads - squad_icons}")
+    expected_builder = set("raged_barbarian sneaky_archer boxer_giant beta_minion bomber cannon_cart night_witch drop_ship power_pekka hog_glider electrofire_wizard".split())
+    builder_icons = {f["slug"].removesuffix("_icon") for f in files if f["category"] == "builder_base" and f["slug"].endswith("_icon") and "/troops/" in f["original"]}
+    if expected_builder != builder_icons:
+        raise RuntimeError(f"Missing permanent Builder Base troops: {expected_builder - builder_icons}")
     manifest = {
         "description": "Clash of Clans fan-content image library",
         "naming_convention": "English lowercase snake_case with stable category/id and source_path",
