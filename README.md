@@ -1,15 +1,36 @@
 # CoCImage
 
-Clash of Clans image asset library for website use.
+Unofficial, source-traceable Clash of Clans image library intended for fast websites.
 
-## Planned structure
+## Asset naming
 
-- `originals/` — original image files in the highest resolution available, without artificial upscaling.
-- `web/` — optimized WebP variants (up to 64, 128, 256, and 512 px where source resolution permits).
-- `manifest.json` — a generated index of available assets and file sizes.
+All generated paths use descriptive **English lowercase snake_case** names. Numeric levels and variants are explicit. These are stable, website-friendly filenames derived from the source's English asset identifiers — not claims about Supercell's internal file naming.
 
-## Status
+| Purpose | Example |
+| --- | --- |
+| Troop icon | `originals/troops/ice_golem_icon.webp` |
+| Troop portrait | `originals/troops/ice_golem_portrait.webp` |
+| Hero equipment | `originals/equipment/giant_arrow.webp` |
+| Home Village Town Hall | `originals/town_halls/town_hall_19.webp` |
+| Builder Base Builder Hall | `originals/builder_halls/builder_hall_10.webp` |
+| Clan Capital Hall | `originals/capital_halls/capital_hall_10.png` |
+| Small website icon | `web/troops/ice_golem_icon-64.webp` |
+| Normal website icon | `web/troops/ice_golem_icon-128.webp` |
 
-Repository initialized. Asset collection, attribution, source verification, and optimization are pending.
+For the web, 64, 128, 256 and 512 px variants are produced when the source image is large enough; tiny images are never upscaled. Source content is preserved unchanged in `originals/` in its original encoding and format (including PNG when applicable), while `web/` uses compressed WebP.
 
-Clash of Clans and its game artwork are trademarks and intellectual property of Supercell. This project is unofficial and is not endorsed by Supercell.
+Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `kind`, `level` (for hall images), `original`, `web`, `variants`, image dimensions, checksum, and the original upstream path and link. The stable website asset ID uses the same category and slug, for example `troops/ice_golem_icon` and `town_halls/town_hall_19`. Display names may be refined without changing those identifiers.
+
+### Scope
+
+- Troops, heroes, equipment, pets, guardians, spells, selected magic items, skins and relevant icons.
+- Only the **main hall** for each village: all available Town Hall levels, all Builder Hall levels, all Clan Capital Hall levels; **no defenses, resource buildings, traps, or District Hall buildings**.
+- New image sets depend on the availability and completeness of the upstream source.
+
+### Sync
+
+The workflow `.github/workflows/sync-assets.yml` runs `scripts/sync_assets.py` to fetch public source files and generate the website variants. Check the Actions run and `manifest.json` for actual import status and errors.
+
+### Sources and rights
+
+Asset content is sourced from [ClashKingAssets](https://github.com/ClashKingInc/ClashKingAssets), which is a third-party distribution of game images. Supercell's actual in-game artwork remains the intellectual property of Supercell. This is an unofficial project, not endorsed by Supercell. Verify applicable [Supercell fan content policy](https://supercell.com/en/fan-content-policy/) before publishing or redistributing the images.
