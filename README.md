@@ -23,8 +23,12 @@ Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `ki
 
 ### Scope
 
-- Troops, heroes, equipment, pets, guardians, spells, selected magic items, skins and relevant icons.
+- Troops, heroes, equipment, pets, guardians, spells, permanent magic items, skins and relevant icons.
+- Three game contexts are kept separate whenever their in-game artwork differs: regular troop icons under `troops/`, identifiable Builder Base-exclusive troops and heroes under `builder_base/`, and dedicated Capital army/spell icons under `clan_capital/`. Do not assume identical names mean identical icons.
+- League badges for the Home Village, Builder Base, Clan War Leagues and Clan Capital under `leagues/`, plus game attack/war/raid/trophy/shield UI icons under `battle_ui/`.
+- Gold, elixir, dark elixir, builder resources, capital resources, ores and medals under `resources/`.
 - Only the **main hall** for each village: all available Town Hall levels, all Builder Hall levels, all Clan Capital Hall levels; **no defenses, resource buildings, traps, or District Hall buildings**.
+- Ambiguous shared troop names (e.g. Baby Dragon across modes) require a verified mode-specific icon before assigning them to another context. Distinct source images are preserved even if art looks similar.
 - New image sets depend on the availability and completeness of the upstream source.
 
 ### Sync
