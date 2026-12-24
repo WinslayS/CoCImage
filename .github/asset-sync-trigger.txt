@@ -1,1 +1,1 @@
-Controlled full import with latest complete-asset validation and resilient GitHub push.
+Permanent-only Clash of Clans asset sync; 12 squads, canonical English names, mode-specific IDs and supplementary icon checks. Requested 2026-12-24.
