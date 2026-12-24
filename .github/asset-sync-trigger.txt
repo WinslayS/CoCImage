@@ -1,1 +1,1 @@
-Initial verified import of Clash of Clans assets using current scripts/sync_assets.py.
+Controlled full import with latest complete-asset validation and resilient GitHub push.
