@@ -23,6 +23,31 @@ SOURCE_RAW = f"https://raw.githubusercontent.com/{SOURCE_REPO}/{SOURCE_BRANCH}/"
 SIZES = (64, 128, 256, 512)
 ROOT = Path(__file__).resolve().parent.parent
 
+# Only regular, permanent troops and permanent Squads; no event-only troops.
+# Permanent roster checked against Supercell's November 2026 release notes.
+PERMANENT_TROOPS = set("""
+apprentice_warden archer baby_dragon balloon barbarian bowler dragon dragon_rider
+druid electro_dragon electro_titan flame_flinger furnace giant goblin golem
+headhunter healer hog_rider ice_golem ice_hound inferno_dragon lava_hound
+log_launcher miner minion meteor_golem pekka rocket_balloon root_rider
+ruin_witch siege_barracks sky_wagon sneaky_goblin stone_slammer
+super_archer super_barbarian super_bowler super_dragon super_giant
+super_hog_rider super_miner super_minion super_valkyrie super_wall_breaker
+super_witch super_wizard super_yeti thrower troop_launcher valkyrie
+wall_breaker wall_wrecker witch wizard yeti battle_blimp battle_drill
+""".split()) | set("""
+barch_squad giant_wizard_squad wall_breaker_squad minion_squad
+balloon_squad golem_witch_squad hog_rider_squad miner_squad
+healer_squad pekka_titan_squad dragons_squad baby_dragon_squad
+""".split())
+
+PERMANENT_SPELLS = set("""
+angry_spell bat_spell clone_spell earthquake_spell freeze_spell haste_spell
+healing_spell heroic_spell ice_block_spell invisibility_spell jump_spell
+lightning_spell overgrowth_spell poison_spell rage_spell recall_spell
+revive_spell skeleton_spell totem_spell
+""".split())
+
 
 def get_bytes(url: str) -> bytes:
     request = Request(url, headers={"User-Agent": "CoCImage-fan-asset-sync", "Accept": "application/octet-stream"})
@@ -43,9 +68,13 @@ def include(path: str) -> bool:
     parts = path.split("/")
     cat = parts[1]
     file = parts[-1]
-    if cat in {"troops", "heroes", "pets", "guardians"}:
+    if cat == "troops":
+        return file in {"icon.webp", "portrait.webp"} and parts[2] in PERMANENT_TROOPS
+    if cat in {"heroes", "pets", "guardians"}:
         return file in {"icon.webp", "portrait.webp"}
-    if cat in {"equipment", "spells", "magic_items", "magic_snacks", "helpers",
+    if cat == "spells":
+        return Path(file).stem in PERMANENT_SPELLS
+    if cat in {"equipment", "magic_items", "magic_snacks", "helpers",
                "resources", "chests", "clan_labels", "player_labels"}:
         return True
     if cat == "skins" or cat == "sceneries":
