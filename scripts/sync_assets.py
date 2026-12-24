@@ -257,7 +257,7 @@ def convert(entry: dict) -> dict:
         name_en = humanize(name_slug)
         kind = "image"
     else:
-        name_en = humanize(name_slug) if category == "battle_ui" else str(upstream_name or humanize(name_slug)).strip()
+        name_en = str(upstream_name or humanize(name_slug)).strip()
         kind = "image"
     return {
         "id": destination.with_suffix("").as_posix(),
