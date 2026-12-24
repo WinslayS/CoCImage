@@ -41,6 +41,25 @@ balloon_squad golem_witch_squad hog_rider_squad miner_squad
 healer_squad pekka_titan_squad dragons_squad baby_dragon_squad
 """.split())
 
+# Supplementary sources for two actual game icons missing from the primary
+# upstream. If an external source is unavailable, the manifest reports this;
+# the script must never manufacture or silently substitute an icon.
+EXTERNAL_ASSETS = [
+    {
+        "path": "external/equipment/blizzard_axe.png",
+        "target": "equipment/blizzard_axe.png",
+        "display_name": "Blizzard Axe",
+        "source_url": "https://clashcalc.com/assets/equipment/barbarian_king/BK_blizzard_axe.png",
+    },
+    {
+        "path": "external/builder_base/baby_dragon_icon.png",
+        "target": "builder_base/troops/baby_dragon_icon.png",
+        "display_name": "Baby Dragon",
+        "source_url": "https://media.githubusercontent.com/media/LOST-Family/LOSTAssets/main/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
+        "expected_sha256": "d9ce3c629393159c279c69326af73437cc9d96368513689d4c220bc751dc51f1d",
+    },
+]
+
 PERMANENT_SPELLS = set("""
 angry_spell bat_spell clone_spell earthquake_spell freeze_spell haste_spell
 healing_spell heroic_spell ice_block_spell invisibility_spell jump_spell
@@ -107,6 +126,8 @@ def slug(text: str) -> str:
 
 
 def asset_location(entry: dict) -> Path:
+    if entry.get("target"):
+        return Path(entry["target"])
     source = Path(entry["path"][len("assets/"):])
     category = source.parts[0]
     if category == "buildings":
@@ -157,7 +178,9 @@ def convert(entry: dict) -> dict:
     destination = asset_location(entry)
     original = ROOT / "originals" / destination
     web_base = ROOT / "web" / destination.with_suffix("")
-    raw = get_bytes(SOURCE_RAW + entry["path"])
+    raw = get_bytes(entry.get("source_url", SOURCE_RAW + entry["path"]))
+    if entry.get("expected_sha256") and hashlib.sha256(raw).hexdigest() != entry["expected_sha256"]:
+        raise RuntimeError(f"Image checksum mismatch: {entry['path']}")
     original.parent.mkdir(parents=True, exist_ok=True)
     web_base.parent.mkdir(parents=True, exist_ok=True)
     original.write_bytes(raw)
@@ -241,7 +264,7 @@ def convert(entry: dict) -> dict:
         "dimensions": [source_width, source_height],
         "bytes": len(raw),
         "sha256": hashlib.sha256(raw).hexdigest(),
-        "source": f"https://github.com/{SOURCE_REPO}/blob/{SOURCE_BRANCH}/{entry['path']}",
+        "source": entry.get("source_url") or f"https://github.com/{SOURCE_REPO}/blob/{SOURCE_BRANCH}/{entry['path']}",
     }
 
 
@@ -250,6 +273,7 @@ def main() -> None:
     entries = [{"type": "blob", "path": "assets/" + item["path"], "display_name": item.get("display_name")}
                for group in upstream_manifest["assets"].values()
                for item in group if include("assets/" + item["path"])]
+    entries.extend(EXTERNAL_ASSETS)
     entries.sort(key=lambda item: item["path"])
     seen_paths = {}
     for item in entries:
