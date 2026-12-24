@@ -225,7 +225,13 @@ def convert(entry: dict) -> dict:
 
     def humanize(value: str) -> str:
         value = value.replace("_", " ").replace("-", " ").title()
-        return value.replace("P E K K A", "P.E.K.K.A.").replace("2X", "2x").replace("3X", "3x").replace("4X", "4x")
+        value = value.replace("P E K K A", "P.E.K.K.A.")
+        value = re.sub(r"\bPekka\b", "P.E.K.K.A.", value)
+        value = re.sub(r"(\d+)Th\b", r"\1th", value)
+        value = value.replace("2X", "2x").replace("3X", "3x").replace("4X", "4x")
+        value = value.replace("Dragons Squad", "Dragon Squad")
+        value = value.replace("Builder S Apprentice", "Builder's Apprentice")
+        return value
 
     level_match = re.search(r"(?:hall_)(\d+)(?:_|$)", name_slug)
     if entry.get("target"):
@@ -246,8 +252,12 @@ def convert(entry: dict) -> dict:
     elif category == "leagues":
         name_en = humanize(name_slug)
         kind = "league"
+    elif category in {"equipment", "spells", "resources", "magic_items", "magic_snacks",
+                      "chests", "clan_labels", "player_labels", "helpers"}:
+        name_en = humanize(name_slug)
+        kind = "image"
     else:
-        name_en = str(upstream_name or humanize(name_slug)).strip()
+        name_en = humanize(name_slug) if category == "battle_ui" else str(upstream_name or humanize(name_slug)).strip()
         kind = "image"
     return {
         "id": destination.with_suffix("").as_posix(),
