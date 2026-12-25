@@ -38,6 +38,9 @@ try{
   await page.waitForSelector('#catalog-refine');
   await page.locator('[data-section="Dark troops"]').click();
   assert(await page.locator('.asset-card:not([hidden])').count()>0);
+  await page.locator('#zip-visible').click();
+  assert.equal(await page.locator('#download-scope').inputValue(),'results');
+  await page.locator('#close-download').click();
   await page.locator('#asset-search').fill('ice golem');
   await page.waitForFunction(()=>document.querySelector('#result-count').textContent.startsWith('2 assets'));
   await page.locator('[data-id="troops/ice_golem_icon"] .asset-select').check();
@@ -47,7 +50,11 @@ try{
   await page.locator('#asset-dialog [data-variant]').last().click();
   assert.match(await page.locator('#asset-dialog [data-current-url]').inputValue(),/originals\/troops\/ice_golem_icon/);
   await page.keyboard.press('Escape');
-  await page.locator('#open-selected').click();
+  assert.equal(await page.locator('#open-selected').count(),0);
+  assert.equal(await page.locator('.topbar .github-link').count(),0);
+  assert.match(await page.locator('#zip-visible').textContent(),/Download selected \(1\)/);
+  await page.locator('#zip-visible').click();
+  assert.equal(await page.locator('#download-scope').inputValue(),'selected');
   await page.waitForFunction(()=>document.querySelector('#download-summary').textContent.includes('1 files'));
   await page.locator('#download-format').selectOption('128');
   const download=page.waitForEvent('download');await page.locator('#download-zip').click();

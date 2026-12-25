@@ -48,8 +48,7 @@ export function initDownloads(getResults:()=>string[],getSelected:()=>string[]){
     if(!dialog.open)dialog.showModal();refresh();
     try{await load();refresh();}catch{summary.textContent='File index unavailable. Reopen this panel to retry.';}
   }
-  el('zip-visible')?.addEventListener('click',()=>void open('results'));
-  el('open-selected')?.addEventListener('click',()=>void open('selected'));
+  el('zip-visible')?.addEventListener('click',()=>void open(getSelected().length?'selected':'results'));
   for(const e of [scope,format,picks])e.addEventListener('change',refresh);
   el('pick-all')?.addEventListener('click',()=>{for(const e of picks.querySelectorAll<HTMLInputElement>('input'))e.checked=true;refresh();});
   el('pick-none')?.addEventListener('click',()=>{for(const e of picks.querySelectorAll<HTMLInputElement>('input'))e.checked=false;refresh();});

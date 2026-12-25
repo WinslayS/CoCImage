@@ -22,6 +22,8 @@ function updateSelection(){
     if(checkbox)checkbox.checked=checked;
   }
   const count=document.querySelector('#selected-count');if(count)count.textContent=selected.size+' selected';
+  const download=document.querySelector<HTMLButtonElement>('#zip-visible');
+  if(download){const label=download.querySelector('span');if(label)label.textContent=selected.size?'Download selected ('+selected.size+')':'Downloads';}
   const clear=document.querySelector<HTMLButtonElement>('#clear-selection');if(clear)clear.disabled=selected.size===0;
 }
 function appendBatch(){

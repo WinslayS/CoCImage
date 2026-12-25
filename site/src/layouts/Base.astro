@@ -1,7 +1,7 @@
 ---
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
-import { REPO, assets, fileCount } from '../lib/assets';
+import { assets, fileCount } from '../lib/assets';
 interface Props {title:string;description:string;image?:string;active?:string;structuredData?:Record<string,unknown>;noindex?:boolean;}
 const {title,description,image,active='library',structuredData,noindex=false}=Astro.props;
 const canonical=Astro.site ? new URL(Astro.url.pathname,Astro.site).href : undefined;
@@ -40,7 +40,6 @@ const preview=process.env.VERCEL_ENV==='preview';
         <a href="/docs/" aria-current={active==='docs'?'page':undefined}>Developers</a>
       </nav>
       <div class="top-actions">
-        <a class="github-link" href={REPO} target="_blank" rel="noopener noreferrer" aria-label="View source on GitHub"><Icon name="github" size={19}/><span>GitHub</span><Icon name="arrow" size={13}/></a>
         <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"><span class="theme-sun"><Icon name="sun"/></span><span class="theme-moon"><Icon name="moon"/></span></button>
       </div>
     </div>
