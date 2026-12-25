@@ -33,7 +33,8 @@ try{
   assert.equal(await page.locator('.asset-card img[src]').count(),48);
   await page.locator('#scroll-sentinel').scrollIntoViewIfNeeded();
   await page.waitForFunction(()=>document.querySelectorAll('.asset-card:not([hidden])').length>48);
-  assert.equal(await page.locator('#result-count').textContent(),'586 assets');
+  const manifest=JSON.parse(await readFile(resolve(root,'manifest.json'),'utf8'));
+  assert.equal(await page.locator('#result-count').textContent(),manifest.asset_count+' assets');
   await page.goto(base+'/category/troops/');
   await page.waitForSelector('#catalog-refine');
   await page.locator('[data-section="Dark troops"]').click();
@@ -69,6 +70,13 @@ try{
   await page.waitForSelector('#catalog-refine');
   assert.equal(await page.locator('.asset-card').count(),42);
   assert.equal(await page.locator('.asset-card[data-id^="leagues/builder-base/"]').count(),42);
+  await page.goto(base+'/category/chests/');
+  await page.waitForSelector('#catalog-refine');
+  assert.equal(await page.locator('[data-id="chests/2_star_snack_pack"]').count(),1);
+  assert.equal(await page.locator('[data-id="chests/5_star_snack_pack"]').count(),1);
+  await page.goto(base+'/category/resources/');
+  await page.waitForSelector('#catalog-refine');
+  assert.match(await page.locator('[data-id="resources/shiny_ore"] img').getAttribute('src'),/shiny_ore\.webp$/);
   await page.goto(base+'/category/heroes/');
   await page.waitForSelector('#catalog-refine');
   assert.equal(await page.locator('#selected-count').textContent(),'1 selected');

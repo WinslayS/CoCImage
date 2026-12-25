@@ -66,7 +66,7 @@ export function inView(a:Asset,view:string){
 }
 const spellGroups={dark:['poison','earthquake','haste','skeleton','bat','overgrowth'],elixir:['lightning','healing','rage','jump','freeze','clone','invisibility','recall']};
 const equipmentGroups:Record<string,string[]> = {
- 'Barbarian King':['barbarian_puppet','rage_vial','earthquake_boots','vampstache','giant_gauntlet','spiky_ball','snake_bracelet'],
+ 'Barbarian King':['barbarian_puppet','rage_vial','earthquake_boots','vampstache','giant_gauntlet','spiky_ball','snake_bracelet','blizzard_axe','stick_horse'],
  'Archer Queen':['archer_puppet','invisibility_vial','giant_arrow','healer_puppet','frozen_arrow','magic_mirror','action_figure'],
  'Grand Warden':['eternal_tome','life_gem','rage_gem','healing_tome','fireball','lavaloon_puppet','heroic_torch'],
  'Royal Champion':['royal_gem','seeking_shield','hog_rider_puppet','haste_vial','rocket_spear','electro_boots'],
@@ -79,12 +79,13 @@ export function displayGroup(a:Asset):string{
   if(c==='clan_capital')return a.kind==='spell_icon'?'Capital spells':/^(flying_fortress|mega_sparky|mountain_golem)_/.test(s)?'Mega troops':'Capital troops';
   if(c==='spells'){const n=s.replace(/_spell$/,'');return spellGroups.elixir.includes(n)?'Elixir spells':spellGroups.dark.includes(n)?'Dark Elixir spells':'Other spells';}
   if(c==='equipment')return Object.keys(equipmentGroups).find(k=>equipmentGroups[k].includes(s))||'Other equipment';
+  if(c==='chests')return s.endsWith('_snack_pack')?'Snack packs':'Treasure chests';
   if(c==='magic_items')return s.startsWith('book_')?'Books':s.startsWith('hammer_')?'Hammers':s.startsWith('rune_')?'Runes':s.endsWith('_potion')?'Potions':'Other magic items';
   if(c==='resources')return /_ore$/.test(s)?'Ores':/_medals$/.test(s)?'Medals':s.startsWith('builder_')?'Builder resources':s==='capital_gold'?'Capital resources':'Other resources';
   if(c==='battle_ui')return s.startsWith('icon_bb_')?'Builder Base UI':s.startsWith('icon_cc_')?'Clan Capital UI':s.startsWith('icon_hv_')?'Home Village UI':'Shared UI';
   return label(c);
 }
-const sectionOrder=['Regular troops','Dark troops','Super troops','Squads','Siege machines','Other troops','Builder troops','Builder heroes','Capital troops','Mega troops','Capital spells','Elixir spells','Dark Elixir spells','Other spells','Barbarian King','Archer Queen','Minion Prince','Grand Warden','Royal Champion','Other equipment','Books','Potions','Runes','Hammers','Other magic items','Other resources','Builder resources','Capital resources','Ores','Medals','Home Village UI','Builder Base UI','Clan Capital UI','Shared UI'];
+const sectionOrder=['Regular troops','Dark troops','Super troops','Squads','Siege machines','Other troops','Builder troops','Builder heroes','Capital troops','Mega troops','Capital spells','Elixir spells','Dark Elixir spells','Other spells','Barbarian King','Archer Queen','Minion Prince','Grand Warden','Royal Champion','Other equipment','Treasure chests','Snack packs','Books','Potions','Runes','Hammers','Other magic items','Other resources','Builder resources','Capital resources','Ores','Medals','Home Village UI','Builder Base UI','Clan Capital UI','Shared UI'];
 const sectionRank=(s:string)=>{const i=sectionOrder.indexOf(s);return i<0?999:i;};
 const leagueOrder=['unranked','skeleton','barbarian','archer','wizard','valkyrie','witch','golem','pekka','titan','dragon','electro','legend'];
 export function compareAssets(a:Asset,b:Asset){
@@ -92,6 +93,10 @@ export function compareAssets(a:Asset,b:Asset){
   if(c)return c;
   const sa=displayGroup(a),sb=displayGroup(b);
   const section=sectionRank(sa)-sectionRank(sb)||sa.localeCompare(sb);if(section)return section;
+  if(a.category==='chests'){
+    const order=['chest','rare_chest','epic_chest','legendary_chest','2_star_snack_pack','5_star_snack_pack'];
+    const rank=(x:Asset)=>{const i=order.indexOf(x.slug);return i<0?999:i;};const d=rank(a)-rank(b);if(d)return d;
+  }
   if(a.category==='troops'){
     const ga=troopGroup(a),gb=troopGroup(b);
     const order=Object.keys(troopGroupNames);
@@ -123,7 +128,12 @@ export const categories=categoryOrder.filter(id=>assets.some(a=>collection(a)===
 export const views=[...categories,'leagues',...groups.map(g=>g.id)];
 export const counts=Object.fromEntries(views.map(id=>[id,assets.filter(a=>inView(a,id)).length]));
 export const fileCount = new Set(assets.flatMap(a=>[a.original,a.web,...Object.values(a.variants)])).size;
-export function preview(a:Asset){return a.variants['128'] || a.variants['64'] || a.web;}
+export function preview(a:Asset){return a.variants['128'] || a.web;}
+export function defaultPixels(a:Asset){
+  const data=readFileSync(resolve(root,a.web));
+  for(const [size,path] of Object.entries(a.variants))if(data.equals(readFileSync(resolve(root,path))))return Number(size);
+  return Math.max(...a.dimensions);
+}
 export function previewSet(a:Asset){return ['128','256'].filter(s=>a.variants[s]).map(s=>remote(a.variants[s])+' '+(Number(s)/128)+'x').join(',')||undefined;}
 export function kind(a:Asset){return a.kind==='image' ? 'Image' : a.kind.replaceAll('_',' ').replace(/^./, c=>c.toUpperCase());}
 export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}

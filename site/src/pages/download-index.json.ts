@@ -1,7 +1,7 @@
 import type {APIRoute} from 'astro';
-import {assets, categories, label, fileBytes, displayGroup, collection} from '../lib/assets';
+import {assets, categories, label, fileBytes, displayGroup, collection, defaultPixels} from '../lib/assets';
 export const GET:APIRoute=()=>new Response(JSON.stringify({
   version:1,
   categories:categories.map(id=>({id,name:label(id)})),
-  assets:assets.map(a=>({id:a.id,name:a.name_en,category:collection(a),kind:a.kind,group:displayGroup(a),dimensions:a.dimensions,sha256:a.sha256,original:a.original,web:a.web,variants:a.variants,sizes:Object.fromEntries([a.original,a.web,...Object.values(a.variants)].map(p=>[p,fileBytes(p)]))}))
+  assets:assets.map(a=>({id:a.id,name:a.name_en,category:collection(a),kind:a.kind,group:displayGroup(a),dimensions:a.dimensions,defaultPixels:defaultPixels(a),sha256:a.sha256,original:a.original,web:a.web,variants:a.variants,sizes:Object.fromEntries([a.original,a.web,...Object.values(a.variants)].map(p=>[p,fileBytes(p)]))}))
 }),{headers:{'Content-Type':'application/json; charset=utf-8'}});

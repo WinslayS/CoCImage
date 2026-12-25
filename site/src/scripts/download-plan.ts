@@ -1,5 +1,5 @@
 export interface DownloadAsset {
-  id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];sha256:string;
+  id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];defaultPixels:number;sha256:string;
   original:string;web:string;variants:Record<string,string>;sizes:Record<string,number>;
 }
 export type DownloadFormat='default'|'original'|'all'|'64'|'128'|'256'|'512';
@@ -16,9 +16,9 @@ export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
     else {
       const requested=Number(format);
       const smaller=Object.keys(asset.variants).map(Number).filter(n=>Number.isFinite(n)&&n<requested).sort((a,b)=>b-a)[0];
-      // The default optimized file keeps its native dimensions. Prefer it if
-      // its longest edge is <= requested and larger than a generated variant.
-      const native=Math.max(...asset.dimensions);
+      // Default WebP may be identical to a generated variant. Use its actual
+      // longest edge, not the original's dimensions.
+      const native=asset.defaultPixels;
       if(native<=requested&&(!smaller||native>smaller))paths=[asset.web];
       else if(smaller)paths=[asset.variants[String(smaller)]];
       else {
