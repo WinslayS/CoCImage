@@ -17,11 +17,11 @@ The build reads the root manifest and checks the existing asset files on disk fo
 
 Import WinslayS/CoCImage. Keep the Root Directory at the **repository root**; vercel.json sets the install and build commands and the output directory to site/dist. Select Node.js 24 if needed. No adapter or server functions are required. The Hobby plan is for non-commercial use; confirm your eligibility.
 
-Set SITE_URL to the final public origin (for example https://your-project.vercel.app), or leave it unset to use Vercel's production URL environment variable. Rebuild after setting the production domain. Submit /sitemap.xml to Search Console. Preview deployments are marked noindex when VERCEL_ENV is available.
+Set SITE_URL to the final public origin (for example https://your-project.vercel.app), or leave it unset to use Vercel's production URL environment variable (fallback: https://cocimage.vercel.app). Rebuild after setting the production domain. Submit /sitemap.xml to Search Console. Preview deployments are marked noindex when VERCEL_ENV is available.
 
 ## Downloads
 
-The full ZIP is GitHub's source archive, including code, manifest, originals and optimized variants. ZIP results creates an archive of default optimized WebP files in the browser, up to 200 matching assets. It does not create partial archives when downloads fail. No files are proxied through Vercel. GitHub Raw is not an unlimited production CDN; consumers should self-host downloaded images.
+The full ZIP is GitHub's source archive, including code, manifest, originals and optimized variants. Downloads supports selected assets across categories, search results and category combinations, exact sizes, default fallback, originals and all variants. ZIP limits: 650 files and 64 MB; large exports use the repository archive. JSON and relative path exports are available. It does not create partial archives when downloads fail. No files are proxied through Vercel. GitHub Raw is not an unlimited production CDN; consumers should self-host downloaded images.
 
 ## Maintenance
 

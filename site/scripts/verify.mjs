@@ -5,6 +5,10 @@ const root=resolve(process.cwd(),'..'),dist=resolve('dist');
 const manifest=JSON.parse(readFileSync(join(root,'manifest.json'),'utf8'));
 assert.equal(manifest.asset_count,manifest.files.length);
 const seen=new Set(),expected=new Set();
+const index=JSON.parse(readFileSync(join(dist,'download-index.json'),'utf8'));
+assert.equal(index.assets.length,manifest.files.length);
+const byId=new Map(index.assets.map(a=>[a.id,a]));
+assert.equal(byId.size,manifest.files.length);
 for(const a of manifest.files){
   const route='asset/'+a.id.split('/').map(x=>x.replaceAll('_','-')).join('/')+'/index.html';
   assert(!seen.has(route),'Duplicate route '+route);seen.add(route);
@@ -12,7 +16,7 @@ for(const a of manifest.files){
   const html=readFileSync(join(dist,route),'utf8');
   assert(html.includes('data-asset-detail')&&html.includes('raw.githubusercontent.com/WinslayS/CoCImage/main/'),'Broken detail '+route);
   for(const p of [a.original,a.web,...Object.values(a.variants)]){
-    assert(/^(originals|web)\//.test(p)&&statSync(join(root,p)).isFile(),'Missing image '+p);expected.add(p);
+    assert(/^(originals|web)\//.test(p)&&statSync(join(root,p)).isFile(),'Missing image '+p);expected.add(p);assert.equal(byId.get(a.id).sizes[p],statSync(join(root,p)).size,'Indexed size mismatch: '+p);
   }
   assert(existsSync(join(dist,'category',a.category.replaceAll('_','-'),'index.html')),'Missing category');
 }
@@ -23,4 +27,10 @@ assert(!outputs.some(p=>/\.(webp|png|jpe?g|gif|avif)$/i.test(p)),'Game artwork l
 assert(!existsSync(join(dist,'originals'))&&!existsSync(join(dist,'web')),'Asset directories leaked into site');
 const html=readFileSync(join(dist,'index.html'),'utf8');
 assert.equal((html.match(/data-asset-link(?:\s|=|>)/g)||[]).length,manifest.files.length,'Catalog count differs');
+const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8');
+assert.equal((sitemap.match(/<image:image>/g)||[]).length,manifest.files.length,'Image sitemap mismatch');
+assert.equal((sitemap.match(/<url>/g)||[]).length,manifest.files.length+new Set(manifest.files.map(a=>a.category)).size+2,'Sitemap route count mismatch');
+assert(html.includes('rel="canonical"'),'Missing canonical URL');
+assert(html.includes('download-dialog')&&html.includes('asset-select'),'Missing download workspace');
+assert(outputs.filter(p=>p.endsWith('.js')).every(p=>statSync(p).size<160*1024),'Oversized JS chunk');
 console.log('Verified '+seen.size+' asset pages, '+expected.size+' source files, '+outputs.length+' static output files; no raster assets served by Vercel.');

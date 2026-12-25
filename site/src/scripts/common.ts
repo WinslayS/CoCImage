@@ -15,7 +15,7 @@ export async function fetchFile(url:string,signal?:AbortSignal){
   if(!response.ok)throw Error('HTTP '+response.status);
   return response;
 }
-async function copy(value:string){
+export async function copy(value:string){
   if(navigator.clipboard&&window.isSecureContext){await navigator.clipboard.writeText(value);return;}
   const input=document.createElement('textarea');input.value=value;input.style.position='fixed';input.style.opacity='0';document.body.append(input);input.select();const ok=document.execCommand('copy');input.remove();if(!ok)throw Error('Clipboard unavailable');
 }

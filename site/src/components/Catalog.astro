@@ -2,7 +2,7 @@
 import Base from '../layouts/Base.astro';
 import Sidebar from './Sidebar.astro';
 import Icon from './Icon.astro';
-import { assets,assetPath,assetTitle,categoryPath,label,preview,remote,kind,ARCHIVE } from '../lib/assets';
+import { assets,assetPath,assetTitle,categoryPath,label,preview,previewSet,remote,kind,ARCHIVE,troopGroup,troopGroupNames,displayGroup } from '../lib/assets';
 interface Props {category?:string;}
 const {category=''}=Astro.props;
 const items=category?assets.filter(a=>a.category===category):assets;
@@ -20,15 +20,23 @@ const description=category?'Download '+label(category).toLowerCase()+' artwork f
       <div class="catalog-tools">
         <div class="search-wrap"><Icon name="search"/><input id="asset-search" type="search" placeholder="Search name, category, or asset ID..." autocomplete="off" aria-label="Search assets"/><kbd>/</kbd></div>
         <label class="sr-only" for="kind-filter">Image type</label><select id="kind-filter"><option value="">All types</option>{[...new Set(items.map(a=>a.kind))].sort().map(k=><option value={k}>{k.replaceAll('_',' ')}</option>)}</select>
-        <button class="button secondary zip-button" id="zip-visible" hidden type="button"><Icon name="download"/> <span>ZIP results</span></button>
+        <button class="button secondary zip-button" id="zip-visible" hidden type="button"><Icon name="download"/> <span>Downloads</span></button>
       </div>
-      <div class="result-line"><span id="result-count" aria-live="polite">{items.length} assets</span><span class="result-hint">Select an asset to explore sizes <span aria-hidden="true">↗</span></span></div>
+      <div class="catalog-refine" id="catalog-refine" hidden>
+        <div class="refine-left">
+          {category==='troops'&&<label class="compact-field">Troop class <select id="group-filter"><option value="">All classes</option>{Object.entries(troopGroupNames).filter(([g])=>items.some(a=>troopGroup(a)===g)).map(([g,n])=><option value={g}>{n}</option>)}</select></label>}
+          <label class="compact-field">Sort <select id="sort-filter"><option value="game">Game groups</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label>
+        </div>
+        <div class="selection-actions"><button class="text-button" type="button" id="select-results">Select results</button><button class="text-button" type="button" id="clear-selection">Clear</button><button class="button secondary selected-open" type="button" id="open-selected"><span id="selected-count">0 selected</span><Icon name="download" size={15}/></button></div>
+      </div>
+      <div class="result-line"><span id="result-count" aria-live="polite">{items.length} assets</span><span class="result-hint">Open an asset or select files for download <span aria-hidden="true">↗</span></span></div>
       <div class="asset-grid" id="asset-grid">
-      {items.map((a,i)=><article class="asset-card" data-search={(a.name_en+' '+a.id+' '+label(a.category)+' '+kind(a)).toLowerCase()} data-kind={a.kind} data-web={a.web}>
+      {items.map((a,i)=><article class="asset-card" data-search={(a.name_en+' '+a.id+' '+label(a.category)+' '+kind(a)+' '+displayGroup(a)).toLowerCase()} data-kind={a.kind} data-id={a.id} data-name={a.name_en} data-category={a.category} data-group={troopGroup(a)} data-heading={displayGroup(a)} data-web={a.web}>
         <a class="asset-link" href={assetPath(a)} data-asset-link aria-label={'View '+assetTitle(a)}>
-          <div class="asset-art"><img src={remote(preview(a))} alt={a.name_en+' '+kind(a).toLowerCase()} width="112" height="112" loading={i<8?'eager':'lazy'} decoding="async" referrerpolicy="no-referrer"/><span class="asset-open"><Icon name="arrow" size={15}/></span></div>
+          <div class="asset-art"><img src={i<48?remote(preview(a)):undefined} data-src={remote(preview(a))} srcset={i<48?previewSet(a):undefined} data-srcset={previewSet(a)} alt={a.name_en+' '+kind(a).toLowerCase()} width="112" height="112" loading={i<8?'eager':'lazy'} decoding="async" referrerpolicy="no-referrer"/>{i>=48&&<noscript><img src={remote(preview(a))} alt="" width="112" height="112" loading="lazy" decoding="async"/></noscript>}<span class="asset-open"><Icon name="arrow" size={15}/></span></div>
           <div class="asset-info"><span class="asset-name">{a.name_en}</span><span class="asset-meta">{kind(a)} <span>·</span> {label(a.category)}</span></div>
         </a>
+        <label class="card-select" hidden><input type="checkbox" class="asset-select" aria-label={'Select '+assetTitle(a)} /><span></span></label>
         <button class="card-copy icon-button" data-copy={remote(a.web)} type="button" aria-label={'Copy WebP URL for '+assetTitle(a)} title="Copy WebP URL"><Icon name="copy" size={15}/></button>
       </article>)}
       </div>
@@ -38,5 +46,19 @@ const description=category?'Download '+label(category).toLowerCase()+' artwork f
     </main>
   </div>
   <dialog id="asset-dialog" aria-label="Asset preview"><div class="dialog-head"><span>ASSET INSPECTOR</span><button class="icon-button" id="close-dialog" type="button" aria-label="Close preview"><Icon name="close"/></button></div><div id="dialog-content" class="dialog-content"></div></dialog>
+  <dialog id="download-dialog" aria-labelledby="download-title">
+    <div class="dialog-head"><span>DOWNLOAD WORKSPACE</span><button class="icon-button" id="close-download" type="button" aria-label="Close downloads"><Icon name="close"/></button></div>
+    <div class="dialog-content download-panel">
+      <div class="detail-heading"><div><p class="eyebrow">EXPORT / LOCAL ARCHIVE</p><h2 id="download-title">Download assets</h2><p class="intro-copy">Files are fetched directly from GitHub and packaged on your device.</p></div></div>
+      <label class="download-field">Source <select id="download-scope"><option value="results">Current filtered results</option><option value="selected">My selection (across categories)</option><option value="categories">Choose categories</option></select></label>
+      <fieldset id="download-categories" hidden><legend>Categories</legend><div class="category-picks" id="category-picks"></div><button class="text-button" id="pick-all" type="button">Select all categories</button> <button class="text-button" id="pick-none" type="button">Clear</button></fieldset>
+      <label class="download-field">File format <select id="download-format"><option value="default">Default optimized WebP</option><option value="64">64 px WebP</option><option value="128">128 px WebP</option><option value="256">256 px WebP</option><option value="512">512 px WebP</option><option value="original">Original files</option><option value="all">All available variants + originals</option></select></label>
+      <label class="fallback-option"><input id="download-fallback" type="checkbox"/> Use default WebP when the chosen size is unavailable</label>
+      <p class="download-summary" id="download-summary" aria-live="polite">Loading file index…</p>
+      <div class="download-progress" id="download-progress" hidden><progress id="download-meter" value="0" max="1"></progress><p id="download-status" role="status"></p></div>
+      <div class="download-buttons"><button class="button primary" id="download-zip" type="button" disabled><Icon name="download"/> Download ZIP</button><button class="button secondary" id="download-json" type="button" disabled>Export JSON</button><button class="button secondary" id="download-paths" type="button" disabled><Icon name="copy" size={15}/> Copy paths</button><button class="button secondary" id="cancel-download" type="button" hidden>Cancel</button></div>
+      <p class="fineprint">For very large batches, use the <a href={ARCHIVE}>repository ZIP</a>. Exact-size files are never upscaled. GitHub may rate-limit requests.</p>
+    </div>
+  </dialog>
   <script>import '../scripts/catalog';</script>
 </Base>

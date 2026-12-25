@@ -23,7 +23,12 @@ jobs:
         with:
           node-version: '24'
       - run: npm --prefix site install --no-audit --no-fund
+      - run: npm --prefix site run test:unit
       - run: npm --prefix site run build
         env:
           SITE_URL: https://example.com
       - run: npm --prefix site run verify
+      - name: Install Chromium for smoke test
+        working-directory: site
+        run: npx playwright install --with-deps chromium
+      - run: npm --prefix site run test:browser

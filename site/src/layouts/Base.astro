@@ -2,8 +2,8 @@
 import '../styles/global.css';
 import Icon from '../components/Icon.astro';
 import { REPO, assets, fileCount } from '../lib/assets';
-interface Props {title:string;description:string;image?:string;active?:string;}
-const {title,description,image,active='library'}=Astro.props;
+interface Props {title:string;description:string;image?:string;active?:string;structuredData?:Record<string,unknown>;noindex?:boolean;}
+const {title,description,image,active='library',structuredData,noindex=false}=Astro.props;
 const canonical=Astro.site ? new URL(Astro.url.pathname,Astro.site).href : undefined;
 const preview=process.env.VERCEL_ENV==='preview';
 ---
@@ -16,12 +16,15 @@ const preview=process.env.VERCEL_ENV==='preview';
   <meta name="description" content={description} />
   <meta name="theme-color" content="#141718" />
   {canonical && <link rel="canonical" href={canonical} />}
-  {preview && <meta name="robots" content="noindex,nofollow" />}
+  {(preview||noindex) && <meta name="robots" content="noindex,nofollow" />}
+  {!preview&&!noindex&&<meta name="robots" content="index,follow,max-image-preview:large" />}
+  {structuredData&&<script type="application/ld+json" set:html={JSON.stringify(structuredData).replaceAll("<","\\u003c")} />}
   <meta property="og:type" content="website" />
   <meta property="og:title" content={title} />
   <meta property="og:description" content={description} />
   {canonical && <meta property="og:url" content={canonical} />}
   {image && <meta property="og:image" content={image} />}
+  <meta name="twitter:card" content={image?"summary_large_image":"summary"}/>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script is:inline>
     try {const saved=localStorage.getItem('cocimage-theme'); if(saved==='light'||saved==='dark') document.documentElement.dataset.theme=saved; } catch {}
