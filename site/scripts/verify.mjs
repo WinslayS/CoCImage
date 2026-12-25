@@ -40,6 +40,17 @@ const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8');
 assert.equal((sitemap.match(/<image:image>/g)||[]).length,manifest.files.length,'Image sitemap mismatch');
 assert.equal((sitemap.match(/<url>/g)||[]).length,manifest.files.length+index.categories.length+1+4+2,'Sitemap route count mismatch');
 assert(html.includes('rel="canonical"'),'Missing canonical URL');
+const mark=readFileSync(join(dist,'brand/mark.svg'),'utf8');
+assert.equal(readFileSync(join(dist,'favicon.svg'),'utf8'),mark,'Favicon and header brand diverged');
+assert(mark.includes('viewBox="0 0 64 64"')&&Buffer.byteLength(mark)<1024,'Invalid or oversized brand mark');
+for(const variant of ['stacked-dark','stacked-light','horizontal-dark','horizontal-light']){
+  const file=join(dist,'brand',variant+'.svg');
+  assert(existsSync(file)&&statSync(file).size<12*1024,'Missing or oversized brand variant '+variant);
+}
+for(const route of ['index.html','docs/index.html','404.html']){
+  const page=readFileSync(join(dist,route),'utf8');
+  assert(page.includes('src="/brand/mark.svg"')&&page.includes('href="/favicon.svg"'),'Missing shared branding: '+route);
+}
 assert(!html.includes('Repository ZIP')&&!html.includes('Integration guide')&&!html.includes('kind-filter')&&!html.includes('load-more'),'Redundant controls');
 assert(html.includes('download-dialog')&&html.includes('asset-select'),'Missing download workspace');
 assert(outputs.filter(p=>p.endsWith('.js')).every(p=>statSync(p).size<160*1024),'Oversized JS chunk');

@@ -11,7 +11,7 @@ From the repository root, using Node.js 24 LTS:
     npm --prefix site run build
     npm --prefix site run verify
 
-The build reads the root manifest and checks the existing asset files on disk for exact sizes. Only HTML, CSS, JS and a small SVG favicon are deployed. Game artwork, original files and the repository ZIP are requested from GitHub directly.
+The build reads the root manifest and checks the existing asset files on disk for exact sizes. Only HTML, CSS, JS and lightweight SVG branding are deployed. Game artwork, original files and the repository ZIP are requested from GitHub directly.
 
 ## Vercel
 
@@ -28,3 +28,12 @@ The full ZIP is GitHub's source archive, including code, manifest, originals and
 No automatic asset update or release workflow is introduced. Existing manual asset synchronization is unchanged. The site is built against the checked-out manifest; when assets change, rebuild the site. Stable asset IDs determine public asset URLs.
 
 The site's source is distinct from the original Supercell artwork. Review the applicable fan content policy before public redistribution.
+
+## Brand assets
+
+`site/public/brand/mark.svg` is the approved shield mark used in the shared header. `site/public/favicon.svg` mirrors it for browser tabs. The SVGs use the fixed brand colors #CDE894 and #202A16. Keep the existing interface theme tokens independent of the mark.
+
+- `stacked-dark.svg` / `stacked-light.svg`: mark, wordmark and subtitle for dark/light backgrounds.
+- `horizontal-dark.svg` / `horizontal-light.svg`: compact wordmark for dark/light backgrounds.
+
+All variants have transparent backgrounds; wordmark letters are vector outlines. These are project branding files, not game artwork, and are not part of the asset manifest or sync pipeline. The header uses accessible HTML text and a decorative SVG image rather than embedding a redundant wordmark image. Raster exports should be kept outside the deployed public directory.
