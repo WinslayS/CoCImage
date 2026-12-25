@@ -4,7 +4,7 @@
   "source_repository": "https://github.com/ClashKingInc/ClashKingAssets",
   "source_manifest_version": 2,
   "copyright": "Clash of Clans game imagery © Supercell",
-  "asset_count": 592,
+  "asset_count": 593,
   "failed_count": 0,
   "files": [
     {
@@ -1982,23 +1982,27 @@
       "id": "chests/chest",
       "slug": "chest",
       "category": "chests",
-      "name_en": "Chest",
+      "name_en": "Common Chest",
       "kind": "image",
       "level": null,
-      "source_path": "assets/chests/chest.webp",
-      "source_display_name": "chest",
+      "source_path": "Treasure_Chest_Common.webp",
+      "source_display_name": "Chest",
       "original": "originals/chests/chest.webp",
       "web": "web/chests/chest.webp",
       "variants": {
-        "64": "web/chests/chest-64.webp"
+        "64": "web/chests/chest-64.webp",
+        "128": "web/chests/chest-128.webp",
+        "256": "web/chests/chest-256.webp"
       },
       "dimensions": [
-        58,
-        72
+        384,
+        354
       ],
-      "bytes": 2870,
-      "sha256": "9936cbbf35d99950f84a6233cdad4fdb15e85b8d11a39958a898a9b7d5f272ac",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/chests/chest.webp"
+      "bytes": 112000,
+      "sha256": "bada9d0d3b9ca01dd8e1a7042acaf7cbc49563cb047198fa52a98431a4988aaa",
+      "source": "User-supplied Clash of Clans Wiki artwork",
+      "source_transform": "Removed cast shadow using alpha mask, cropped transparent margins; original RGB artwork retained.",
+      "reviewed_import": true
     },
     {
       "id": "chests/epic_chest",
@@ -2007,20 +2011,52 @@
       "name_en": "Epic Chest",
       "kind": "image",
       "level": null,
-      "source_path": "assets/chests/epic_chest.webp",
-      "source_display_name": "epic chest",
+      "source_path": "Treasure_Chest_Epic.webp",
+      "source_display_name": "Epic Chest",
       "original": "originals/chests/epic_chest.webp",
       "web": "web/chests/epic_chest.webp",
       "variants": {
-        "64": "web/chests/epic_chest-64.webp"
+        "64": "web/chests/epic_chest-64.webp",
+        "128": "web/chests/epic_chest-128.webp",
+        "256": "web/chests/epic_chest-256.webp",
+        "512": "web/chests/epic_chest-512.webp"
       },
       "dimensions": [
-        72,
-        80
+        631,
+        496
       ],
-      "bytes": 3478,
-      "sha256": "1733dc7dbd755e4f555f5c5529d159dc6a43382c5641649744d6fa02be80c584",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/chests/epic_chest.webp"
+      "bytes": 182458,
+      "sha256": "12c4eb70e7a10e91533a51fc926fc78f747cb08506a87ef59aaad33126cc3f87",
+      "source": "User-supplied Clash of Clans Wiki artwork",
+      "source_transform": "Removed cast shadow using alpha mask, cropped transparent margins; original RGB artwork retained.",
+      "reviewed_import": true
+    },
+    {
+      "id": "chests/legendary_chest",
+      "slug": "legendary_chest",
+      "category": "chests",
+      "name_en": "Legendary Chest",
+      "kind": "image",
+      "level": null,
+      "source_path": "Treasure_Chest_Legendary(1).webp",
+      "source_display_name": "Legendary Chest",
+      "original": "originals/chests/legendary_chest.webp",
+      "web": "web/chests/legendary_chest.webp",
+      "variants": {
+        "64": "web/chests/legendary_chest-64.webp",
+        "128": "web/chests/legendary_chest-128.webp",
+        "256": "web/chests/legendary_chest-256.webp",
+        "512": "web/chests/legendary_chest-512.webp"
+      },
+      "dimensions": [
+        833,
+        514
+      ],
+      "bytes": 239056,
+      "sha256": "2a9355aa243fc061f9a531ce31107c817e777097555023c0d9dd161ca59fe955",
+      "source": "User-supplied Clash of Clans Wiki artwork",
+      "source_transform": "Removed cast shadow using alpha mask, cropped transparent margins; original RGB artwork retained.",
+      "reviewed_import": true
     },
     {
       "id": "chests/rare_chest",
@@ -2029,20 +2065,25 @@
       "name_en": "Rare Chest",
       "kind": "image",
       "level": null,
-      "source_path": "assets/chests/rare_chest.webp",
-      "source_display_name": "rare chest",
+      "source_path": "Treasure_Chest_Rare.webp",
+      "source_display_name": "Rare Chest",
       "original": "originals/chests/rare_chest.webp",
       "web": "web/chests/rare_chest.webp",
       "variants": {
-        "64": "web/chests/rare_chest-64.webp"
+        "64": "web/chests/rare_chest-64.webp",
+        "128": "web/chests/rare_chest-128.webp",
+        "256": "web/chests/rare_chest-256.webp",
+        "512": "web/chests/rare_chest-512.webp"
       },
       "dimensions": [
-        74,
-        70
+        532,
+        424
       ],
-      "bytes": 3016,
-      "sha256": "fcd8451ae20652b4e8df1194790ce79e81f4911caa3702f60a1342ad329b858c",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/chests/rare_chest.webp"
+      "bytes": 114746,
+      "sha256": "20f02aead9baef247fb190ba09a012d19da4a956ec1ffae6557e0d82a778aeb2",
+      "source": "User-supplied Clash of Clans Wiki artwork",
+      "source_transform": "Removed cast shadow using alpha mask, cropped transparent margins; original RGB artwork retained.",
+      "reviewed_import": true
     },
     {
       "id": "clan_capital/spells/endless_haste_icon",
