@@ -4,7 +4,7 @@
   "source_repository": "https://github.com/ClashKingInc/ClashKingAssets",
   "source_manifest_version": 2,
   "copyright": "Clash of Clans game imagery © Supercell",
-  "asset_count": 586,
+  "asset_count": 592,
   "failed_count": 0,
   "files": [
     {
@@ -783,6 +783,56 @@
       "bytes": 45473,
       "sha256": "ac9a39d455c4482c7a44b923c4db08ac4a8199659de4a6e100691c5da81c624a",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_XP.png"
+    },
+    {
+      "id": "builder_base/baby_dragon_icon",
+      "slug": "baby_dragon_icon",
+      "category": "builder_base",
+      "name_en": "Baby Dragon",
+      "kind": "icon",
+      "level": null,
+      "source_path": "assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
+      "source_display_name": "Baby Dragon",
+      "original": "originals/builder_base/baby_dragon_icon.png",
+      "web": "web/builder_base/baby_dragon_icon.webp",
+      "variants": {
+        "64": "web/builder_base/baby_dragon_icon-64.webp",
+        "128": "web/builder_base/baby_dragon_icon-128.webp"
+      },
+      "dimensions": [
+        166,
+        166
+      ],
+      "bytes": 43945,
+      "sha256": "d9ce3c629393159c279c69326af73437cc9d96368513689d4c220bc751dc5f1d",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
+      "reviewed_import": true
+    },
+    {
+      "id": "builder_base/baby_dragon_portrait",
+      "slug": "baby_dragon_portrait",
+      "category": "builder_base",
+      "name_en": "Baby Dragon",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "external/builder_base/baby_dragon_portrait.png",
+      "source_display_name": "Baby Dragon",
+      "original": "originals/builder_base/baby_dragon_portrait.png",
+      "web": "web/builder_base/baby_dragon_portrait.webp",
+      "variants": {
+        "64": "web/builder_base/baby_dragon_portrait-64.webp",
+        "128": "web/builder_base/baby_dragon_portrait-128.webp",
+        "256": "web/builder_base/baby_dragon_portrait-256.webp",
+        "512": "web/builder_base/baby_dragon_portrait-512.webp"
+      },
+      "dimensions": [
+        1100,
+        1100
+      ],
+      "bytes": 654924,
+      "sha256": "6a49813102fb6eb89913eab06538b28be261d98bbdd2cbab46cfaf8a115210ac",
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/49530533191835",
+      "reviewed_import": true
     },
     {
       "id": "builder_base/heroes/battle_copter_icon",
@@ -1881,6 +1931,54 @@
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_9.png"
     },
     {
+      "id": "chests/2_star_snack_pack",
+      "slug": "2_star_snack_pack",
+      "category": "chests",
+      "name_en": "2-Star Snack Pack",
+      "kind": "image",
+      "level": null,
+      "source_path": "external/chests/2_star_snack_pack.png",
+      "source_display_name": "2-Star Snack Pack",
+      "original": "originals/chests/2_star_snack_pack.png",
+      "web": "web/chests/2_star_snack_pack.webp",
+      "variants": {
+        "64": "web/chests/2_star_snack_pack-64.webp"
+      },
+      "dimensions": [
+        95,
+        100
+      ],
+      "bytes": 17622,
+      "sha256": "20701416e2c3a2ddf8f4245ef7a2e8c29251bc40b5a3be601055ccd203023a05",
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+      "reviewed_import": true,
+      "source_transform": "Lossless crop of the left icon in the official two-icon image"
+    },
+    {
+      "id": "chests/5_star_snack_pack",
+      "slug": "5_star_snack_pack",
+      "category": "chests",
+      "name_en": "5-Star Snack Pack",
+      "kind": "image",
+      "level": null,
+      "source_path": "external/chests/5_star_snack_pack.png",
+      "source_display_name": "5-Star Snack Pack",
+      "original": "originals/chests/5_star_snack_pack.png",
+      "web": "web/chests/5_star_snack_pack.webp",
+      "variants": {
+        "64": "web/chests/5_star_snack_pack-64.webp"
+      },
+      "dimensions": [
+        95,
+        100
+      ],
+      "bytes": 19857,
+      "sha256": "3098fbfc86842b0d32cd2125127a399babb9220c1a51b2d1d7a87eda513cc21f",
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+      "reviewed_import": true,
+      "source_transform": "Lossless crop of the right icon in the official two-icon image"
+    },
+    {
       "id": "chests/chest",
       "slug": "chest",
       "category": "chests",
@@ -2958,6 +3056,29 @@
       "bytes": 11806,
       "sha256": "3b42e27509852b19babd8f87cf5df561aa719031c0d088250a00a004457c0e05",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/barbarian_puppet.webp"
+    },
+    {
+      "id": "equipment/blizzard_axe",
+      "slug": "blizzard_axe",
+      "category": "equipment",
+      "name_en": "Blizzard Axe",
+      "kind": "image",
+      "level": null,
+      "source_path": "external/equipment/blizzard_axe.webp",
+      "source_display_name": "Blizzard Axe",
+      "original": "originals/equipment/blizzard_axe.webp",
+      "web": "web/equipment/blizzard_axe.webp",
+      "variants": {
+        "64": "web/equipment/blizzard_axe-64.webp"
+      },
+      "dimensions": [
+        107,
+        114
+      ],
+      "bytes": 5396,
+      "sha256": "97612ac9ae937e38e9aee69a41bf5ca934e322aa2568a25871cb2f1307c94b36",
+      "source": "https://goblinsfarm.com/assets/art/equipment/blizzard-axe.webp",
+      "reviewed_import": true
     },
     {
       "id": "equipment/dark_crown",
@@ -7977,6 +8098,29 @@
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/clan_castle_slice.webp"
     },
     {
+      "id": "magic_snacks/loot_cart_lolly",
+      "slug": "loot_cart_lolly",
+      "category": "magic_snacks",
+      "name_en": "Loot Cart Lolly",
+      "kind": "image",
+      "level": null,
+      "source_path": "external/magic_snacks/loot_cart_lolly.png",
+      "source_display_name": "Loot Cart Lolly",
+      "original": "originals/magic_snacks/loot_cart_lolly.png",
+      "web": "web/magic_snacks/loot_cart_lolly.webp",
+      "variants": {
+        "64": "web/magic_snacks/loot_cart_lolly-64.webp"
+      },
+      "dimensions": [
+        64,
+        75
+      ],
+      "bytes": 10722,
+      "sha256": "74cb64fdeb882e02a09d1df02b399c6dc662ada19bff27f6ee487d28baaccb09",
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139524251",
+      "reviewed_import": true
+    },
+    {
       "id": "magic_snacks/mighty_morsel",
       "slug": "mighty_morsel",
       "category": "magic_snacks",
@@ -9188,20 +9332,21 @@
       "name_en": "Glowy Ore",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/glowy_ore.webp",
-      "source_display_name": "glowy ore",
+      "source_path": "images/other/ore/glowy-ore.png",
+      "source_display_name": "Glowy Ore",
       "original": "originals/resources/glowy_ore.webp",
       "web": "web/resources/glowy_ore.webp",
       "variants": {
         "64": "web/resources/glowy_ore-64.webp"
       },
       "dimensions": [
-        62,
-        66
+        107,
+        110
       ],
-      "bytes": 2730,
-      "sha256": "02e5b4ca5fe7edc8de35e882c5bbc8c27358ee6df2634afc689d86439bc6dd5e",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/glowy_ore.webp"
+      "bytes": 5508,
+      "sha256": "7c77b2c359e2b4638d82f60d37be309ced612833d2a5e87b60c9b6471e2c0788",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/glowy-ore.png",
+      "reviewed_import": true
     },
     {
       "id": "resources/gold",
@@ -9296,20 +9441,21 @@
       "name_en": "Shiny Ore",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/shiny_ore.webp",
-      "source_display_name": "shiny ore",
+      "source_path": "images/other/ore/shiny-ore.png",
+      "source_display_name": "Shiny Ore",
       "original": "originals/resources/shiny_ore.webp",
       "web": "web/resources/shiny_ore.webp",
       "variants": {
         "64": "web/resources/shiny_ore-64.webp"
       },
       "dimensions": [
-        66,
-        64
+        113,
+        105
       ],
-      "bytes": 2606,
-      "sha256": "a745afd14dcc2829bfab698bb8ed42ce30ee4caa0ec8632afea28eb1d603a5cb",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/shiny_ore.webp"
+      "bytes": 5154,
+      "sha256": "ad21338e01a40fbb4b9cfb7c02dc5e67fef32707ebe54e3ca089165596e990a8",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/shiny-ore.png",
+      "reviewed_import": true
     },
     {
       "id": "resources/sparky_stones",
@@ -9338,20 +9484,21 @@
       "name_en": "Starry Ore",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/starry_ore.webp",
-      "source_display_name": "starry ore",
+      "source_path": "images/other/ore/starry-ore.png",
+      "source_display_name": "Starry Ore",
       "original": "originals/resources/starry_ore.webp",
       "web": "web/resources/starry_ore.webp",
       "variants": {
         "64": "web/resources/starry_ore-64.webp"
       },
       "dimensions": [
-        62,
-        68
+        112,
+        118
       ],
-      "bytes": 2408,
-      "sha256": "c9fff338f70dfa29b836c28f4f43320040653f76dbc9523c6bb5d4561c87c157",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/starry_ore.webp"
+      "bytes": 4672,
+      "sha256": "cc64ec68a64102366c27d95b1c9bc0d894c71a46ac2c785f7fc8aa245c3c16f2",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/starry-ore.png",
+      "reviewed_import": true
     },
     {
       "id": "spells/angry_spell",
@@ -13619,19 +13766,91 @@
     }
   ],
   "failures": [],
-  "unavailable_supplementary": [
-    {
-      "path": "external/equipment/blizzard_axe.png",
-      "url": "https://clashcalc.com/assets/equipment/barbarian_king/BK_blizzard_axe.png",
-      "reason": "Download failed: https://clashcalc.com/assets/equipment/barbarian_king/BK_blizzard_axe.png"
-    },
-    {
-      "path": "external/builder_base/baby_dragon_icon.png",
-      "url": "https://media.githubusercontent.com/media/LOST-Family/LOSTAssets/main/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
-      "reason": "Image checksum mismatch: external/builder_base/baby_dragon_icon.png"
-    }
-  ],
+  "unavailable_supplementary": [],
   "temporary_troops_excluded": true,
   "cosmetics_excluded": true,
-  "event_only_items_excluded": true
+  "event_only_items_excluded": true,
+  "reviewed_import_results": [
+    {
+      "id": "resources/glowy_ore",
+      "status": "imported",
+      "dimensions": [
+        107,
+        110
+      ],
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/glowy-ore.png"
+    },
+    {
+      "id": "resources/shiny_ore",
+      "status": "imported",
+      "dimensions": [
+        113,
+        105
+      ],
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/shiny-ore.png"
+    },
+    {
+      "id": "resources/starry_ore",
+      "status": "imported",
+      "dimensions": [
+        112,
+        118
+      ],
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/starry-ore.png"
+    },
+    {
+      "id": "builder_base/baby_dragon_icon",
+      "status": "imported",
+      "dimensions": [
+        166,
+        166
+      ],
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png"
+    },
+    {
+      "id": "equipment/blizzard_axe",
+      "status": "imported",
+      "dimensions": [
+        107,
+        114
+      ],
+      "source": "https://goblinsfarm.com/assets/art/equipment/blizzard-axe.webp"
+    },
+    {
+      "id": "builder_base/baby_dragon_portrait",
+      "status": "imported",
+      "dimensions": [
+        1100,
+        1100
+      ],
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/49530533191835"
+    },
+    {
+      "id": "magic_snacks/loot_cart_lolly",
+      "status": "imported",
+      "dimensions": [
+        64,
+        75
+      ],
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139524251"
+    },
+    {
+      "id": "chests/2_star_snack_pack",
+      "status": "imported",
+      "dimensions": [
+        95,
+        100
+      ],
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259"
+    },
+    {
+      "id": "chests/5_star_snack_pack",
+      "status": "imported",
+      "dimensions": [
+        95,
+        100
+      ],
+      "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259"
+    }
+  ]
 }
