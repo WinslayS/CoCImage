@@ -1,0 +1,76 @@
+[
+  {
+    "id": "resources/glowy_ore",
+    "name": "Glowy Ore",
+    "kind": "image",
+    "local": "scripts/reviewed-assets/resources__glowy_ore.webp",
+    "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/glowy-ore.png",
+    "source_path": "images/other/ore/glowy-ore.png"
+  },
+  {
+    "id": "resources/shiny_ore",
+    "name": "Shiny Ore",
+    "kind": "image",
+    "local": "scripts/reviewed-assets/resources__shiny_ore.webp",
+    "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/shiny-ore.png",
+    "source_path": "images/other/ore/shiny-ore.png"
+  },
+  {
+    "id": "resources/starry_ore",
+    "name": "Starry Ore",
+    "kind": "image",
+    "local": "scripts/reviewed-assets/resources__starry_ore.webp",
+    "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/ore/starry-ore.png",
+    "source_path": "images/other/ore/starry-ore.png"
+  },
+  {
+    "id": "builder_base/baby_dragon_icon",
+    "name": "Baby Dragon",
+    "kind": "icon",
+    "local": "scripts/reviewed-assets/builder_base__baby_dragon_icon.png",
+    "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/builder-base/troops/baby-dragon/baby-dragon-icon.png",
+    "source_path": "assets/builder-base/troops/baby-dragon/baby-dragon-icon.png"
+  },
+  {
+    "id": "equipment/blizzard_axe",
+    "name": "Blizzard Axe",
+    "kind": "image",
+    "source": "https://goblinsfarm.com/assets/art/equipment/blizzard-axe.webp",
+    "source_path": "external/equipment/blizzard_axe.webp",
+    "url": "https://goblinsfarm.com/assets/art/equipment/blizzard-axe.webp"
+  },
+  {
+    "id": "builder_base/baby_dragon_portrait",
+    "name": "Baby Dragon",
+    "kind": "portrait",
+    "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/49530533191835",
+    "source_path": "external/builder_base/baby_dragon_portrait.png",
+    "url": "https://sc-clashofclans.zendesk.com/hc/article_attachments/49530533191835"
+  },
+  {
+    "id": "magic_snacks/loot_cart_lolly",
+    "name": "Loot Cart Lolly",
+    "kind": "image",
+    "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139524251",
+    "source_path": "external/magic_snacks/loot_cart_lolly.png",
+    "url": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139524251"
+  },
+  {
+    "id": "chests/2_star_snack_pack",
+    "name": "2-Star Snack Pack",
+    "kind": "image",
+    "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+    "source_path": "external/chests/2_star_snack_pack.png",
+    "url": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+    "split": "left"
+  },
+  {
+    "id": "chests/5_star_snack_pack",
+    "name": "5-Star Snack Pack",
+    "kind": "image",
+    "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+    "source_path": "external/chests/5_star_snack_pack.png",
+    "url": "https://sc-clashofclans.zendesk.com/hc/article_attachments/58611139535259",
+    "split": "right"
+  }
+]
