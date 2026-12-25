@@ -12,3 +12,11 @@ const {category=''}=Astro.props;
     </nav>
   </details>
 </aside>
+
+<dialog id="category-dialog" aria-labelledby="category-title">
+  <div class="category-drawer-head">
+    <div><h2 id="category-title">Browse library</h2><p>{category?label(category):'All assets'}</p></div>
+    <button class="icon-button" id="close-categories" type="button" aria-label="Close categories" autofocus><Icon name="close"/></button>
+  </div>
+  <div class="category-drawer-body" id="category-drawer-body"></div>
+</dialog>

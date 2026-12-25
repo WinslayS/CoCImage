@@ -17,8 +17,10 @@ const description=category?'Download '+label(category).toLowerCase()+' artwork f
       <div class="intro">
         <div><p class="eyebrow"><span class="status-dot"></span> THE ASSET LIBRARY <span class="intro-divider">/</span> {category?label(category).toUpperCase():'ALL COLLECTIONS'}</p><h1>{heading}<sup>{items.length}</sup></h1><p class="intro-copy">{category?description:'Original game artwork. Web-ready formats. Built for developers.'}</p><p class="intro-help">Open an asset or select files for download.</p></div>
       </div>
+      <div class="catalog-controls">
       <div class="catalog-tools">
         <div class="search-wrap"><Icon name="search"/><input id="asset-search" type="search" placeholder="Search name, category, or asset ID..." autocomplete="off" aria-label="Search assets"/><kbd>/</kbd></div>
+        <button class="button secondary category-toggle" id="category-toggle" hidden type="button" aria-haspopup="dialog" aria-controls="category-dialog" aria-expanded="false"><Icon name="menu" size={18}/><span>Categories</span></button>
         <button class="button secondary zip-button" id="zip-visible" hidden type="button"><Icon name="download"/> <span>Downloads</span></button>
       </div>
       <div class="catalog-refine" id="catalog-refine" hidden>
@@ -26,6 +28,7 @@ const description=category?'Download '+label(category).toLowerCase()+' artwork f
           {category&&sections.length>1&&sections.length<=8&&<div class="section-filters" aria-label="Filter by group"><button type="button" class="section-filter active" data-section="" aria-pressed="true">All</button>{sections.map(s=><button type="button" class="section-filter" data-section={s} aria-pressed="false">{s}</button>)}</div>}
         </div>
         <div class="selection-actions"><button class="text-button" type="button" id="select-results">Select results</button><button class="text-button" type="button" id="clear-selection">Clear</button><span class="selection-count" id="selected-count" role="status">0 selected</span></div>
+      </div>
       </div>
       <div class="result-line"><span id="result-count" aria-live="polite">{items.length} assets</span></div>
       <div class="asset-grid" id="asset-grid">

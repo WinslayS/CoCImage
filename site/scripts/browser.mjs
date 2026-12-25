@@ -91,7 +91,7 @@ try{
   const noOverflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Horizontal overflow at '+(await page.viewportSize()).width);
   const mark=page.locator('.brand-mark');
   assert(await mark.evaluate(img=>img.complete&&img.naturalWidth>0),'Brand failed to load');
-  for(const width of [320,360,390,640,768,1024]){
+  for(const width of [320,360,390,440,640,768,820,1024,1280]){
     await page.setViewportSize({width,height:844});
     await page.waitForFunction(()=>matchMedia('(max-width:640px)').matches=== (innerWidth<=640));
     await noOverflow();
@@ -101,17 +101,59 @@ try{
       assert(box&&box.x>=header.x-1&&box.x+box.width<=header.x+header.width+1,'Header content clipped at '+width);
     }
   }
-  await page.setViewportSize({width:320,height:700});
-  await page.waitForFunction(()=>!document.querySelector('.side-details').open);
-  await page.locator('.side-details summary').click();
-  assert(await page.locator('.side-details').evaluate(el=>el.open));
+
+  const toggle=page.locator('#category-toggle'),drawer=page.locator('#category-dialog');
+  assert(await page.locator('.sidebar').isVisible(),'Desktop sidebar missing');
+  assert(await toggle.isHidden(),'Desktop drawer toggle should be hidden');
+  await page.goto(base+'/');
+  await page.waitForSelector('#catalog-refine');
+  for(const width of [440,820,320]){
+    await page.setViewportSize({width,height:width===320?700:956});
+    await page.waitForFunction(()=>!document.querySelector('#category-toggle').hidden);
+    assert(await page.locator('.sidebar').isHidden(),'Mobile sidebar occupies the catalog');
+    assert(await drawer.isHidden(),'Category drawer opened automatically');
+    const scrollTest=await page.evaluate(()=>{
+      window.scrollTo(0,Math.min(800,document.documentElement.scrollHeight-innerHeight));
+      return window.scrollY;
+    });
+    if(scrollTest>0){
+      await page.waitForFunction(()=>Math.abs(document.querySelector('.topbar').getBoundingClientRect().top)<2);
+      const topbar=await page.locator('.topbar').boundingBox();
+      const controls=await page.locator('.catalog-controls').boundingBox();
+      assert(controls.y>=topbar.y+topbar.height-2&&controls.y<=topbar.y+topbar.height+2,'Catalog controls are not sticky');
+    }
+    await toggle.click();
+    await drawer.waitFor({state:'visible'});
+    assert.equal(await toggle.getAttribute('aria-expanded'),'true');
+    assert.equal(await drawer.locator('nav').count(),1);
+    const all=drawer.getByRole('link',{name:/All assets/});
+    assert(await all.evaluate(el=>el.getBoundingClientRect().height<=56),'All assets row stretched');
+    assert(await drawer.evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Drawer overflow');
+    assert(await drawer.locator('.category-drawer-body').evaluate(el=>el.clientHeight>0&&el.scrollHeight>el.clientHeight),'Drawer categories do not scroll independently');
+    await noOverflow();
+    await page.keyboard.press('Escape');
+    await drawer.waitFor({state:'hidden'});
+    assert.equal(await toggle.getAttribute('aria-expanded'),'false');
+    assert(await toggle.evaluate(el=>el===document.activeElement),'Drawer focus not restored');
+  }
+  await toggle.click();
+  await drawer.getByRole('link',{name:/Army/}).first().click();
+  await page.waitForURL('**/category/troops/');
+  await page.waitForSelector('#catalog-refine');
+  assert(await drawer.isHidden(),'Drawer stayed open on category navigation');
   await noOverflow();
-  await page.locator('.side-details summary').click();
+  await page.evaluate(()=>window.scrollTo(0,0));
   await page.locator('.theme-toggle').click();
   assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
   assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'),'#151917');
   assert(await page.locator('.theme-toggle').evaluate(el=>el.getBoundingClientRect().width>=44));
   await page.emulateMedia({reducedMotion:'reduce'});
+  await toggle.click();
+  await drawer.waitFor({state:'visible'});
+  assert.equal(await drawer.evaluate(el=>getComputedStyle(el).animationName),'none');
+  assert.equal(await drawer.evaluate(el=>getComputedStyle(el).transitionProperty),'none');
+  await page.locator('#close-categories').click();
+  await drawer.waitFor({state:'hidden'});
   await page.locator('.asset-card:visible [data-asset-link]').first().click();
   await page.waitForSelector('#asset-dialog [data-asset-detail]');
   assert.equal(await page.locator('#asset-dialog').evaluate(el=>getComputedStyle(el).animationName),'none');
