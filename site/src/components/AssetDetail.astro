@@ -1,13 +1,13 @@
 ---
 import Icon from './Icon.astro';
-import {type Asset,assetPath,assetTitle,categoryPath,label,remote,options,formatBytes,kind,REPO} from '../lib/assets';
+import {type Asset,assetPath,assetTitle,categoryPath,label,remote,options,formatBytes,kind,REPO,collection} from '../lib/assets';
 interface Props {asset:Asset;}
 const {asset:a}=Astro.props;
 const variants=options(a);
 const initial=variants[0];
 ---
 <section class="asset-detail" data-asset-detail>
-  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(a.category)}>{label(a.category)}</a> / {kind(a)}</p><h1>{a.name_en}</h1><p class="mono detail-id">{a.id}</p></div><a class="button secondary permalink" href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
+  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(collection(a))}>{label(collection(a))}</a> / {kind(a)}</p><h1>{a.name_en}</h1><p class="mono detail-id">{a.id}</p></div><a class="button secondary permalink" href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
   <div class="detail-grid">
     <div>
       <div class="detail-art checker" data-preview-background="checker"><img data-detail-image src={remote(initial.path)} alt={assetTitle(a)} decoding="async" referrerpolicy="no-referrer"/></div>
@@ -20,7 +20,7 @@ const initial=variants[0];
       </div>
       <div class="detail-actions"><a class="button primary" href={remote(initial.path)} data-download={initial.path.split('/').pop()} data-current-download><Icon name="download"/> Download</a><button type="button" class="button secondary" data-copy={remote(initial.path)} data-current-copy><Icon name="copy"/> Copy URL</button></div>
       <label class="url-label">Direct file URL<input class="mono" data-current-url readonly value={remote(initial.path)}/></label>
-      <div class="asset-facts"><span>Original dimensions</span><strong>{a.dimensions[0]} × {a.dimensions[1]} px</strong><span>Original file size</span><strong>{formatBytes(a.bytes)}</strong><span>Source</span><a href={a.source} target="_blank" rel="noopener noreferrer">Upstream <Icon name="arrow" size={13}/></a><span>Repository</span><a href={REPO+'/blob/main/'+a.original} target="_blank" rel="noopener noreferrer">Original file <Icon name="arrow" size={13}/></a></div>
+      <div class="asset-facts"><span>Original dimensions</span><strong>{a.dimensions[0]} × {a.dimensions[1]} px</strong><span>Original file size</span><strong>{formatBytes(a.bytes)}</strong><span>Repository</span><a href={REPO+'/blob/main/'+a.original} target="_blank" rel="noopener noreferrer">Original file <Icon name="arrow" size={13}/></a></div>
       <p class="fineprint">Downloads are fetched directly from GitHub. Artwork © Supercell.</p>
     </div>
   </div>

@@ -21,7 +21,7 @@ Set SITE_URL to the final public origin (for example https://your-project.vercel
 
 ## Downloads
 
-The full ZIP is GitHub's source archive, including code, manifest, originals and optimized variants. Downloads supports selected assets across categories, search results and category combinations, exact sizes, default fallback, originals and all variants. ZIP limits: 650 files and 64 MB; large exports use the repository archive. JSON and relative path exports are available. It does not create partial archives when downloads fail. No files are proxied through Vercel. GitHub Raw is not an unlimited production CDN; consumers should self-host downloaded images.
+The full ZIP is GitHub's source archive, including code, manifest, originals and optimized variants. Downloads supports selected assets across categories, search results and category combinations, exact sizes with automatic closest-available fallback, originals and all variants. ZIP limits: 650 files and 64 MB; large exports can be split into batches or obtained from GitHub. JSON and relative path exports are available. It does not create partial archives when downloads fail. No files are proxied through Vercel. GitHub Raw is not an unlimited production CDN; consumers should self-host downloaded images.
 
 ## Maintenance
 

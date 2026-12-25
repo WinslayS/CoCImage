@@ -34,7 +34,7 @@ const preview=process.env.VERCEL_ENV==='preview';
   <a class="skip" href="#main">Skip to content</a>
   <header class="topbar">
     <div class="topbar-inner">
-      <a class="brand" href="/" aria-label="CoCImage home"><span class="brand-mark"><Icon name="logo" size={23}/></span><span>CoC<span class="brand-accent">Image</span><small> / ASSETS</small></span></a>
+      <a class="brand" href="/" aria-label="CoCImage home"><span class="brand-mark"><Icon name="logo" size={23}/></span><span>CoC<span class="brand-accent">Image</span></span></a>
       <nav class="top-nav" aria-label="Main navigation">
         <a href="/" aria-current={active==='library'?'page':undefined}>Library</a>
         <a href="/docs/" aria-current={active==='docs'?'page':undefined}>Developers</a>
@@ -46,7 +46,7 @@ const preview=process.env.VERCEL_ENV==='preview';
     </div>
   </header>
   <slot />
-  <footer class="footer"><div><a href="/" class="footer-brand">CoCImage</a><span>{assets.length} assets · {fileCount.toLocaleString('en-US')} files</span></div><div><a href="/docs/#rights">Unofficial fan project</a><span>Game art © Supercell</span><a href={REPO}>Source</a></div></footer>
+  <footer class="footer"><div><a href="/" class="footer-brand">CoCImage</a><span>{assets.length} assets · {fileCount.toLocaleString('en-US')} files</span></div></footer>
   <div class="toast" role="status" aria-live="polite" hidden></div>
   <script>import '../scripts/common';</script>
 </body>

@@ -7,8 +7,8 @@ const remote=(path:string)=>RAW+path.split('/').map(encodeURIComponent).join('/'
 const pretty=(n:number)=>n<1024?n+' B':n<1024*1024?(n/1024).toFixed(1)+' KB':(n/1024/1024).toFixed(1)+' MB';
 export function initDownloads(getResults:()=>string[],getSelected:()=>string[]){
   const el=<T extends HTMLElement>(id:string)=>document.getElementById(id) as T|null;
-  const dialog=el<HTMLDialogElement>('download-dialog'),scope=el<HTMLSelectElement>('download-scope'),format=el<HTMLSelectElement>('download-format'),fallback=el<HTMLInputElement>('download-fallback'),picks=el<HTMLElement>('category-picks'),fieldset=el<HTMLElement>('download-categories'),summary=el<HTMLElement>('download-summary'),zip=el<HTMLButtonElement>('download-zip'),json=el<HTMLButtonElement>('download-json'),paths=el<HTMLButtonElement>('download-paths'),cancel=el<HTMLButtonElement>('cancel-download'),progress=el<HTMLElement>('download-progress'),meter=el<HTMLProgressElement>('download-meter'),status=el<HTMLElement>('download-status');
-  if(!dialog||!scope||!format||!fallback||!picks||!fieldset||!summary||!zip||!json||!paths||!cancel||!progress||!meter||!status)return;
+  const dialog=el<HTMLDialogElement>('download-dialog'),scope=el<HTMLSelectElement>('download-scope'),format=el<HTMLSelectElement>('download-format'),picks=el<HTMLElement>('category-picks'),fieldset=el<HTMLElement>('download-categories'),summary=el<HTMLElement>('download-summary'),zip=el<HTMLButtonElement>('download-zip'),json=el<HTMLButtonElement>('download-json'),paths=el<HTMLButtonElement>('download-paths'),cancel=el<HTMLButtonElement>('cancel-download'),progress=el<HTMLElement>('download-progress'),meter=el<HTMLProgressElement>('download-meter'),status=el<HTMLElement>('download-status');
+  if(!dialog||!scope||!format||!picks||!fieldset||!summary||!zip||!json||!paths||!cancel||!progress||!meter||!status)return;
   let index:Index|undefined,loading:Promise<Index>|undefined,controller:AbortController|undefined;
   const getAssets=()=>{
     if(!index)return [];
@@ -19,16 +19,15 @@ export function initDownloads(getResults:()=>string[],getSelected:()=>string[]){
     const ids=new Set(scope.value==='selected'?getSelected():getResults());
     return index.assets.filter(a=>ids.has(a.id));
   };
-  const getPlan=()=>planDownloads(getAssets(),format.value as DownloadFormat,fallback.checked);
+  const getPlan=()=>planDownloads(getAssets(),format.value as DownloadFormat);
   function refresh(){
     fieldset.hidden=scope.value!=='categories';
-    fallback.parentElement!.hidden=!['64','128','256','512'].includes(format.value);
     const busy=Boolean(controller);
-    for(const e of [scope,format,fallback,...picks.querySelectorAll<HTMLInputElement>('input'),...fieldset.querySelectorAll<HTMLButtonElement>('button')])e.disabled=busy;
+    for(const e of [scope,format,...picks.querySelectorAll<HTMLInputElement>('input'),...fieldset.querySelectorAll<HTMLButtonElement>('button')])e.disabled=busy;
     if(!index){zip.disabled=json.disabled=paths.disabled=true;return;}
     const plan=getPlan();
     const tooBig=plan.files.size>MAX_FILES||plan.bytes>MAX_BYTES;
-    const extras=[plan.missing?plan.missing+' unavailable (excluded)':'',plan.substituted?plan.substituted+' using default WebP':'',tooBig?'ZIP limit exceeded — narrow the selection or use repository ZIP':''].filter(Boolean);
+    const extras=[plan.missing?plan.missing+' unavailable (excluded)':'',plan.substituted?plan.substituted+' using closest available quality':'',tooBig?'ZIP limit exceeded — narrow the selection':''].filter(Boolean);
     summary.textContent=getAssets().length+' assets · '+plan.files.size+' files · '+pretty(plan.bytes)+(extras.length?' · '+extras.join(' · '):'');
     zip.disabled=busy||!plan.files.size||tooBig;json.disabled=paths.disabled=busy||!plan.files.size;cancel.hidden=!busy;
   }
@@ -51,7 +50,7 @@ export function initDownloads(getResults:()=>string[],getSelected:()=>string[]){
   }
   el('zip-visible')?.addEventListener('click',()=>void open('results'));
   el('open-selected')?.addEventListener('click',()=>void open('selected'));
-  for(const e of [scope,format,fallback,picks])e.addEventListener('change',refresh);
+  for(const e of [scope,format,picks])e.addEventListener('change',refresh);
   el('pick-all')?.addEventListener('click',()=>{for(const e of picks.querySelectorAll<HTMLInputElement>('input'))e.checked=true;refresh();});
   el('pick-none')?.addEventListener('click',()=>{for(const e of picks.querySelectorAll<HTMLInputElement>('input'))e.checked=false;refresh();});
   el('close-download')?.addEventListener('click',()=>{if(controller){controller.abort();return;}dialog.close();});

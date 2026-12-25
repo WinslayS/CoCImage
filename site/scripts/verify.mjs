@@ -9,6 +9,15 @@ const index=JSON.parse(readFileSync(join(dist,'download-index.json'),'utf8'));
 assert.equal(index.assets.length,manifest.files.length);
 const byId=new Map(index.assets.map(a=>[a.id,a]));
 assert.equal(byId.size,manifest.files.length);
+const leagueViews={'league-tier':'home_leagues','builder-base':'builder_leagues','capital-leagues':'capital_leagues','cwl':'cwl_leagues'};
+for(const a of manifest.files.filter(a=>a.category==='leagues')){
+  assert.equal(byId.get(a.id).category,leagueViews[a.id.split('/')[1]],'League assigned to wrong collection');
+}
+for(const cat of index.categories){
+  const html=readFileSync(join(dist,'category',cat.id.replaceAll('_','-'),'index.html'),'utf8');
+  assert.equal((html.match(/data-asset-link(?:\s|=|>)/g)||[]).length,index.assets.filter(a=>a.category===cat.id).length,'Wrong collection contents: '+cat.id);
+}
+for(const group of ['home-village','builder-village','capital-village','other'])assert(existsSync(join(dist,'category',group,'index.html')),'Missing main collection '+group);
 for(const a of manifest.files){
   const route='asset/'+a.id.split('/').map(x=>x.replaceAll('_','-')).join('/')+'/index.html';
   assert(!seen.has(route),'Duplicate route '+route);seen.add(route);
@@ -29,8 +38,9 @@ const html=readFileSync(join(dist,'index.html'),'utf8');
 assert.equal((html.match(/data-asset-link(?:\s|=|>)/g)||[]).length,manifest.files.length,'Catalog count differs');
 const sitemap=readFileSync(join(dist,'sitemap.xml'),'utf8');
 assert.equal((sitemap.match(/<image:image>/g)||[]).length,manifest.files.length,'Image sitemap mismatch');
-assert.equal((sitemap.match(/<url>/g)||[]).length,manifest.files.length+new Set(manifest.files.map(a=>a.category)).size+2,'Sitemap route count mismatch');
+assert.equal((sitemap.match(/<url>/g)||[]).length,manifest.files.length+index.categories.length+1+4+2,'Sitemap route count mismatch');
 assert(html.includes('rel="canonical"'),'Missing canonical URL');
+assert(!html.includes('Repository ZIP')&&!html.includes('Integration guide')&&!html.includes('kind-filter')&&!html.includes('load-more'),'Redundant controls');
 assert(html.includes('download-dialog')&&html.includes('asset-select'),'Missing download workspace');
 assert(outputs.filter(p=>p.endsWith('.js')).every(p=>statSync(p).size<160*1024),'Oversized JS chunk');
 console.log('Verified '+seen.size+' asset pages, '+expected.size+' source files, '+outputs.length+' static output files; no raster assets served by Vercel.');

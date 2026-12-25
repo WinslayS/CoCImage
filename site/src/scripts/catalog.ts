@@ -1,19 +1,16 @@
 import {notify} from './common';
 import {initDownloads} from './downloads';
 const search=document.querySelector<HTMLInputElement>('#asset-search');
-const filter=document.querySelector<HTMLSelectElement>('#kind-filter');
-const groupFilter=document.querySelector<HTMLSelectElement>('#group-filter');
-const sort=document.querySelector<HTMLSelectElement>('#sort-filter');
 const grid=document.querySelector<HTMLElement>('#asset-grid');
 const cards=Array.from(document.querySelectorAll<HTMLElement>('.asset-card'));
-const more=document.querySelector<HTMLButtonElement>('#load-more');
+const buttons=Array.from(document.querySelectorAll<HTMLButtonElement>('[data-section]'));
+const sentinel=document.querySelector<HTMLElement>('#scroll-sentinel');
 const result=document.querySelector<HTMLElement>('#result-count');
 const empty=document.querySelector<HTMLElement>('#empty-state');
 const details=document.querySelector<HTMLDetailsElement>('.side-details');
 const dialog=document.querySelector<HTMLDialogElement>('#asset-dialog');
 const content=document.querySelector<HTMLElement>('#dialog-content');
-let limit=48;
-let matches=cards;
+let section='',rendered=0,lastHeading='',matches=cards;
 let selected=new Set<string>();
 try{const stored:unknown=JSON.parse(sessionStorage.getItem('cocimage-selection')||'[]');if(Array.isArray(stored))selected=new Set(stored.filter((s):s is string=>typeof s==='string'));}catch{}
 function updateSelection(){
@@ -27,53 +24,70 @@ function updateSelection(){
   const count=document.querySelector('#selected-count');if(count)count.textContent=selected.size+' selected';
   const clear=document.querySelector<HTMLButtonElement>('#clear-selection');if(clear)clear.disabled=selected.size===0;
 }
-function render(reset=false){
-  if(reset)limit=48;
-  const words=(search?.value||'').trim().toLowerCase().split(/[\s_-]+/).filter(Boolean);
-  matches=cards.filter(c=>words.every(w=>c.dataset.search?.includes(w))&&(!filter?.value||c.dataset.kind===filter.value)&&(!groupFilter?.value||c.dataset.group===groupFilter.value));
-  if(sort?.value==='az'||sort?.value==='za'){
-    const sign=sort.value==='az'?1:-1;
-    matches.sort((a,b)=>sign*((a.dataset.name||'').localeCompare(b.dataset.name||'','en',{numeric:true})||(a.dataset.id||'').localeCompare(b.dataset.id||'')));
-  }
-  const visible=matches.slice(0,limit);
-  const visibleSet=new Set(visible);
-  grid?.querySelectorAll('.group-heading').forEach(n=>n.remove());
-  for(const c of cards)c.hidden=!visibleSet.has(c);
-  let last='';
-  const fragment=document.createDocumentFragment();
-  for(const c of visible){
+function appendBatch(){
+  if(!grid)return;
+  const end=Math.min(rendered+48,matches.length),fragment=document.createDocumentFragment();
+  for(const c of matches.slice(rendered,end)){
     const heading=c.dataset.heading||'';
-    if((!sort?.value||sort.value==='game')&&!words.length&&heading!==last){
-      const h=document.createElement('h2');h.className='group-heading';h.textContent=heading;fragment.append(h);last=heading;
+    if(heading!==lastHeading){
+      const h=document.createElement('h2');h.className='group-heading';h.textContent=heading;fragment.append(h);lastHeading=heading;
     }
     const img=c.querySelector<HTMLImageElement>('img[data-src]');
     if(img&&!img.hasAttribute('src')){
       if(img.dataset.srcset)img.srcset=img.dataset.srcset;
       if(img.dataset.src)img.src=img.dataset.src;
     }
-    fragment.append(c);
+    c.hidden=false;fragment.append(c);
   }
-  grid?.prepend(fragment);
-  if(result)result.textContent=matches.length+' '+(matches.length===1?'asset':'assets')+(matches.length>limit?' · showing '+limit:'');
-  if(more){more.hidden=matches.length<=limit;more.textContent='Show '+Math.min(48,Math.max(0,matches.length-limit))+' more';}
+  // Existing hidden cards remain in the DOM for accessible static links.
+  const next=grid.querySelector('.asset-card[hidden]');
+  grid.insertBefore(fragment,next||null);
+  rendered=end;
+  if(sentinel)sentinel.hidden=rendered>=matches.length;
+}
+let observer:IntersectionObserver|undefined;
+function observe(){
+  if(!sentinel)return;
+  observer?.disconnect();
+  if(rendered>=matches.length)return;
+  if('IntersectionObserver' in window){
+    observer=new IntersectionObserver(entries=>{
+      if(entries.some(e=>e.isIntersecting)){observer?.disconnect();appendBatch();observe();}
+    },{rootMargin:'0px 0px 320px 0px'});
+    observer.observe(sentinel);
+  }else{
+    // Compatibility fallback without a manual button.
+    while(rendered<matches.length)appendBatch();
+  }
+}
+function render(){
+  const words=(search?.value||'').trim().toLowerCase().split(/[\s_-]+/).filter(Boolean);
+  matches=cards.filter(c=>words.every(w=>c.dataset.search?.includes(w))&&(!section||c.dataset.group===section));
+  observer?.disconnect();
+  grid?.querySelectorAll('.group-heading').forEach(n=>n.remove());
+  for(const c of cards)c.hidden=true;
+  rendered=0;lastHeading='';appendBatch();observe();
+  if(result)result.textContent=matches.length+' '+(matches.length===1?'asset':'assets');
   if(empty)empty.hidden=matches.length!==0;
   const selectResults=document.querySelector<HTMLButtonElement>('#select-results');if(selectResults)selectResults.disabled=!matches.length;
+  for(const b of buttons){const active=(b.dataset.section||'')===section;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));}
 }
 const params=new URLSearchParams(location.search);
 if(search)search.value=params.get('q')||'';
-if(filter&&Array.from(filter.options).some(o=>o.value===params.get('type')))filter.value=params.get('type')||'';
-if(sort&&Array.from(sort.options).some(o=>o.value===params.get('sort')))sort.value=params.get('sort')||'game';
-if(groupFilter&&Array.from(groupFilter.options).some(o=>o.value===params.get('group')))groupFilter.value=params.get('group')||'';
+const initial=params.get('group')||'';
+const oldGroups:Record<string,string>={regular:'Regular troops',dark:'Dark troops',super:'Super troops',siege:'Siege machines',squads:'Squads',other:'Other troops'};
+const requested=oldGroups[initial]||initial;
+if(buttons.some(b=>b.dataset.section===requested))section=requested;
 function updateQuery(){
   const url=new URL(location.href);
-  for(const [key,value] of [['q',search?.value.trim()],['type',filter?.value],['sort',sort?.value==='game'?'':sort?.value],['group',groupFilter?.value]]){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
+  for(const key of ['type','sort'])url.searchParams.delete(key);
+  for(const [key,value] of [['q',search?.value.trim()],['group',section]]){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
   history.replaceState(null,'',url);
 }
 let typing:ReturnType<typeof setTimeout>;
-search?.addEventListener('input',()=>{clearTimeout(typing);typing=setTimeout(()=>{render(true);updateQuery();},90);});
-for(const el of [filter,sort,groupFilter])el?.addEventListener('change',()=>{render(true);updateQuery();});
-more?.addEventListener('click',()=>{const old=limit;limit+=48;render();matches[old]?.querySelector<HTMLElement>('a')?.focus({preventScroll:true});});
-document.querySelector('#clear-search')?.addEventListener('click',()=>{if(search)search.value='';if(filter)filter.value='';if(groupFilter)groupFilter.value='';render(true);updateQuery();search?.focus();});
+search?.addEventListener('input',()=>{clearTimeout(typing);typing=setTimeout(()=>{render();updateQuery();},90);});
+for(const b of buttons)b.addEventListener('click',()=>{section=b.dataset.section||'';render();updateQuery();});
+document.querySelector('#clear-search')?.addEventListener('click',()=>{if(search)search.value='';section='';render();updateQuery();search?.focus();});
 document.querySelector('#select-results')?.addEventListener('click',()=>{for(const c of matches)if(c.dataset.id)selected.add(c.dataset.id);updateSelection();});
 document.querySelector('#clear-selection')?.addEventListener('click',()=>{selected.clear();updateSelection();});
 grid?.addEventListener('change',e=>{

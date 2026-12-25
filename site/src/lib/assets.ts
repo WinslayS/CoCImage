@@ -13,14 +13,15 @@ export const REPO = 'https://github.com/WinslayS/CoCImage';
 export const RAW = 'https://raw.githubusercontent.com/WinslayS/CoCImage/main/';
 export const ARCHIVE = 'https://github.com/WinslayS/CoCImage/archive/refs/heads/main.zip';
 export const groups = [
-  {name:'Home Village', ids:['troops','heroes','equipment','spells','pets','town_halls','guardians','helpers']},
-  {name:'Other villages', ids:['builder_base','builder_halls','clan_capital','capital_halls']},
-  {name:'Game interface', ids:['leagues','resources','magic_items','magic_snacks','chests','battle_ui','clan_labels','player_labels']}
+  {id:'home_village',name:'Home Village', ids:['troops','heroes','equipment','spells','pets','town_halls','guardians','helpers','home_leagues']},
+  {id:'builder_village',name:'Builder Base', ids:['builder_base','builder_halls','builder_leagues']},
+  {id:'capital_village',name:'Clan Capital', ids:['clan_capital','capital_halls','capital_leagues']},
+  {id:'other',name:'Other', ids:['cwl_leagues','resources','magic_items','magic_snacks','chests','battle_ui','clan_labels','player_labels']}
 ];
 export const names: Record<string,string> = {
-  troops:'Troops & siege', heroes:'Heroes', equipment:'Equipment', spells:'Spells', pets:'Pets',
-  town_halls:'Town Halls', guardians:'Guardians', helpers:'Helpers', builder_base:'Builder Base',
-  builder_halls:'Builder Halls', clan_capital:'Clan Capital', capital_halls:'Capital Halls',
+  home_village:'Home Village',builder_village:'Builder Base',capital_village:'Clan Capital',other:'Other',home_leagues:'Ranked leagues',builder_leagues:'Builder leagues',capital_leagues:'Capital leagues',cwl_leagues:'Clan War Leagues',troops:'Army', heroes:'Heroes', equipment:'Equipment', spells:'Spells', pets:'Pets',
+  town_halls:'Town Halls', guardians:'Guardians', helpers:'Helpers', builder_base:'Builder army',
+  builder_halls:'Builder Halls', clan_capital:'Capital army', capital_halls:'Capital Halls',
   leagues:'Leagues', resources:'Resources', magic_items:'Magic items', magic_snacks:'Magic snacks',
   chests:'Chests', battle_ui:'Battle UI', clan_labels:'Clan labels', player_labels:'Player labels'
 };
@@ -55,11 +56,42 @@ export function troopGroup(a:Asset) {
   const slug=a.slug.replace(/_(icon|portrait)$/,'');
   return Object.keys(troopGroups).find(g=>troopGroups[g].includes(slug))||'other';
 }
+export function collection(a:Asset){
+  if(a.category!=='leagues')return a.category;
+  return ({'league-tier':'home_leagues','builder-base':'builder_leagues','capital-leagues':'capital_leagues','cwl':'cwl_leagues'} as Record<string,string>)[a.id.split('/')[1]]||'leagues';
+}
 const categoryOrder=groups.flatMap(g=>g.ids);
-const leagueOrder=['skeleton','barbarian','archer','wizard','valkyrie','witch','golem','pekka','titan','dragon','electro','legend'];
+export function inView(a:Asset,view:string){
+  return !view||a.category===view||collection(a)===view||Boolean(groups.find(g=>g.id===view)?.ids.includes(collection(a)));
+}
+const spellGroups={dark:['poison','earthquake','haste','skeleton','bat','overgrowth'],elixir:['lightning','healing','rage','jump','freeze','clone','invisibility','recall']};
+const equipmentGroups:Record<string,string[]> = {
+ 'Barbarian King':['barbarian_puppet','rage_vial','earthquake_boots','vampstache','giant_gauntlet','spiky_ball','snake_bracelet'],
+ 'Archer Queen':['archer_puppet','invisibility_vial','giant_arrow','healer_puppet','frozen_arrow','magic_mirror','action_figure'],
+ 'Grand Warden':['eternal_tome','life_gem','rage_gem','healing_tome','fireball','lavaloon_puppet','heroic_torch'],
+ 'Royal Champion':['royal_gem','seeking_shield','hog_rider_puppet','haste_vial','rocket_spear','electro_boots'],
+ 'Minion Prince':['henchmen_puppet','dark_orb','metal_pants','noble_iron','dark_crown']
+};
+export function displayGroup(a:Asset):string{
+  const c=collection(a),s=a.slug;
+  if(c==='troops')return troopGroupNames[troopGroup(a)];
+  if(c==='builder_base')return /^(battle_machine|battle_copter)_/.test(s)?'Builder heroes':'Builder troops';
+  if(c==='clan_capital')return a.kind==='spell_icon'?'Capital spells':/^(flying_fortress|mega_sparky|mountain_golem)_/.test(s)?'Mega troops':'Capital troops';
+  if(c==='spells'){const n=s.replace(/_spell$/,'');return spellGroups.elixir.includes(n)?'Elixir spells':spellGroups.dark.includes(n)?'Dark Elixir spells':'Other spells';}
+  if(c==='equipment')return Object.keys(equipmentGroups).find(k=>equipmentGroups[k].includes(s))||'Other equipment';
+  if(c==='magic_items')return s.startsWith('book_')?'Books':s.startsWith('hammer_')?'Hammers':s.startsWith('rune_')?'Runes':s.endsWith('_potion')?'Potions':'Other magic items';
+  if(c==='resources')return /_ore$/.test(s)?'Ores':/_medals$/.test(s)?'Medals':s.startsWith('builder_')?'Builder resources':s==='capital_gold'?'Capital resources':'Other resources';
+  if(c==='battle_ui')return s.startsWith('icon_bb_')?'Builder Base UI':s.startsWith('icon_cc_')?'Clan Capital UI':s.startsWith('icon_hv_')?'Home Village UI':'Shared UI';
+  return label(c);
+}
+const sectionOrder=['Regular troops','Dark troops','Super troops','Squads','Siege machines','Other troops','Builder troops','Builder heroes','Capital troops','Mega troops','Capital spells','Elixir spells','Dark Elixir spells','Other spells','Barbarian King','Archer Queen','Minion Prince','Grand Warden','Royal Champion','Other equipment','Books','Potions','Runes','Hammers','Other magic items','Other resources','Builder resources','Capital resources','Ores','Medals','Home Village UI','Builder Base UI','Clan Capital UI','Shared UI'];
+const sectionRank=(s:string)=>{const i=sectionOrder.indexOf(s);return i<0?999:i;};
+const leagueOrder=['unranked','skeleton','barbarian','archer','wizard','valkyrie','witch','golem','pekka','titan','dragon','electro','legend'];
 export function compareAssets(a:Asset,b:Asset){
-  const c=categoryOrder.indexOf(a.category)-categoryOrder.indexOf(b.category);
+  const c=categoryOrder.indexOf(collection(a))-categoryOrder.indexOf(collection(b));
   if(c)return c;
+  const sa=displayGroup(a),sb=displayGroup(b);
+  const section=sectionRank(sa)-sectionRank(sb)||sa.localeCompare(sb);if(section)return section;
   if(a.category==='troops'){
     const ga=troopGroup(a),gb=troopGroup(b);
     const order=Object.keys(troopGroupNames);
@@ -77,22 +109,25 @@ export function compareAssets(a:Asset,b:Asset){
     if(family(a).endsWith('league-tier')){
       const index=(x:Asset)=>{const i=leagueOrder.indexOf(x.slug.split('_')[0]);return i<0?99:i;};
       const d=index(a)-index(b);if(d)return d;
+    } else {
+      const order=collection(a)==='builder_leagues'?['wood','clay','stone','copper','brass','iron','steel','titanium','platinum','emerald','ruby','diamond']:['unranked','bronze','silver','gold','crystal','master','champion','titan','legend'];
+      const rank=(x:Asset)=>{const i=order.indexOf(x.slug.split('_')[0]);return i<0?999:i;};const d=rank(a)-rank(b);if(d)return d;
     }
   }
   return a.name_en.localeCompare(b.name_en,'en',{numeric:true})||a.id.localeCompare(b.id);
 }
 export const assets=manifest.files.slice().sort(compareAssets);
-if(assets.some(a=>!categoryOrder.includes(a.category)))throw Error('Unknown asset category');
+if(assets.some(a=>!categoryOrder.includes(collection(a))))throw Error('Unknown asset category');
 if (manifest.asset_count!==assets.length || new Set(assets.map(a=>a.id)).size!==assets.length || new Set(assets.map(assetPath)).size!==assets.length) throw Error('Invalid asset manifest');
-export const categories = groups.flatMap(g=>g.ids).filter(id=>assets.some(a=>a.category===id));
-export const counts = Object.fromEntries(categories.map(id=>[id,assets.filter(a=>a.category===id).length]));
+export const categories=categoryOrder.filter(id=>assets.some(a=>collection(a)===id));
+export const views=[...categories,'leagues',...groups.map(g=>g.id)];
+export const counts=Object.fromEntries(views.map(id=>[id,assets.filter(a=>inView(a,id)).length]));
 export const fileCount = new Set(assets.flatMap(a=>[a.original,a.web,...Object.values(a.variants)])).size;
 export function preview(a:Asset){return a.variants['128'] || a.variants['64'] || a.web;}
 export function previewSet(a:Asset){return ['128','256'].filter(s=>a.variants[s]).map(s=>remote(a.variants[s])+' '+(Number(s)/128)+'x').join(',')||undefined;}
-export function displayGroup(a:Asset){return a.category==='troops'?troopGroupNames[troopGroup(a)]:label(a.category);}
 export function kind(a:Asset){return a.kind==='image' ? 'Image' : a.kind.replaceAll('_',' ').replace(/^./, c=>c.toUpperCase());}
 export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}
 export function options(a:Asset) {
   return [{label:'WebP · default',path:a.web,bytes:fileBytes(a.web)},...Object.entries(a.variants).sort(([a],[b])=>Number(a)-Number(b)).map(([size,path])=>({label:size+' px · WebP',path,bytes:fileBytes(path)})),{label:'Original · '+a.original.split('.').pop()!.toUpperCase(),path:a.original,bytes:fileBytes(a.original)}];
 }
-export const totalPaths = ['/', '/docs/', ...categories.map(categoryPath), ...assets.map(assetPath)];
+export const totalPaths = ['/', '/docs/', ...views.map(categoryPath), ...assets.map(assetPath)];

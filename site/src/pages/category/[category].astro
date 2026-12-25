@@ -1,7 +1,7 @@
 ---
 import Catalog from '../../components/Catalog.astro';
-import {categories} from '../../lib/assets';
-export function getStaticPaths(){return categories.map(category=>({params:{category:category.replaceAll('_','-')},props:{category}}));}
+import {views} from '../../lib/assets';
+export function getStaticPaths(){return views.map(category=>({params:{category:category.replaceAll('_','-')},props:{category}}));}
 const {category}=Astro.props;
 ---
 <Catalog category={category}/>

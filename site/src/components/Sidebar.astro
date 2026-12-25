@@ -8,8 +8,7 @@ const {category=''}=Astro.props;
     <summary>Browse library <Icon name="menu" size={16}/></summary>
     <nav aria-label="Asset categories">
       <a class:list={['side-link',!category&&'selected']} href="/" aria-current={!category?'page':undefined}><Icon name="grid" size={16}/><span>All assets</span><small>{assets.length}</small></a>
-      {groups.map(g=><div class="side-group"><h2>{g.name}</h2>{g.ids.filter(id=>categories.includes(id)).map(id=><a href={categoryPath(id)} class:list={['side-link',category===id&&'selected']} aria-current={category===id?'page':undefined}><span>{label(id)}</span><small>{counts[id]}</small></a>)}</div>)}
+      {groups.map(g=><div class="side-group"><h2><a href={categoryPath(g.id)} class:list={['side-parent',category===g.id&&'selected']} aria-current={category===g.id?'page':undefined}>{g.name}<small>{counts[g.id]}</small></a></h2>{g.ids.filter(id=>categories.includes(id)).map(id=><a href={categoryPath(id)} class:list={['side-link',category===id&&'selected']} aria-current={category===id?'page':undefined}><span>{label(id)}</span><small>{counts[id]}</small></a>)}</div>)}
     </nav>
   </details>
-  <a class="side-docs" href="/docs/">Integration guide <Icon name="arrow" size={14}/></a>
 </aside>

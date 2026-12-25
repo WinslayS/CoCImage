@@ -19,3 +19,7 @@ dialog{background:var(--surface);color:var(--text);border:1px solid var(--line);
 @media(max-width:640px){.catalog-refine{gap:7px}.selection-actions{gap:7px}.asset-name{font-size:12px}.asset-meta{font-size:10px}.card-select{opacity:1;top:5px;left:5px;width:23px;height:23px}.group-heading{font-size:10px}.download-buttons .button{flex:1}.category-picks{gap:4px 8px}.category-picks label{font-size:11px}}
 
 @media (min-width:641px){.sidebar{scrollbar-gutter:stable}}
+
+/* Compact navigation and purpose-based filters. */
+.side-parent{display:flex;align-items:center;justify-content:space-between;gap:7px;padding:5px 8px 5px 0;color:var(--text);font-weight:650;font-size:11px;letter-spacing:.065em}.side-parent small{color:var(--faint);font:10px var(--mono)}.side-parent:hover,.side-parent.selected{color:var(--accent)}.section-filters{display:flex;flex-wrap:wrap;gap:5px}.section-filter{background:transparent;border:1px solid var(--line);border-radius:4px;padding:5px 9px;color:var(--muted);font-size:11px;line-height:1.5}.section-filter:hover{color:var(--text);border-color:var(--faint)}.section-filter.active{border-color:var(--accent);color:var(--accent);background:var(--surface-raised)}.catalog-refine{justify-content:space-between}.selection-actions{margin-left:auto}.scroll-sentinel{height:1px;pointer-events:none}.side-group h2{margin-bottom:5px}.footer{justify-content:flex-start}.catalog .intro{margin-bottom:25px}
+@media(max-width:640px){.section-filters{gap:4px}.section-filter{padding:5px 7px}.side-parent{font-size:10px}.selection-actions{margin-left:0}}
