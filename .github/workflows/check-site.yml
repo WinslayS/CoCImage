@@ -1,0 +1,29 @@
+name: Check static CoCImage site
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - 'site/**'
+      - 'vercel.json'
+      - '.github/workflows/check-site.yml'
+  pull_request:
+    paths:
+      - 'site/**'
+      - 'vercel.json'
+      - '.github/workflows/check-site.yml'
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+      - run: npm --prefix site install --no-audit --no-fund
+      - run: npm --prefix site run build
+        env:
+          SITE_URL: https://example.com
+      - run: npm --prefix site run verify

@@ -1,0 +1,28 @@
+---
+import Icon from './Icon.astro';
+import {type Asset,assetPath,assetTitle,categoryPath,label,remote,options,formatBytes,kind,REPO} from '../lib/assets';
+interface Props {asset:Asset;}
+const {asset:a}=Astro.props;
+const variants=options(a);
+const initial=variants[0];
+---
+<section class="asset-detail" data-asset-detail>
+  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(a.category)}>{label(a.category)}</a> / {kind(a)}</p><h1>{a.name_en}</h1><p class="mono detail-id">{a.id}</p></div><a class="button secondary permalink" href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
+  <div class="detail-grid">
+    <div>
+      <div class="detail-art checker" data-preview-background="checker"><img data-detail-image src={remote(initial.path)} alt={assetTitle(a)} decoding="async" referrerpolicy="no-referrer"/></div>
+      <div class="preview-tools"><span data-pixel-size>Preview · WebP</span><div aria-label="Preview background"><button type="button" class="swatch checker active" data-background="checker" aria-label="Transparent grid" aria-pressed="true"></button><button type="button" class="swatch white" data-background="white" aria-label="White background" aria-pressed="false"></button><button type="button" class="swatch black" data-background="black" aria-label="Dark background" aria-pressed="false"></button></div></div>
+    </div>
+    <div class="detail-controls">
+      <h2>Choose file</h2><p>Pre-generated sizes, without upscaling.</p>
+      <div class="file-options" role="group" aria-label="Available file variants">
+        {variants.map((v,i)=><button type="button" class:list={['file-option',i===0&&'active']} aria-pressed={i===0?'true':'false'} data-variant={remote(v.path)} data-filename={v.path.split('/').pop()}><span>{v.label}</span><small>{formatBytes(v.bytes)}</small></button>)}
+      </div>
+      <div class="detail-actions"><a class="button primary" href={remote(initial.path)} data-download={initial.path.split('/').pop()} data-current-download><Icon name="download"/> Download</a><button type="button" class="button secondary" data-copy={remote(initial.path)} data-current-copy><Icon name="copy"/> Copy URL</button></div>
+      <label class="url-label">Direct file URL<input class="mono" data-current-url readonly value={remote(initial.path)}/></label>
+      <div class="asset-facts"><span>Original dimensions</span><strong>{a.dimensions[0]} × {a.dimensions[1]} px</strong><span>Original file size</span><strong>{formatBytes(a.bytes)}</strong><span>Source</span><a href={a.source} target="_blank" rel="noopener noreferrer">Upstream <Icon name="arrow" size={13}/></a><span>Repository</span><a href={REPO+'/blob/main/'+a.original} target="_blank" rel="noopener noreferrer">Original file <Icon name="arrow" size={13}/></a></div>
+      <p class="fineprint">Downloads are fetched directly from GitHub. Artwork © Supercell.</p>
+    </div>
+  </div>
+  <noscript><h2>Download files</h2>{variants.map(v=><p><a href={remote(v.path)}>{v.label} — {formatBytes(v.bytes)}</a></p>)}</noscript>
+</section>

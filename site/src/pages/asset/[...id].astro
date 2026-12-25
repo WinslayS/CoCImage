@@ -1,0 +1,12 @@
+---
+import Base from '../../layouts/Base.astro';
+import AssetDetail from '../../components/AssetDetail.astro';
+import Icon from '../../components/Icon.astro';
+import {assets,assetPath,assetTitle,categoryPath,label,preview,remote,type Asset} from '../../lib/assets';
+export function getStaticPaths(){return assets.map(asset=>({params:{id:assetPath(asset).slice('/asset/'.length,-1)},props:{asset}}));}
+const {asset}=Astro.props as {asset:Asset};
+const similar=assets.filter(a=>a.category===asset.category&&a.id!==asset.id).slice(0,6);
+---
+<Base title={assetTitle(asset)+' — Clash of Clans assets | CoCImage'} description={'Download '+assetTitle(asset)+' in original format and optimized WebP sizes. Clash of Clans '+label(asset.category)+' assets for developers.'} image={remote(preview(asset))}>
+  <main class="standalone" id="main"><a class="back-link" href={categoryPath(asset.category)}>← Back to {label(asset.category)}</a><AssetDetail asset={asset}/><section class="related"><h2>More in {label(asset.category)}</h2><div class="related-grid">{similar.map(a=><a href={assetPath(a)}><img src={remote(preview(a))} width="72" height="72" loading="lazy" decoding="async" alt=""/><span>{assetTitle(a)}</span><Icon name="arrow" size={14}/></a>)}</div></section></main>
+</Base>

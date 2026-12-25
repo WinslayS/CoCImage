@@ -1,0 +1,50 @@
+---
+import '../styles/global.css';
+import Icon from '../components/Icon.astro';
+import { REPO, assets, fileCount } from '../lib/assets';
+interface Props {title:string;description:string;image?:string;active?:string;}
+const {title,description,image,active='library'}=Astro.props;
+const canonical=Astro.site ? new URL(Astro.url.pathname,Astro.site).href : undefined;
+const preview=process.env.VERCEL_ENV==='preview';
+---
+<!doctype html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{title}</title>
+  <meta name="description" content={description} />
+  <meta name="theme-color" content="#141718" />
+  {canonical && <link rel="canonical" href={canonical} />}
+  {preview && <meta name="robots" content="noindex,nofollow" />}
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content={title} />
+  <meta property="og:description" content={description} />
+  {canonical && <meta property="og:url" content={canonical} />}
+  {image && <meta property="og:image" content={image} />}
+  <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+  <script is:inline>
+    try {const saved=localStorage.getItem('cocimage-theme'); if(saved==='light'||saved==='dark') document.documentElement.dataset.theme=saved; } catch {}
+  </script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="/" aria-label="CoCImage home"><span class="brand-mark"><Icon name="logo" size={23}/></span><span>CoC<span class="brand-accent">Image</span><small> / ASSETS</small></span></a>
+      <nav class="top-nav" aria-label="Main navigation">
+        <a href="/" aria-current={active==='library'?'page':undefined}>Library</a>
+        <a href="/docs/" aria-current={active==='docs'?'page':undefined}>Developers</a>
+      </nav>
+      <div class="top-actions">
+        <a class="github-link" href={REPO} target="_blank" rel="noopener noreferrer" aria-label="View source on GitHub"><Icon name="github" size={19}/><span>GitHub</span><Icon name="arrow" size={13}/></a>
+        <button class="icon-button theme-toggle" type="button" aria-label="Switch color theme" title="Switch color theme"><span class="theme-sun"><Icon name="sun"/></span><span class="theme-moon"><Icon name="moon"/></span></button>
+      </div>
+    </div>
+  </header>
+  <slot />
+  <footer class="footer"><div><a href="/" class="footer-brand">CoCImage</a><span>{assets.length} assets · {fileCount.toLocaleString('en-US')} files</span></div><div><a href="/docs/#rights">Unofficial fan project</a><span>Game art © Supercell</span><a href={REPO}>Source</a></div></footer>
+  <div class="toast" role="status" aria-live="polite" hidden></div>
+  <script>import '../scripts/common';</script>
+</body>
+</html>

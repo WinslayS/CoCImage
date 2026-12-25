@@ -38,3 +38,7 @@ The workflow `.github/workflows/sync-assets.yml` runs `scripts/sync_assets.py` t
 ### Sources and rights
 
 Asset content is sourced from [ClashKingAssets](https://github.com/ClashKingInc/ClashKingAssets), which is a third-party distribution of game images. Supercell's actual in-game artwork remains the intellectual property of Supercell. This is an unofficial project, not endorsed by Supercell. Verify applicable [Supercell fan content policy](https://supercell.com/en/fan-content-policy/) before publishing or redistributing the images.
+
+## Developer website
+
+The static Astro + TypeScript catalog lives in [`site/`](site/). See [website setup and deployment](site/README.md) for local development and Vercel configuration. The site reads the existing manifest and links directly to the repository images; it does not deploy game artwork to Vercel. Asset sync is unchanged.
