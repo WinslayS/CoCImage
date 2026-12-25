@@ -31,7 +31,7 @@ document.addEventListener('click',async event=>{
   const target=event.target instanceof Element?event.target:null;
   if(!target)return;
   const theme=target.closest<HTMLButtonElement>('.theme-toggle');
-  if(theme){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;try{localStorage.setItem('cocimage-theme',next);}catch{}return;}
+  if(theme){const next=document.documentElement.dataset.theme==='dark'?'light':'dark';document.documentElement.dataset.theme=next;document.querySelector('meta[name="theme-color"]')?.setAttribute('content',next==='light'?'#f4f6f2':'#151917');try{localStorage.setItem('cocimage-theme',next);}catch{}return;}
   const variant=target.closest<HTMLButtonElement>('[data-variant]');
   if(variant){
     const detail=variant.closest<HTMLElement>('[data-asset-detail]');const url=variant.dataset.variant;const filename=variant.dataset.filename;

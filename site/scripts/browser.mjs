@@ -87,6 +87,41 @@ try{
   await page.waitForSelector('#catalog-refine');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Mobile horizontal overflow');
   assert.equal(await page.locator('html').getAttribute('data-theme'),'light');
+  assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'),'#f4f6f2');
+  const noOverflow=async()=>assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Horizontal overflow at '+(await page.viewportSize()).width);
+  const mark=page.locator('.brand-mark');
+  assert(await mark.evaluate(img=>img.complete&&img.naturalWidth>0),'Brand failed to load');
+  for(const width of [320,360,390,640,768,1024]){
+    await page.setViewportSize({width,height:844});
+    await page.waitForFunction(()=>matchMedia('(max-width:640px)').matches=== (innerWidth<=640));
+    await noOverflow();
+    const header=await page.locator('.topbar-inner').boundingBox();
+    for(const element of [mark,page.locator('.top-nav'),page.locator('.theme-toggle')]){
+      const box=await element.boundingBox();
+      assert(box&&box.x>=header.x-1&&box.x+box.width<=header.x+header.width+1,'Header content clipped at '+width);
+    }
+  }
+  await page.setViewportSize({width:320,height:700});
+  await page.waitForFunction(()=>!document.querySelector('.side-details').open);
+  await page.locator('.side-details summary').click();
+  assert(await page.locator('.side-details').evaluate(el=>el.open));
+  await noOverflow();
+  await page.locator('.side-details summary').click();
+  await page.locator('.theme-toggle').click();
+  assert.equal(await page.locator('html').getAttribute('data-theme'),'dark');
+  assert.equal(await page.locator('meta[name="theme-color"]').getAttribute('content'),'#151917');
+  assert(await page.locator('.theme-toggle').evaluate(el=>el.getBoundingClientRect().width>=44));
+  await page.emulateMedia({reducedMotion:'reduce'});
+  await page.locator('.asset-card:visible [data-asset-link]').first().click();
+  await page.waitForSelector('#asset-dialog [data-asset-detail]');
+  assert.equal(await page.locator('#asset-dialog').evaluate(el=>getComputedStyle(el).animationName),'none');
+  assert(await page.locator('#asset-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Asset dialog overflow');
+  await page.locator('#close-dialog').click();
+  await page.locator('#zip-visible').click();
+  assert(await page.locator('#download-dialog').evaluate(el=>el.scrollWidth<=el.clientWidth+1),'Download dialog overflow');
+  await page.locator('#close-download').click();
+  await page.goto(base+'/docs/');
+  await noOverflow();
   assert.deepEqual(errors,[]);
   console.log('Browser smoke passed: 48 initial cards, filters, inspector, byte-exact ZIP, selection persistence, mobile layout and theme. GitHub image requests mocked with real checkout files.');
 }finally{await browser?.close();await new Promise(r=>server.close(r));}

@@ -98,7 +98,12 @@ grid?.addEventListener('change',e=>{
   if(e.target.checked)selected.add(id);else selected.delete(id);updateSelection();
 });
 document.addEventListener('keydown',e=>{if(e.key==='/'&&!document.querySelector('dialog[open]')&&!(e.target instanceof HTMLInputElement)&&!(e.target instanceof HTMLTextAreaElement)&&!(e.target instanceof HTMLSelectElement)&&!(e.target instanceof HTMLElement&&e.target.isContentEditable)){e.preventDefault();search?.focus();}});
-if(details&&matchMedia('(max-width:640px)').matches)details.open=false;
+if(details){
+  const narrow=matchMedia('(max-width:640px)');
+  const syncSidebar=()=>{details.open=!narrow.matches;};
+  syncSidebar();
+  narrow.addEventListener('change',syncSidebar);
+}
 document.querySelector<HTMLElement>('#catalog-refine')?.removeAttribute('hidden');
 document.querySelector<HTMLElement>('#zip-visible')?.removeAttribute('hidden');
 document.querySelectorAll<HTMLElement>('.card-select').forEach(n=>n.hidden=false);

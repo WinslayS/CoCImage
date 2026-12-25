@@ -14,7 +14,7 @@ const preview=process.env.VERCEL_ENV==='preview';
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>{title}</title>
   <meta name="description" content={description} />
-  <meta name="theme-color" content="#141718" />
+  <meta name="theme-color" content="#151917" />
   {canonical && <link rel="canonical" href={canonical} />}
   {(preview||noindex) && <meta name="robots" content="noindex,nofollow" />}
   {!preview&&!noindex&&<meta name="robots" content="index,follow,max-image-preview:large" />}
@@ -27,7 +27,7 @@ const preview=process.env.VERCEL_ENV==='preview';
   <meta name="twitter:card" content={image?"summary_large_image":"summary"}/>
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
   <script is:inline>
-    try {const saved=localStorage.getItem('cocimage-theme'); if(saved==='light'||saved==='dark') document.documentElement.dataset.theme=saved; } catch {}
+    try {const saved=localStorage.getItem('cocimage-theme'); if(saved==='light'||saved==='dark') document.documentElement.dataset.theme=saved; document.querySelector('meta[name="theme-color"]')?.setAttribute('content',document.documentElement.dataset.theme==='light'?'#f4f6f2':'#151917'); } catch {}
   </script>
 </head>
 <body>
