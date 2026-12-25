@@ -14,7 +14,6 @@ const drawerBody=document.querySelector<HTMLElement>('#category-drawer-body');
 const sidebar=details?.closest<HTMLElement>('.sidebar');
 const categoryNav=details?.querySelector<HTMLElement>('nav');
 const narrow=matchMedia('(max-width:1024px)');
-const reduceMotion=matchMedia('(prefers-reduced-motion:reduce)');
 const controls=document.querySelector<HTMLElement>('.catalog-controls');
 const dialog=document.querySelector<HTMLDialogElement>('#asset-dialog');
 const content=document.querySelector<HTMLElement>('#dialog-content');
@@ -34,25 +33,57 @@ function updateSelection(){
   if(download){const label=download.querySelector('span');if(label)label.textContent=selected.size?'Download selected ('+selected.size+')':'Downloads';}
   const clear=document.querySelector<HTMLButtonElement>('#clear-selection');if(clear)clear.disabled=selected.size===0;
 }
+// Card layout and interaction never wait for the remote image.
+const previewDecodes=new WeakMap<HTMLImageElement,string>();
+function previewReady(img:HTMLImageElement){
+  if(!img.complete||!img.naturalWidth||img.dataset.previewState==='ready')return;
+  const src=img.currentSrc||img.src;
+  if(previewDecodes.get(img)===src)return;
+  previewDecodes.set(img,src);
+  const reveal=()=>{
+    if(previewDecodes.get(img)!==src)return;
+    previewDecodes.delete(img);
+    if((img.currentSrc||img.src)!==src||!img.complete||!img.naturalWidth)return;
+    img.dataset.previewState='ready';
+  };
+  if(typeof img.decode==='function')img.decode().then(reveal,reveal);
+  else reveal();
+}
+function previewError(img:HTMLImageElement){
+  previewDecodes.delete(img);
+  img.dataset.previewState='error';
+}
+grid?.addEventListener('load',event=>{
+  if(event.target instanceof HTMLImageElement&&event.target.matches('img[data-src]'))previewReady(event.target);
+},true);
+grid?.addEventListener('error',event=>{
+  if(event.target instanceof HTMLImageElement&&event.target.matches('img[data-src]'))previewError(event.target);
+},true);
+function preparePreview(img:HTMLImageElement){
+  // Already loaded images (including cached images) need no entrance effect.
+  if(img.dataset.previewState==='ready'||img.dataset.previewState==='error')return;
+  if(!img.dataset.previewState&&img.hasAttribute('src')&&img.complete){
+    img.dataset.previewState=img.naturalWidth?'ready':'error';
+    return;
+  }
+  img.dataset.previewState='pending';
+  if(!img.hasAttribute('src')){
+    if(img.dataset.srcset)img.srcset=img.dataset.srcset;
+    if(img.dataset.src)img.src=img.dataset.src;
+  }
+  // Also cover a synchronous cache hit or a load event before DOM insertion.
+  if(img.complete&&img.naturalWidth)previewReady(img);
+}
 function appendBatch(){
   if(!grid)return;
   const end=Math.min(rendered+48,matches.length),fragment=document.createDocumentFragment();
-  for(const [index,c] of matches.slice(rendered,end).entries()){
+  for(const c of matches.slice(rendered,end)){
     const heading=c.dataset.heading||'';
     if(heading!==lastHeading){
       const h=document.createElement('h2');h.className='group-heading';h.textContent=heading;fragment.append(h);lastHeading=heading;
     }
     const img=c.querySelector<HTMLImageElement>('img[data-src]');
-    if(img&&!img.hasAttribute('src')){
-      if(img.dataset.srcset)img.srcset=img.dataset.srcset;
-      if(img.dataset.src)img.src=img.dataset.src;
-    }
-    c.classList.remove('asset-enter');
-    c.style.removeProperty('--enter-delay');
-    if(index<8&&!reduceMotion.matches){
-      c.classList.add('asset-enter');
-      c.style.setProperty('--enter-delay',Math.min(index*16,80)+'ms');
-    }
+    if(img)preparePreview(img);
     c.hidden=false;fragment.append(c);
   }
   // Existing hidden cards remain in the DOM for accessible static links.
@@ -81,7 +112,7 @@ function render(){
   matches=cards.filter(c=>words.every(w=>c.dataset.search?.includes(w))&&(!section||c.dataset.group===section));
   observer?.disconnect();
   grid?.querySelectorAll('.group-heading').forEach(n=>n.remove());
-  for(const c of cards){c.hidden=true;c.classList.remove('asset-enter');c.style.removeProperty('--enter-delay');}
+  for(const c of cards)c.hidden=true;
   rendered=0;lastHeading='';appendBatch();observe();
   if(result)result.textContent=matches.length+' '+(matches.length===1?'asset':'assets');
   if(empty)empty.hidden=matches.length!==0;
@@ -105,12 +136,6 @@ function resetResultScroll(){
   const delta=grid.getBoundingClientRect().top-controls.getBoundingClientRect().bottom-12;
   if(delta<0)window.scrollBy({top:delta,behavior:'instant'});
 }
-grid?.addEventListener('animationend',e=>{
-  if(e.target instanceof HTMLElement&&e.animationName==='asset-in'){
-    e.target.classList.remove('asset-enter');
-    e.target.style.removeProperty('--enter-delay');
-  }
-});
 let typing:ReturnType<typeof setTimeout>;
 search?.addEventListener('input',()=>{clearTimeout(typing);typing=setTimeout(()=>{render();updateQuery();resetResultScroll();},90);});
 for(const b of buttons)b.addEventListener('click',()=>{section=b.dataset.section||'';render();updateQuery();resetResultScroll();});

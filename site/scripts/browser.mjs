@@ -164,6 +164,41 @@ try{
   await page.locator('#close-download').click();
   await page.goto(base+'/docs/');
   await noOverflow();
+  // A slow image must not delay or move its card; a failed image must not
+  // block the usable link. Previously decoded previews must not replay.
+  const slow=await context.newPage();
+  const slowErrors=[];slow.on('pageerror',e=>slowErrors.push(String(e)));
+  let release;const gate=new Promise(r=>release=r);
+  try{
+    await slow.route(/\/web\/troops\/ice_golem_icon(?:-\d+)?\.webp(?:\?.*)?$/,async route=>{await gate;await route.fallback();});
+    await slow.route(/\/web\/troops\/ice_golem_portrait(?:-\d+)?\.webp(?:\?.*)?$/,route=>route.abort());
+    await slow.goto(base+'/category/troops/?q=ice+golem',{waitUntil:'domcontentloaded'});
+    await slow.waitForSelector('#catalog-refine');
+    const card=slow.locator('[data-id="troops/ice_golem_icon"]');
+    const image=card.locator('img[data-src]');
+    const failed=slow.locator('[data-id="troops/ice_golem_portrait"] img[data-src]');
+    await slow.waitForFunction(()=>document.querySelector('[data-id="troops/ice_golem_icon"] img')?.dataset.previewState==='pending');
+    assert(await card.isVisible(),'Slow preview hides card');
+    assert.equal(await card.evaluate(el=>getComputedStyle(el).animationName),'none');
+    const before=await card.boundingBox();
+    assert.equal(await image.evaluate(el=>getComputedStyle(el).opacity),'0');
+    await slow.waitForFunction(()=>document.querySelector('[data-id="troops/ice_golem_portrait"] img')?.dataset.previewState==='error');
+    release();
+    await slow.waitForFunction(()=>document.querySelector('[data-id="troops/ice_golem_icon"] img')?.dataset.previewState==='ready');
+    await slow.waitForFunction(()=>getComputedStyle(document.querySelector('[data-id="troops/ice_golem_icon"] img')).opacity==='1');
+    const after=await card.boundingBox();
+    assert.deepEqual(after,before,'Image loading changed card geometry');
+    await slow.locator('#asset-search').fill('no matching asset abc');
+    await card.waitFor({state:'hidden'});
+    await slow.locator('#asset-search').fill('ice golem');
+    await card.waitFor({state:'visible'});
+    assert.equal(await image.getAttribute('data-preview-state'),'ready');
+    assert.equal(await image.evaluate(el=>getComputedStyle(el).opacity),'1');
+    assert.equal(await failed.getAttribute('data-preview-state'),'error');
+    await slow.emulateMedia({reducedMotion:'reduce'});
+    assert.equal(await image.evaluate(el=>getComputedStyle(el).transitionProperty),'none');
+    assert.deepEqual(slowErrors,[]);
+  }finally{release();await slow.close();}
   assert.deepEqual(errors,[]);
   console.log('Browser smoke passed: 48 initial cards, filters, inspector, byte-exact ZIP, selection persistence, mobile layout and theme. GitHub image requests mocked with real checkout files.');
 }finally{await browser?.close();await new Promise(r=>server.close(r));}

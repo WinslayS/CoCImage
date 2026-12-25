@@ -176,13 +176,15 @@ html{scroll-padding-top:calc(var(--topbar-height) + 12px)}
   .asset-info{padding-right:44px}
 }
 @keyframes intro-in{from{opacity:.55;transform:translateY(7px)}to{opacity:1;transform:none}}
-@keyframes asset-in{from{opacity:.45;transform:translateY(7px)}to{opacity:1;transform:none}}
 @keyframes dialog-in{from{opacity:.25;transform:translateY(8px) scale(.99)}to{opacity:1;transform:none}}
 .catalog .intro,.standalone>.back-link,.docs>h1{animation:intro-in 220ms ease-out both}
-.asset-card.asset-enter{animation:asset-in 210ms ease-out both;animation-delay:var(--enter-delay,0ms)}
 dialog[open]:not(#category-dialog){animation:dialog-in 200ms cubic-bezier(.2,.8,.2,1) both}
 #asset-dialog .asset-detail{animation:intro-in 180ms ease-out both}
 .toast:not([hidden]){animation:dialog-in 160ms ease-out both}
-.asset-art img{transition:transform 160ms ease}
+/* The reserved preview area is the static placeholder. Fade only decoded pixels,
+   not the card, labels or controls. No shimmer, staggering or layout movement. */
+.asset-art img{transition:opacity 110ms ease-out,transform 160ms ease}
+.asset-art img[data-preview-state=pending],.asset-art img[data-preview-state=error]{opacity:0}
+.asset-art:has(>img[data-preview-state=error])::after{content:"Preview unavailable";position:absolute;inset:0;display:grid;place-items:center;padding:12px;color:var(--muted);font-size:11px;text-align:center;pointer-events:none}
 @media(hover:hover) and (pointer:fine){.asset-link:hover .asset-art img{transform:scale(1.035)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
