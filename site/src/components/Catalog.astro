@@ -15,7 +15,7 @@ const description=category?'Download '+label(category).toLowerCase()+' artwork f
     <Sidebar category={category}/>
     <main id="main" class="catalog">
       <div class="intro">
-        <div><p class="eyebrow"><span class="status-dot"></span> THE ASSET LIBRARY <span class="intro-divider">/</span> {category?label(category).toUpperCase():'ALL COLLECTIONS'}</p><h1>{heading}<sup>{items.length}</sup></h1><p class="intro-copy">{category?description:'Original game artwork. Web-ready formats. Built for developers.'}</p><p class="intro-help">Open an asset or select files for download.</p></div>
+        <div><p class="eyebrow"><span class="status-dot"></span> THE ASSET LIBRARY <span class="intro-divider">/</span> {category?label(category).toUpperCase():'ALL COLLECTIONS'}</p><h1>{heading}<sup>{items.length}</sup></h1><p class="intro-copy">{category?description+' Open an asset or select files for download.':'Original game artwork. Web-ready formats. Built for developers. Open an asset or select files for download.'}</p></div>
       </div>
       <div class="catalog-controls">
       <div class="catalog-tools">

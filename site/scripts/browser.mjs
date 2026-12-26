@@ -29,6 +29,11 @@ try{
   const page=await context.newPage();const errors=[];page.on('pageerror',e=>errors.push(String(e)));
   await page.goto(base+'/');
   await page.waitForSelector('#catalog-refine');
+  const intro=page.locator('.catalog .intro .intro-copy');
+  assert.equal(await intro.count(),1);
+  assert.equal(await intro.textContent(),"Original game artwork. Web-ready formats. Built for developers. Open an asset or select files for download.");
+  assert.equal(await page.locator('.catalog .intro-help').count(),0);
+  assert.equal(await intro.evaluate(el=>{const r=document.createRange();r.selectNodeContents(el);return r.getClientRects().length;}),1,'Catalog introduction should fit on one desktop line');
   assert.equal(await page.locator('.asset-card:visible').count(),48);
   assert.equal(await page.locator('.asset-card img[src]').count(),48);
   await page.locator('#scroll-sentinel').scrollIntoViewIfNeeded();
@@ -164,6 +169,8 @@ try{
   await page.locator('#close-download').click();
   await page.goto(base+'/docs/');
   await noOverflow();
+  assert.equal(await page.locator('.docs .eyebrow').count(),0);
+  assert.deepEqual(await page.locator('.docs section h2').allTextContents(),['File structure','Direct URLs','Manifest','Downloads','Sources & rights']);
   // A slow image must not delay or move its card; a failed image must not
   // block the usable link. Previously decoded previews must not replay.
   const slow=await context.newPage();
