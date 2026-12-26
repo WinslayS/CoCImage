@@ -35,9 +35,9 @@ Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `ki
 
 The workflow `.github/workflows/sync-assets.yml` runs `scripts/sync_assets.py` to fetch public source files and generate the website variants. Check the Actions run and `manifest.json` for actual import status and errors.
 
-### Sources and rights
+### Copyright and fan content
 
-Asset content is sourced from [ClashKingAssets](https://github.com/ClashKingInc/ClashKingAssets), which is a third-party distribution of game images. Supercell's actual in-game artwork remains the intellectual property of Supercell. This is an unofficial project, not endorsed by Supercell. Verify applicable [Supercell fan content policy](https://supercell.com/en/fan-content-policy/) before publishing or redistributing the images.
+Clash of Clans game artwork © Supercell. CoCImage is an unofficial fan project and is not endorsed by Supercell. Use of game artwork is subject to the [Supercell Fan Content Policy](https://supercell.com/en/fan-content-policy/). Original asset provenance is retained in `manifest.json`.
 
 ## Developer website
 
