@@ -1,14 +1,14 @@
 {
   "summary": {
-    "assets": 593,
+    "assets": 608,
     "native_at_least_1024": 19,
     "variants_1024": 17,
-    "indexed_files": 3205,
+    "indexed_files": 3281,
     "resolution_bands": {
-      "under_128": 124,
-      "128_to_255": 222,
-      "256_to_511": 191,
-      "512_to_1023": 46,
+      "under_128": 130,
+      "128_to_255": 226,
+      "256_to_511": 193,
+      "512_to_1023": 49,
       "1024_plus": 10
     },
     "notes": "Bands describe measured nonzero-alpha content dimensions, not visual fidelity or provenance. Sized variants never upscale. Source canvas retained in full_web."
@@ -229,6 +229,64 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "9510edcce17e826cb02b553e4dad3a160d96fad20f5fb65613b359aa3f2cbc03"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "battle_ui/icon_cc_sword",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            125,
+            128
+          ],
+          "content_bbox": [
+            0,
+            0,
+            125,
+            128
+          ],
+          "content_dimensions": [
+            125,
+            128
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            125,
+            128
+          ],
+          "content_bbox": [
+            0,
+            0,
+            125,
+            128
+          ],
+          "content_dimensions": [
+            125,
+            128
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            62,
+            64
+          ],
+          "128": [
+            125,
+            128
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "13a2c2ee4c3a2a809ff71f2b4a98088247415b48ffddadc55c17376b28c832e4"
       },
       "variant_1024": null
     },
@@ -672,6 +730,60 @@
       "variant_1024": null
     },
     {
+      "id": "battle_ui/icon_hv_army",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            111,
+            81
+          ],
+          "content_bbox": [
+            0,
+            0,
+            111,
+            81
+          ],
+          "content_dimensions": [
+            111,
+            81
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            111,
+            81
+          ],
+          "content_bbox": [
+            0,
+            0,
+            111,
+            81
+          ],
+          "content_dimensions": [
+            111,
+            81
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            47
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "de4ba7f4d595f58d29fd220377b9337541dcadc15928937c84e6471d28668ac9"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "battle_ui/icon_hv_attack",
       "quality": {
         "source_format": "png",
@@ -838,6 +950,64 @@
       "variant_1024": null
     },
     {
+      "id": "battle_ui/icon_hv_clan_castle",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "content_bbox": [
+            0,
+            9,
+            127,
+            116
+          ],
+          "content_dimensions": [
+            127,
+            107
+          ],
+          "content_bbox_fraction": 0.829407,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "content_bbox": [
+            0,
+            9,
+            127,
+            116
+          ],
+          "content_dimensions": [
+            127,
+            107
+          ],
+          "content_bbox_fraction": 0.829407,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            64
+          ],
+          "128": [
+            128,
+            128
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "be44fc5741629e12d83585445ebf7653bc25e13244294541ae053103701f580a"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "battle_ui/icon_hv_clan_games_medal",
       "quality": {
         "source_format": "png",
@@ -950,6 +1120,55 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "47df545fd07f0fbc3a61526ee51ee0d38bbb7bdd1f9104478ce7e2c9d9ba1287"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "battle_ui/icon_hv_empty_star",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            60,
+            58
+          ],
+          "content_bbox": [
+            0,
+            0,
+            60,
+            58
+          ],
+          "content_dimensions": [
+            60,
+            58
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            60,
+            58
+          ],
+          "content_bbox": [
+            0,
+            0,
+            60,
+            58
+          ],
+          "content_dimensions": [
+            60,
+            58
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 0,
+        "variant_dimensions": {},
+        "reviewed_replacement": false,
+        "source_sha256": "ea9e88db02b2001dd19064210323754f6d99f4617fc232862ee011671457d5ba"
       },
       "variant_1024": null
     },
@@ -1408,6 +1627,60 @@
       "variant_1024": null
     },
     {
+      "id": "battle_ui/icon_hv_pet_paw",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            75,
+            75
+          ],
+          "content_bbox": [
+            0,
+            0,
+            75,
+            75
+          ],
+          "content_dimensions": [
+            75,
+            75
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            75,
+            75
+          ],
+          "content_bbox": [
+            0,
+            0,
+            75,
+            75
+          ],
+          "content_dimensions": [
+            75,
+            75
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            64
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "4206ef2771b3d5d782a1e36f3212c3bccead04685cd3baae4d9af66d64dbad92"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "battle_ui/icon_hv_planet",
       "quality": {
         "source_format": "png",
@@ -1702,6 +1975,64 @@
       "variant_1024": null
     },
     {
+      "id": "battle_ui/icon_hv_spells",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            107
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            107
+          ],
+          "content_dimensions": [
+            128,
+            107
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            107
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            107
+          ],
+          "content_dimensions": [
+            128,
+            107
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            54
+          ],
+          "128": [
+            128,
+            107
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "c1ce029fb38dad707e3b98659a3eb3145758ecd64c8e5b77463a895a50f27b1d"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "battle_ui/icon_hv_start_flag",
       "quality": {
         "source_format": "png",
@@ -1760,6 +2091,55 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "2feeeaf2875ed3bf3701cb4416100b900cfdc56eb1494df5da24ae8d8285c9a3"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "battle_ui/icon_hv_supercharge",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            38,
+            53
+          ],
+          "content_bbox": [
+            0,
+            0,
+            38,
+            53
+          ],
+          "content_dimensions": [
+            38,
+            53
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            38,
+            53
+          ],
+          "content_bbox": [
+            0,
+            0,
+            38,
+            53
+          ],
+          "content_dimensions": [
+            38,
+            53
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 0,
+        "variant_dimensions": {},
+        "reviewed_replacement": false,
+        "source_sha256": "42b856da3117d8f85e140e858d9974021b754fd7133633ce956bc61d0fbdd243"
       },
       "variant_1024": null
     },
@@ -1930,6 +2310,122 @@
       "variant_1024": null
     },
     {
+      "id": "battle_ui/icon_hv_war_preference_in",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ],
+          "128": [
+            128,
+            115
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "453d47886d23b3e62f6556dd149647ea99dbd9e30e340dd8c8e6c5457ca40546"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "battle_ui/icon_hv_war_preference_out",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ],
+          "128": [
+            128,
+            115
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "9dd6d338cdb65de656f0673688831b1298435287220554b2f3f5f885f04bc952"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "battle_ui/icon_hv_xp",
       "quality": {
         "source_format": "png",
@@ -1984,6 +2480,60 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "ac9a39d455c4482c7a44b923c4db08ac4a8199659de4a6e100691c5da81c624a"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "battle_ui/icon_stat_heart",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            73,
+            66
+          ],
+          "content_bbox": [
+            0,
+            0,
+            73,
+            66
+          ],
+          "content_dimensions": [
+            73,
+            66
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            73,
+            66
+          ],
+          "content_bbox": [
+            0,
+            0,
+            73,
+            66
+          ],
+          "content_dimensions": [
+            73,
+            66
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "e58a3a161c6dc01ffb3bff1063aa5e9babe66a59a6b37ebdfe0e7046bdba4279"
       },
       "variant_1024": null
     },
@@ -5908,6 +6458,72 @@
       "variant_1024": null
     },
     {
+      "id": "clan_capital/troops/battle_ram_portrait",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            613,
+            495
+          ],
+          "content_bbox": [
+            0,
+            0,
+            613,
+            495
+          ],
+          "content_dimensions": [
+            613,
+            495
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            613,
+            495
+          ],
+          "content_bbox": [
+            0,
+            0,
+            613,
+            495
+          ],
+          "content_dimensions": [
+            613,
+            495
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            52
+          ],
+          "128": [
+            128,
+            103
+          ],
+          "256": [
+            256,
+            207
+          ],
+          "512": [
+            512,
+            413
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "a8b2f12c324afd76906c3e7fc28fd1edf653ee3b5a51d5cb046093a795342181"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "clan_capital/troops/flying_fortress_icon",
       "quality": {
         "source_format": "png",
@@ -5966,6 +6582,72 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "290dc25b44a2e4e30f7a82ea383ea09d7274845aab368b723735ba0f8da32e63"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "clan_capital/troops/flying_fortress_portrait",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            391,
+            522
+          ],
+          "content_bbox": [
+            0,
+            0,
+            391,
+            522
+          ],
+          "content_dimensions": [
+            391,
+            522
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            391,
+            522
+          ],
+          "content_bbox": [
+            0,
+            0,
+            391,
+            522
+          ],
+          "content_dimensions": [
+            391,
+            522
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            48,
+            64
+          ],
+          "128": [
+            96,
+            128
+          ],
+          "256": [
+            192,
+            256
+          ],
+          "512": [
+            384,
+            512
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "8f55f98aebd97800e00123beb345553dd2848dad8f17c0adc55dda39a44301ba"
       },
       "variant_1024": null
     },
@@ -6164,6 +6846,68 @@
       "variant_1024": "web/clan_capital/troops/mega_sparky_icon-1024.webp"
     },
     {
+      "id": "clan_capital/troops/mega_sparky_portrait",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            417,
+            401
+          ],
+          "content_bbox": [
+            0,
+            0,
+            417,
+            401
+          ],
+          "content_dimensions": [
+            417,
+            401
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            417,
+            401
+          ],
+          "content_bbox": [
+            0,
+            0,
+            417,
+            401
+          ],
+          "content_dimensions": [
+            417,
+            401
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            64,
+            62
+          ],
+          "128": [
+            128,
+            123
+          ],
+          "256": [
+            256,
+            246
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "926527eb6ef66a2d7e49947a8ad42ce5e5ad3bbbf0b4bf57984dd37fa6a22ea1"
+      },
+      "variant_1024": null
+    },
+    {
       "id": "clan_capital/troops/minions_icon",
       "quality": {
         "source_format": "png",
@@ -6284,6 +7028,72 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "46d839045e2b1acc7fe2daf5164431e252f3d7e265c4c22a32666faf208a96d5"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "clan_capital/troops/mountain_golem_portrait",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            577,
+            458
+          ],
+          "content_bbox": [
+            0,
+            0,
+            577,
+            458
+          ],
+          "content_dimensions": [
+            577,
+            458
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            577,
+            458
+          ],
+          "content_bbox": [
+            0,
+            0,
+            577,
+            458
+          ],
+          "content_dimensions": [
+            577,
+            458
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            51
+          ],
+          "128": [
+            128,
+            102
+          ],
+          "256": [
+            256,
+            203
+          ],
+          "512": [
+            512,
+            406
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "c73f312fb6a4202f366112a0e7dc27d9f07e0f38c391e37f7ef4b6871c5e4262"
       },
       "variant_1024": null
     },
@@ -6470,6 +7280,68 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "e20c6a5b0dcd08e6fd9108a7e3e032ea480a9e63daf09ee49552d5d450838747"
+      },
+      "variant_1024": null
+    },
+    {
+      "id": "clan_capital/troops/skeleton_barrels_portrait",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            329,
+            481
+          ],
+          "content_bbox": [
+            0,
+            0,
+            329,
+            481
+          ],
+          "content_dimensions": [
+            329,
+            481
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            329,
+            481
+          ],
+          "content_bbox": [
+            0,
+            0,
+            329,
+            481
+          ],
+          "content_dimensions": [
+            329,
+            481
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            44,
+            64
+          ],
+          "128": [
+            88,
+            128
+          ],
+          "256": [
+            175,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "ec157040e09c64bf19510d2b5ebd6bd5106cb6cfc4a82ac92443ea91110b8d9e"
       },
       "variant_1024": null
     },

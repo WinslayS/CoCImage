@@ -4,7 +4,7 @@
   "source_repository": "https://github.com/ClashKingInc/ClashKingAssets",
   "source_manifest_version": 2,
   "copyright": "Clash of Clans game imagery © Supercell",
-  "asset_count": 593,
+  "asset_count": 608,
   "failed_count": 0,
   "files": [
     {
@@ -298,6 +298,86 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "9510edcce17e826cb02b553e4dad3a160d96fad20f5fb65613b359aa3f2cbc03"
+      }
+    },
+    {
+      "id": "battle_ui/icon_cc_sword",
+      "slug": "icon_cc_sword",
+      "category": "battle_ui",
+      "name_en": "Capital Sword",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/thick_capital_sword.png",
+      "source_display_name": "Capital Sword",
+      "original": "originals/battle_ui/icon_cc_sword.png",
+      "web": "web/battle_ui/icon_cc_sword.webp",
+      "full_web": "web/battle_ui/icon_cc_sword-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_cc_sword-64.webp",
+        "128": "web/battle_ui/icon_cc_sword-128.webp"
+      },
+      "dimensions": [
+        125,
+        128
+      ],
+      "bytes": 15141,
+      "sha256": "13a2c2ee4c3a2a809ff71f2b4a98088247415b48ffddadc55c17376b28c832e4",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/thick_capital_sword.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            125,
+            128
+          ],
+          "content_bbox": [
+            0,
+            0,
+            125,
+            128
+          ],
+          "content_dimensions": [
+            125,
+            128
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            125,
+            128
+          ],
+          "content_bbox": [
+            0,
+            0,
+            125,
+            128
+          ],
+          "content_dimensions": [
+            125,
+            128
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            62,
+            64
+          ],
+          "128": [
+            125,
+            128
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "13a2c2ee4c3a2a809ff71f2b4a98088247415b48ffddadc55c17376b28c832e4"
       }
     },
     {
@@ -893,6 +973,81 @@
       }
     },
     {
+      "id": "battle_ui/icon_hv_army",
+      "slug": "icon_hv_army",
+      "category": "battle_ui",
+      "name_en": "Army",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/troop.png",
+      "source_display_name": "Army",
+      "original": "originals/battle_ui/icon_hv_army.png",
+      "web": "web/battle_ui/icon_hv_army.webp",
+      "full_web": "web/battle_ui/icon_hv_army-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_army-64.webp"
+      },
+      "dimensions": [
+        111,
+        81
+      ],
+      "bytes": 7761,
+      "sha256": "de4ba7f4d595f58d29fd220377b9337541dcadc15928937c84e6471d28668ac9",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/troop.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            111,
+            81
+          ],
+          "content_bbox": [
+            0,
+            0,
+            111,
+            81
+          ],
+          "content_dimensions": [
+            111,
+            81
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            111,
+            81
+          ],
+          "content_bbox": [
+            0,
+            0,
+            111,
+            81
+          ],
+          "content_dimensions": [
+            111,
+            81
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            47
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "de4ba7f4d595f58d29fd220377b9337541dcadc15928937c84e6471d28668ac9"
+      }
+    },
+    {
       "id": "battle_ui/icon_hv_attack",
       "slug": "icon_hv_attack",
       "category": "battle_ui",
@@ -1117,6 +1272,86 @@
       }
     },
     {
+      "id": "battle_ui/icon_hv_clan_castle",
+      "slug": "icon_hv_clan_castle",
+      "category": "battle_ui",
+      "name_en": "Clan Castle",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/clan_castle.png",
+      "source_display_name": "Clan Castle",
+      "original": "originals/battle_ui/icon_hv_clan_castle.png",
+      "web": "web/battle_ui/icon_hv_clan_castle.webp",
+      "full_web": "web/battle_ui/icon_hv_clan_castle-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_clan_castle-64.webp",
+        "128": "web/battle_ui/icon_hv_clan_castle-128.webp"
+      },
+      "dimensions": [
+        128,
+        128
+      ],
+      "bytes": 22877,
+      "sha256": "be44fc5741629e12d83585445ebf7653bc25e13244294541ae053103701f580a",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/clan_castle.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "content_bbox": [
+            0,
+            9,
+            127,
+            116
+          ],
+          "content_dimensions": [
+            127,
+            107
+          ],
+          "content_bbox_fraction": 0.829407,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            128
+          ],
+          "content_bbox": [
+            0,
+            9,
+            127,
+            116
+          ],
+          "content_dimensions": [
+            127,
+            107
+          ],
+          "content_bbox_fraction": 0.829407,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            64
+          ],
+          "128": [
+            128,
+            128
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "be44fc5741629e12d83585445ebf7653bc25e13244294541ae053103701f580a"
+      }
+    },
+    {
       "id": "battle_ui/icon_hv_clan_games_medal",
       "slug": "icon_hv_clan_games_medal",
       "category": "battle_ui",
@@ -1292,6 +1527,74 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "47df545fd07f0fbc3a61526ee51ee0d38bbb7bdd1f9104478ce7e2c9d9ba1287"
+      }
+    },
+    {
+      "id": "battle_ui/icon_hv_empty_star",
+      "slug": "icon_hv_empty_star",
+      "category": "battle_ui",
+      "name_en": "Empty Star",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/no_star.png",
+      "source_display_name": "Empty Star",
+      "original": "originals/battle_ui/icon_hv_empty_star.png",
+      "web": "web/battle_ui/icon_hv_empty_star.webp",
+      "full_web": "web/battle_ui/icon_hv_empty_star-full.webp",
+      "variants": {},
+      "dimensions": [
+        60,
+        58
+      ],
+      "bytes": 2043,
+      "sha256": "ea9e88db02b2001dd19064210323754f6d99f4617fc232862ee011671457d5ba",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/no_star.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            60,
+            58
+          ],
+          "content_bbox": [
+            0,
+            0,
+            60,
+            58
+          ],
+          "content_dimensions": [
+            60,
+            58
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            60,
+            58
+          ],
+          "content_bbox": [
+            0,
+            0,
+            60,
+            58
+          ],
+          "content_dimensions": [
+            60,
+            58
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 0,
+        "variant_dimensions": {},
+        "reviewed_replacement": false,
+        "source_sha256": "ea9e88db02b2001dd19064210323754f6d99f4617fc232862ee011671457d5ba"
       }
     },
     {
@@ -1916,6 +2219,81 @@
       }
     },
     {
+      "id": "battle_ui/icon_hv_pet_paw",
+      "slug": "icon_hv_pet_paw",
+      "category": "battle_ui",
+      "name_en": "Pet Paw",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/pet_paw.png",
+      "source_display_name": "Pet Paw",
+      "original": "originals/battle_ui/icon_hv_pet_paw.png",
+      "web": "web/battle_ui/icon_hv_pet_paw.webp",
+      "full_web": "web/battle_ui/icon_hv_pet_paw-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_pet_paw-64.webp"
+      },
+      "dimensions": [
+        75,
+        75
+      ],
+      "bytes": 3732,
+      "sha256": "4206ef2771b3d5d782a1e36f3212c3bccead04685cd3baae4d9af66d64dbad92",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/pet_paw.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            75,
+            75
+          ],
+          "content_bbox": [
+            0,
+            0,
+            75,
+            75
+          ],
+          "content_dimensions": [
+            75,
+            75
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            75,
+            75
+          ],
+          "content_bbox": [
+            0,
+            0,
+            75,
+            75
+          ],
+          "content_dimensions": [
+            75,
+            75
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            64
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "4206ef2771b3d5d782a1e36f3212c3bccead04685cd3baae4d9af66d64dbad92"
+      }
+    },
+    {
       "id": "battle_ui/icon_hv_planet",
       "slug": "icon_hv_planet",
       "category": "battle_ui",
@@ -2326,6 +2704,86 @@
       }
     },
     {
+      "id": "battle_ui/icon_hv_spells",
+      "slug": "icon_hv_spells",
+      "category": "battle_ui",
+      "name_en": "Spells",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/spells.png",
+      "source_display_name": "Spells",
+      "original": "originals/battle_ui/icon_hv_spells.png",
+      "web": "web/battle_ui/icon_hv_spells.webp",
+      "full_web": "web/battle_ui/icon_hv_spells-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_spells-64.webp",
+        "128": "web/battle_ui/icon_hv_spells-128.webp"
+      },
+      "dimensions": [
+        128,
+        107
+      ],
+      "bytes": 20066,
+      "sha256": "c1ce029fb38dad707e3b98659a3eb3145758ecd64c8e5b77463a895a50f27b1d",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/spells.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            107
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            107
+          ],
+          "content_dimensions": [
+            128,
+            107
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            107
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            107
+          ],
+          "content_dimensions": [
+            128,
+            107
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            54
+          ],
+          "128": [
+            128,
+            107
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "c1ce029fb38dad707e3b98659a3eb3145758ecd64c8e5b77463a895a50f27b1d"
+      }
+    },
+    {
       "id": "battle_ui/icon_hv_start_flag",
       "slug": "icon_hv_start_flag",
       "category": "battle_ui",
@@ -2421,6 +2879,74 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "2feeeaf2875ed3bf3701cb4416100b900cfdc56eb1494df5da24ae8d8285c9a3"
+      }
+    },
+    {
+      "id": "battle_ui/icon_hv_supercharge",
+      "slug": "icon_hv_supercharge",
+      "category": "battle_ui",
+      "name_en": "Supercharge",
+      "kind": "image",
+      "level": null,
+      "source_path": "images/other/supercharge.png",
+      "source_display_name": "Supercharge",
+      "original": "originals/battle_ui/icon_hv_supercharge.webp",
+      "web": "web/battle_ui/icon_hv_supercharge.webp",
+      "full_web": "web/battle_ui/icon_hv_supercharge-full.webp",
+      "variants": {},
+      "dimensions": [
+        38,
+        53
+      ],
+      "bytes": 2280,
+      "sha256": "42b856da3117d8f85e140e858d9974021b754fd7133633ce956bc61d0fbdd243",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/supercharge.png",
+      "reviewed_import": true,
+      "source_notes": "Game supercharge symbol; no gameplay statistics.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            38,
+            53
+          ],
+          "content_bbox": [
+            0,
+            0,
+            38,
+            53
+          ],
+          "content_dimensions": [
+            38,
+            53
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            38,
+            53
+          ],
+          "content_bbox": [
+            0,
+            0,
+            38,
+            53
+          ],
+          "content_dimensions": [
+            38,
+            53
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 0,
+        "variant_dimensions": {},
+        "reviewed_replacement": false,
+        "source_sha256": "42b856da3117d8f85e140e858d9974021b754fd7133633ce956bc61d0fbdd243"
       }
     },
     {
@@ -2648,6 +3174,166 @@
       }
     },
     {
+      "id": "battle_ui/icon_hv_war_preference_in",
+      "slug": "icon_hv_war_preference_in",
+      "category": "battle_ui",
+      "name_en": "War Preference In",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/opt_in.png",
+      "source_display_name": "War Preference In",
+      "original": "originals/battle_ui/icon_hv_war_preference_in.png",
+      "web": "web/battle_ui/icon_hv_war_preference_in.webp",
+      "full_web": "web/battle_ui/icon_hv_war_preference_in-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_war_preference_in-64.webp",
+        "128": "web/battle_ui/icon_hv_war_preference_in-128.webp"
+      },
+      "dimensions": [
+        128,
+        115
+      ],
+      "bytes": 20702,
+      "sha256": "453d47886d23b3e62f6556dd149647ea99dbd9e30e340dd8c8e6c5457ca40546",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/opt_in.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ],
+          "128": [
+            128,
+            115
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "453d47886d23b3e62f6556dd149647ea99dbd9e30e340dd8c8e6c5457ca40546"
+      }
+    },
+    {
+      "id": "battle_ui/icon_hv_war_preference_out",
+      "slug": "icon_hv_war_preference_out",
+      "category": "battle_ui",
+      "name_en": "War Preference Out",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/opt_out.png",
+      "source_display_name": "War Preference Out",
+      "original": "originals/battle_ui/icon_hv_war_preference_out.png",
+      "web": "web/battle_ui/icon_hv_war_preference_out.webp",
+      "full_web": "web/battle_ui/icon_hv_war_preference_out-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_hv_war_preference_out-64.webp",
+        "128": "web/battle_ui/icon_hv_war_preference_out-128.webp"
+      },
+      "dimensions": [
+        128,
+        115
+      ],
+      "bytes": 19186,
+      "sha256": "9dd6d338cdb65de656f0673688831b1298435287220554b2f3f5f885f04bc952",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/opt_out.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            128,
+            115
+          ],
+          "content_bbox": [
+            0,
+            0,
+            128,
+            115
+          ],
+          "content_dimensions": [
+            128,
+            115
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ],
+          "128": [
+            128,
+            115
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "9dd6d338cdb65de656f0673688831b1298435287220554b2f3f5f885f04bc952"
+      }
+    },
+    {
       "id": "battle_ui/icon_hv_xp",
       "slug": "icon_hv_xp",
       "category": "battle_ui",
@@ -2723,6 +3409,81 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "ac9a39d455c4482c7a44b923c4db08ac4a8199659de4a6e100691c5da81c624a"
+      }
+    },
+    {
+      "id": "battle_ui/icon_stat_heart",
+      "slug": "icon_stat_heart",
+      "category": "battle_ui",
+      "name_en": "Heart",
+      "kind": "image",
+      "level": null,
+      "source_path": "assets/bot/icons/heart.png",
+      "source_display_name": "Heart",
+      "original": "originals/battle_ui/icon_stat_heart.png",
+      "web": "web/battle_ui/icon_stat_heart.webp",
+      "full_web": "web/battle_ui/icon_stat_heart-full.webp",
+      "variants": {
+        "64": "web/battle_ui/icon_stat_heart-64.webp"
+      },
+      "dimensions": [
+        73,
+        66
+      ],
+      "bytes": 3962,
+      "sha256": "e58a3a161c6dc01ffb3bff1063aa5e9babe66a59a6b37ebdfe0e7046bdba4279",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/heart.png",
+      "reviewed_import": true,
+      "source_notes": "Game-themed UI asset from a community collection; exact current client export not independently verified.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            73,
+            66
+          ],
+          "content_bbox": [
+            0,
+            0,
+            73,
+            66
+          ],
+          "content_dimensions": [
+            73,
+            66
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            73,
+            66
+          ],
+          "content_bbox": [
+            0,
+            0,
+            73,
+            66
+          ],
+          "content_dimensions": [
+            73,
+            66
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "under_128",
+        "max_variant_px": 64,
+        "variant_dimensions": {
+          "64": [
+            64,
+            58
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "e58a3a161c6dc01ffb3bff1063aa5e9babe66a59a6b37ebdfe0e7046bdba4279"
       }
     },
     {
@@ -8348,6 +9109,96 @@
       }
     },
     {
+      "id": "clan_capital/troops/battle_ram_portrait",
+      "slug": "battle_ram_portrait",
+      "category": "clan_capital",
+      "name_en": "Battle Ram",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "2024-11-25/info_battleram/0_0.png",
+      "source_display_name": "Battle Ram",
+      "original": "originals/clan_capital/troops/battle_ram_portrait.png",
+      "web": "web/clan_capital/troops/battle_ram_portrait.webp",
+      "full_web": "web/clan_capital/troops/battle_ram_portrait-full.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/battle_ram_portrait-64.webp",
+        "128": "web/clan_capital/troops/battle_ram_portrait-128.webp",
+        "256": "web/clan_capital/troops/battle_ram_portrait-256.webp",
+        "512": "web/clan_capital/troops/battle_ram_portrait-512.webp"
+      },
+      "dimensions": [
+        613,
+        495
+      ],
+      "bytes": 327531,
+      "sha256": "a8b2f12c324afd76906c3e7fc28fd1edf653ee3b5a51d5cb046093a795342181",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_battleram/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            613,
+            495
+          ],
+          "content_bbox": [
+            0,
+            0,
+            613,
+            495
+          ],
+          "content_dimensions": [
+            613,
+            495
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            613,
+            495
+          ],
+          "content_bbox": [
+            0,
+            0,
+            613,
+            495
+          ],
+          "content_dimensions": [
+            613,
+            495
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            52
+          ],
+          "128": [
+            128,
+            103
+          ],
+          "256": [
+            256,
+            207
+          ],
+          "512": [
+            512,
+            413
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "a8b2f12c324afd76906c3e7fc28fd1edf653ee3b5a51d5cb046093a795342181"
+      }
+    },
+    {
       "id": "clan_capital/troops/flying_fortress_icon",
       "slug": "flying_fortress_icon",
       "category": "clan_capital",
@@ -8428,6 +9279,96 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "290dc25b44a2e4e30f7a82ea383ea09d7274845aab368b723735ba0f8da32e63"
+      }
+    },
+    {
+      "id": "clan_capital/troops/flying_fortress_portrait",
+      "slug": "flying_fortress_portrait",
+      "category": "clan_capital",
+      "name_en": "Flying Fortress",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "2024-11-25/info_flying_fortress/2_0.png",
+      "source_display_name": "Flying Fortress",
+      "original": "originals/clan_capital/troops/flying_fortress_portrait.png",
+      "web": "web/clan_capital/troops/flying_fortress_portrait.webp",
+      "full_web": "web/clan_capital/troops/flying_fortress_portrait-full.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/flying_fortress_portrait-64.webp",
+        "128": "web/clan_capital/troops/flying_fortress_portrait-128.webp",
+        "256": "web/clan_capital/troops/flying_fortress_portrait-256.webp",
+        "512": "web/clan_capital/troops/flying_fortress_portrait-512.webp"
+      },
+      "dimensions": [
+        391,
+        522
+      ],
+      "bytes": 206327,
+      "sha256": "8f55f98aebd97800e00123beb345553dd2848dad8f17c0adc55dda39a44301ba",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_flying_fortress/2_0.png",
+      "reviewed_import": true,
+      "source_notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            391,
+            522
+          ],
+          "content_bbox": [
+            0,
+            0,
+            391,
+            522
+          ],
+          "content_dimensions": [
+            391,
+            522
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            391,
+            522
+          ],
+          "content_bbox": [
+            0,
+            0,
+            391,
+            522
+          ],
+          "content_dimensions": [
+            391,
+            522
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            48,
+            64
+          ],
+          "128": [
+            96,
+            128
+          ],
+          "256": [
+            192,
+            256
+          ],
+          "512": [
+            384,
+            512
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "8f55f98aebd97800e00123beb345553dd2848dad8f17c0adc55dda39a44301ba"
       }
     },
     {
@@ -8712,6 +9653,91 @@
       }
     },
     {
+      "id": "clan_capital/troops/mega_sparky_portrait",
+      "slug": "mega_sparky_portrait",
+      "category": "clan_capital",
+      "name_en": "Mega Sparky",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "2024-11-25/info_zappywagon/0_0.png",
+      "source_display_name": "Mega Sparky",
+      "original": "originals/clan_capital/troops/mega_sparky_portrait.png",
+      "web": "web/clan_capital/troops/mega_sparky_portrait.webp",
+      "full_web": "web/clan_capital/troops/mega_sparky_portrait-full.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/mega_sparky_portrait-64.webp",
+        "128": "web/clan_capital/troops/mega_sparky_portrait-128.webp",
+        "256": "web/clan_capital/troops/mega_sparky_portrait-256.webp"
+      },
+      "dimensions": [
+        417,
+        401
+      ],
+      "bytes": 195614,
+      "sha256": "926527eb6ef66a2d7e49947a8ad42ce5e5ad3bbbf0b4bf57984dd37fa6a22ea1",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_zappywagon/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            417,
+            401
+          ],
+          "content_bbox": [
+            0,
+            0,
+            417,
+            401
+          ],
+          "content_dimensions": [
+            417,
+            401
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            417,
+            401
+          ],
+          "content_bbox": [
+            0,
+            0,
+            417,
+            401
+          ],
+          "content_dimensions": [
+            417,
+            401
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            64,
+            62
+          ],
+          "128": [
+            128,
+            123
+          ],
+          "256": [
+            256,
+            246
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "926527eb6ef66a2d7e49947a8ad42ce5e5ad3bbbf0b4bf57984dd37fa6a22ea1"
+      }
+    },
+    {
       "id": "clan_capital/troops/minions_icon",
       "slug": "minions_icon",
       "category": "clan_capital",
@@ -8875,6 +9901,96 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "46d839045e2b1acc7fe2daf5164431e252f3d7e265c4c22a32666faf208a96d5"
+      }
+    },
+    {
+      "id": "clan_capital/troops/mountain_golem_portrait",
+      "slug": "mountain_golem_portrait",
+      "category": "clan_capital",
+      "name_en": "Mountain Golem",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "2024-11-25/info_mountain_golem/0_0.png",
+      "source_display_name": "Mountain Golem",
+      "original": "originals/clan_capital/troops/mountain_golem_portrait.png",
+      "web": "web/clan_capital/troops/mountain_golem_portrait.webp",
+      "full_web": "web/clan_capital/troops/mountain_golem_portrait-full.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/mountain_golem_portrait-64.webp",
+        "128": "web/clan_capital/troops/mountain_golem_portrait-128.webp",
+        "256": "web/clan_capital/troops/mountain_golem_portrait-256.webp",
+        "512": "web/clan_capital/troops/mountain_golem_portrait-512.webp"
+      },
+      "dimensions": [
+        577,
+        458
+      ],
+      "bytes": 342639,
+      "sha256": "c73f312fb6a4202f366112a0e7dc27d9f07e0f38c391e37f7ef4b6871c5e4262",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_mountain_golem/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            577,
+            458
+          ],
+          "content_bbox": [
+            0,
+            0,
+            577,
+            458
+          ],
+          "content_dimensions": [
+            577,
+            458
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            577,
+            458
+          ],
+          "content_bbox": [
+            0,
+            0,
+            577,
+            458
+          ],
+          "content_dimensions": [
+            577,
+            458
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            51
+          ],
+          "128": [
+            128,
+            102
+          ],
+          "256": [
+            256,
+            203
+          ],
+          "512": [
+            512,
+            406
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "c73f312fb6a4202f366112a0e7dc27d9f07e0f38c391e37f7ef4b6871c5e4262"
       }
     },
     {
@@ -9124,6 +10240,91 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "e20c6a5b0dcd08e6fd9108a7e3e032ea480a9e63daf09ee49552d5d450838747"
+      }
+    },
+    {
+      "id": "clan_capital/troops/skeleton_barrels_portrait",
+      "slug": "skeleton_barrels_portrait",
+      "category": "clan_capital",
+      "name_en": "Skeleton Barrels",
+      "kind": "portrait",
+      "level": null,
+      "source_path": "2024-11-25/info_skeleton_barrel/0_0.png",
+      "source_display_name": "Skeleton Barrels",
+      "original": "originals/clan_capital/troops/skeleton_barrels_portrait.png",
+      "web": "web/clan_capital/troops/skeleton_barrels_portrait.webp",
+      "full_web": "web/clan_capital/troops/skeleton_barrels_portrait-full.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/skeleton_barrels_portrait-64.webp",
+        "128": "web/clan_capital/troops/skeleton_barrels_portrait-128.webp",
+        "256": "web/clan_capital/troops/skeleton_barrels_portrait-256.webp"
+      },
+      "dimensions": [
+        329,
+        481
+      ],
+      "bytes": 159665,
+      "sha256": "ec157040e09c64bf19510d2b5ebd6bd5106cb6cfc4a82ac92443ea91110b8d9e",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_skeleton_barrel/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Single barrel unit artwork from the game info screen, not an entire squad.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            329,
+            481
+          ],
+          "content_bbox": [
+            0,
+            0,
+            329,
+            481
+          ],
+          "content_dimensions": [
+            329,
+            481
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            329,
+            481
+          ],
+          "content_bbox": [
+            0,
+            0,
+            329,
+            481
+          ],
+          "content_dimensions": [
+            329,
+            481
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            44,
+            64
+          ],
+          "128": [
+            88,
+            128
+          ],
+          "256": [
+            175,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "ec157040e09c64bf19510d2b5ebd6bd5106cb6cfc4a82ac92443ea91110b8d9e"
       }
     },
     {
