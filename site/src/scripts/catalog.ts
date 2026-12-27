@@ -214,22 +214,50 @@ document.addEventListener('click',async e=>{
   const link=e.target.closest<HTMLAnchorElement>('[data-asset-link], [data-related-artwork]');
   if(!link||!dialog||!content||typeof dialog.showModal!=='function')return;
   e.preventDefault();if(!dialog.open)opener=link;controller?.abort();const request=new AbortController();controller=request;
-  destroyPreviewZoom(content);content.replaceChildren();const loading=document.createElement('p');loading.className='dialog-loading';loading.textContent='Loading asset…';content.append(loading);
+  // Keep the previous inspector intact until the next asset is available.
+  // Clearing it first shrinks the dialog and replays its layout/animation.
+  const switching=dialog.open&&!!content.querySelector('[data-asset-detail]');
+  if(!switching){
+    destroyPreviewZoom(content);content.replaceChildren();
+    const loading=document.createElement('p');loading.className='dialog-loading';loading.textContent='Loading asset…';content.append(loading);
+  }
+  content.setAttribute('aria-busy','true');
   if(!dialog.open)dialog.showModal();
   try{
     const response=await fetch(link.href,{signal:request.signal});if(!response.ok)throw Error('Asset page unavailable');
     const page=new DOMParser().parseFromString(await response.text(),'text/html');const section=page.querySelector('[data-asset-detail]');
     if(!section)throw Error('No asset data');
     if(request.signal.aborted||!dialog.open)return;
-    content.replaceChildren(document.importNode(section,true));
-    dialog.scrollTop=0;
+    const scroll=switching?dialog.scrollTop:0;
+    const background=switching?content.querySelector<HTMLElement>('[data-preview-background]')?.dataset.previewBackground:undefined;
+    const next=document.importNode(section,true);
+    if(background){
+      const stage=next.querySelector<HTMLElement>('[data-preview-background]');
+      if(stage)stage.dataset.previewBackground=background;
+      next.querySelectorAll<HTMLButtonElement>('[data-background]').forEach(button=>{
+        const active=button.dataset.background===background;
+        button.classList.toggle('active',active);button.setAttribute('aria-pressed',String(active));
+      });
+    }
+    destroyPreviewZoom(content);
+    content.replaceChildren(next);
     content.querySelector('[data-modal-permalink]')?.removeAttribute('hidden');
     initPreviewZoom(content);
+    if(switching){
+      const current=content.querySelector<HTMLElement>('.artwork-tab.current');
+      if(current){current.tabIndex=-1;current.focus({preventScroll:true});}
+    }
+    dialog.scrollTop=scroll;
     const img=content.querySelector<HTMLImageElement>('[data-detail-image]');
     const px=content.querySelector<HTMLElement>('[data-pixel-size]');
     if(img?.complete&&img.naturalWidth&&px)px.textContent=img.naturalWidth+' × '+img.naturalHeight+' px';
-  }catch(error){if(!request.signal.aborted){rememberOrigin(new URL(link.href).pathname,snapshot());saveSnapshot();dialog.close();notify('Opening the standalone asset page');location.assign(link.href);}}
+  }catch(error){
+    if(!request.signal.aborted){
+      if(switching&&dialog.open){notify('Could not load the other artwork. Please try again.');}
+      else{rememberOrigin(new URL(link.href).pathname,snapshot());saveSnapshot();dialog.close();notify('Opening the standalone asset page');location.assign(link.href);}
+    }
+  }finally{if(controller===request)content.removeAttribute('aria-busy');}
 });
 document.querySelector('#close-dialog')?.addEventListener('click',()=>dialog?.close());
 dialog?.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
-dialog?.addEventListener('close',()=>{controller?.abort();if(content){destroyPreviewZoom(content);content.replaceChildren();}opener?.focus();});
+dialog?.addEventListener('close',()=>{controller?.abort();if(content){destroyPreviewZoom(content);content.replaceChildren();content.removeAttribute('aria-busy');}opener?.focus({preventScroll:true});});

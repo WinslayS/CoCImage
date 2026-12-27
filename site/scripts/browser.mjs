@@ -369,9 +369,35 @@ try{
     await page.goto(base+'/category/troops/?q=barbarian');
     await page.locator('[data-id="troops/barbarian_portrait"] [data-asset-link]').click();
     await assertFit();
-    await page.locator('#asset-dialog [data-related-artwork]').click();
-    await page.locator('#asset-dialog [data-copy-kind="id"][data-copy="troops/barbarian_icon"]').waitFor();
-    await assertFit();
+    const inspector=page.locator('#asset-dialog');
+    await inspector.locator('[data-background="black"]').click();
+    await inspector.locator('[data-related-artwork]').scrollIntoViewIfNeeded();
+    await page.waitForFunction(()=>document.querySelector('#asset-dialog').getAnimations().every(a=>a.playState!=='running'));
+    const rect=await inspector.boundingBox();
+    const layout=await inspector.evaluate(el=>({width:el.clientWidth,stage:el.querySelector('[data-zoom-stage]').offsetWidth}));
+    const scroll=await inspector.evaluate(el=>el.scrollTop);
+    let release,started;
+    const gate=new Promise(r=>release=r),pending=new Promise(r=>started=r);
+    const target=base+'/asset/troops/barbarian-icon/';
+    const delay=async route=>{started();await gate;await route.continue();};
+    await page.route(target,delay);
+    try{
+      await inspector.locator('[data-related-artwork]').click();
+      await pending;
+      assert(await inspector.locator('[data-copy-kind="id"][data-copy="troops/barbarian_portrait"]').isVisible(),'Previous artwork disappeared during loading');
+      assert.deepEqual(await inspector.boundingBox(),rect,'Inspector resized during loading');
+      release();
+      await inspector.locator('[data-copy-kind="id"][data-copy="troops/barbarian_icon"]').waitFor();
+      await assertFit();
+      assert.deepEqual(await inspector.boundingBox(),rect,'Inspector resized after switching');
+      assert.deepEqual(await inspector.evaluate(el=>({width:el.clientWidth,stage:el.querySelector('[data-zoom-stage]').offsetWidth})),layout,'Inspector columns shifted');
+      assert.equal(await inspector.locator('[data-preview-background]').getAttribute('data-preview-background'),'black');
+      assert(Math.abs(await inspector.evaluate(el=>el.scrollTop)-scroll)<2,'Switch changed inspector scroll position');
+      await inspector.locator('[data-related-artwork]').click();
+      await inspector.locator('[data-copy-kind="id"][data-copy="troops/barbarian_portrait"]').waitFor();
+      await assertFit();
+      assert.deepEqual(await inspector.boundingBox(),rect,'Inspector resized when switching back');
+    }finally{release();await page.unroute(target,delay);}
     await page.keyboard.press('Escape');
   }
   assert.deepEqual(errors,[]);
