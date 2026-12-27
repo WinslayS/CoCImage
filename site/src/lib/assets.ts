@@ -17,6 +17,7 @@ export interface Asset {
   id: string; slug: string; category: string; name_en: string; kind: string;
   level: number | null; original: string; web: string; full_web: string; variants: Record<string,string>;
   dimensions: [number,number]; bytes: number; sha256: string; source: string; quality:ImageQuality;
+  artwork_scope?: 'shared_model'|'single_unit'; shared_artwork_id?:string;
   trim?: {path:string;dimensions:[number,number];bounds:[number,number,number,number];reason:string;source_sha256:string};
 }
 // npm --prefix site runs Astro with site/ as its working directory.
