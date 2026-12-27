@@ -1,3 +1,5 @@
+import { createHash } from 'node:crypto';
+import { orderedFilePaths, uniqueFilePaths } from './file-choices';
 import { readFileSync, statSync } from 'node:fs';
 import { resolve, relative, isAbsolute } from 'node:path';
 
@@ -157,7 +159,28 @@ export function previewSet(a:Asset){
 }
 export function kind(a:Asset){return a.kind==='image' ? 'Image' : a.kind.replaceAll('_',' ').replace(/^./, c=>c.toUpperCase());}
 export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}
+const hashCache=new Map<string,string>();
+export function fileHash(path:string){
+  let hash=hashCache.get(path);
+  if(!hash){
+    // Reuse the same path validation used for file sizes.
+    fileBytes(path);
+    hash=createHash('sha256').update(readFileSync(resolve(root,path))).digest('hex');
+    hashCache.set(path,hash);
+  }
+  return hash;
+}
+export function fileHashes(a:Asset){
+  return Object.fromEntries(orderedFilePaths(a).map(path=>[path,fileHash(path)]));
+}
 export function options(a:Asset) {
-  return [{label:'WebP · default ('+defaultPixels(a)+' px)',path:a.web,bytes:fileBytes(a.web)},{label:'WebP · full size ('+a.dimensions.join(' × ')+' px)',path:a.full_web,bytes:fileBytes(a.full_web)},...(a.trim?[{label:'WebP · trimmed ('+a.trim.dimensions.join(' × ')+' px)',path:a.trim.path,bytes:fileBytes(a.trim.path)}]:[]),...Object.entries(a.variants).sort(([a],[b])=>Number(a)-Number(b)).map(([size,path])=>({label:size+' px · WebP',path,bytes:fileBytes(path)})),{label:'Original · '+a.original.split('.').pop()!.toUpperCase(),path:a.original,bytes:fileBytes(a.original)}];
+  const candidates=[
+    {label:'Original · '+a.original.split('.').pop()!.toUpperCase()+' ('+a.dimensions.join(' × ')+' px)',path:a.original},
+    {label:'WebP · full size ('+a.dimensions.join(' × ')+' px)',path:a.full_web},
+    ...(a.trim?[{label:'WebP · trimmed ('+a.trim.dimensions.join(' × ')+' px)',path:a.trim.path}]:[]),
+    ...Object.entries(a.variants).sort(([x],[y])=>Number(y)-Number(x)).map(([size,path])=>({label:size+' px · WebP',path})),
+    {label:'WebP · default ('+defaultPixels(a)+' px)',path:a.web}
+  ];
+  return uniqueFilePaths(a,fileHashes(a)).map(path=>({...candidates.find(v=>v.path===path)!,bytes:fileBytes(path)}));
 }
 export const totalPaths = ['/', '/docs/', ...views.map(categoryPath), ...assets.map(assetPath)];

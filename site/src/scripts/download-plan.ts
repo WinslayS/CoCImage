@@ -1,6 +1,7 @@
+import {uniqueFilePaths} from '../lib/file-choices';
 export interface DownloadAsset {
   id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];defaultPixels:number;sha256:string;
-  original:string;web:string;full_web:string;trim?:{path:string;dimensions:[number,number]};variants:Record<string,string>;sizes:Record<string,number>;
+  original:string;web:string;full_web:string;trim?:{path:string;dimensions:[number,number]};variants:Record<string,string>;sizes:Record<string,number>;hashes?:Record<string,string>;
 }
 export type DownloadFormat='default'|'full'|'original'|'all'|'64'|'128'|'256'|'512'|'1024';
 export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
@@ -9,7 +10,7 @@ export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
   let missing=0,substituted=0;
   for(const asset of assets){
     let paths:string[]=[];let usedFallback=false;
-    if(format==='all')paths=[asset.original,asset.web,asset.full_web,...(asset.trim?[asset.trim.path]:[]),...Object.values(asset.variants)];
+    if(format==='all')paths=uniqueFilePaths(asset,asset.hashes);
     else if(format==='original')paths=[asset.original];
     else if(format==='default')paths=[asset.web];
     else if(format==='full')paths=[asset.full_web];

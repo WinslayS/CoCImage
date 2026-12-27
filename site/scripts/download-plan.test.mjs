@@ -30,3 +30,33 @@ test('1024 falls back to native size or the largest smaller variant without upsc
   assert.deepEqual([...planDownloads([bigger],'1024').files.keys()],[path]);
   assert.equal(planDownloads([bigger],'1024').substituted,1);
 });
+
+test('all variants removes byte-identical aliases and retains original, trimmed and explicit sizes in descending order',()=>{
+  const trim='web/troops/test-trimmed.webp';
+  const webp={...a,original:'originals/troops/test.webp',trim:{path:trim,dimensions:[180,160]},
+    sizes:{...a.sizes,'originals/troops/test.webp':80,[trim]:80,[a.web]:20},
+    hashes:{'originals/troops/test.webp':'same-native',[a.full_web]:'same-native',[trim]:'different-native',[a.web]:'same-128',[a.variants['128']]:'same-128',[a.variants['64']]:'small'}};
+  const plan=planDownloads([webp],'all');
+  assert.deepEqual([...plan.files.keys()],[webp.original,trim,a.variants['128'],a.variants['64']]);
+  assert.equal(plan.bytes,190);
+  assert.deepEqual(plan.entries[0].paths,[webp.original,trim,a.variants['128'],a.variants['64']]);
+  assert.deepEqual([...planDownloads([webp],'full').files.keys()],[a.full_web]);
+  assert.deepEqual([...planDownloads([webp],'default').files.keys()],[a.web]);
+});
+test('equal sizes alone are not duplicate content; PNG and WebP remain distinct',()=>{
+  const b={...a,sizes:{...a.sizes,[a.full_web]:100},hashes:{[a.original]:'png',[a.full_web]:'webp'}};
+  assert.equal(planDownloads([b],'all').files.size,5);
+});
+test('all variants retains default when unique and deduplicates tiny native aliases',()=>{
+  const b={...a,original:'originals/troops/test.webp',variants:{},
+    sizes:{'originals/troops/test.webp':30,[a.web]:30,[a.full_web]:30},
+    hashes:{'originals/troops/test.webp':'tiny',[a.web]:'tiny',[a.full_web]:'tiny'}};
+  assert.deepEqual([...planDownloads([b],'all').files.keys()],[b.original]);
+  assert(planDownloads([a],'all').files.has(a.web));
+});
+test('separate asset identities keep their own filenames even with identical bytes',()=>{
+  const b={...a,id:'troops/other',original:'originals/troops/other.png',sizes:{...a.sizes,'originals/troops/other.png':100},hashes:{'originals/troops/other.png':'same'}};
+  const first={...a,hashes:{[a.original]:'same'}};
+  const plan=planDownloads([first,b],'all');
+  assert(plan.files.has(first.original)&&plan.files.has(b.original));
+});
