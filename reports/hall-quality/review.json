@@ -1,0 +1,216 @@
+{
+  "applied": 3,
+  "results": [
+    {
+      "id": "town_halls/town_hall_10",
+      "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+      "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+      "path": "images/coc-fankit/Building_HV_Town_Hall_level_10.png",
+      "git_sha": "04bdf89507a49acea59df8326b2f9f168acb35b6",
+      "approved": true,
+      "before": [
+        232,
+        209
+      ],
+      "after": [
+        952,
+        976
+      ],
+      "before_content": [
+        153,
+        181
+      ],
+      "after_content": [
+        950,
+        973
+      ],
+      "gain": 5.376,
+      "source_sha256": "d6e00180248e3a1bae004c479596cfe0f6452eac0b96ca81f9f750ddeef5872b",
+      "status": "applied"
+    },
+    {
+      "id": "builder_halls/builder_hall_10",
+      "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+      "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+      "path": "images/coc-fankit/Building_BB_Builder_Hall_level_10.png",
+      "git_sha": "51c89fb3f1f79ef60b9f8caa78aceb6b59ea99bf",
+      "approved": true,
+      "before": [
+        320,
+        320
+      ],
+      "after": [
+        560,
+        560
+      ],
+      "before_content": [
+        312,
+        317
+      ],
+      "after_content": [
+        454,
+        462
+      ],
+      "gain": 1.455,
+      "source_sha256": "2bf83ff1c476e804d6452ecbc2ab9ba01ffb19af0a6f4897138d52310ba2fc25",
+      "status": "applied"
+    },
+    {
+      "id": "capital_halls/capital_hall_9",
+      "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+      "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+      "path": "images/coc-fankit/Building_CC_Capital_Hall_9.png",
+      "git_sha": "6f121e8a8c778cb1a702a5bc1c2cdd7c2e5f22e9",
+      "approved": true,
+      "before": [
+        500,
+        500
+      ],
+      "after": [
+        600,
+        600
+      ],
+      "before_content": [
+        379,
+        399
+      ],
+      "after_content": [
+        455,
+        480
+      ],
+      "gain": 1.201,
+      "source_sha256": "f447e382fce466a84485b434a7c32be118f55d79aef4ed89ee34f8d8ae719115",
+      "status": "applied"
+    },
+    {
+      "id": "town_halls/town_hall_12",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_12.png",
+      "git_sha": "a500126f963803be31ef751f918867f32f676e50",
+      "approved": false,
+      "before": [
+        286,
+        321
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        286,
+        315
+      ],
+      "after_content": [
+        3564,
+        3521
+      ],
+      "gain": 11.178,
+      "source_sha256": "632d16310e77b3880131342e6c72a2cd46e248888c4d57cb6e4c159dd85b1faa"
+    },
+    {
+      "id": "town_halls/town_hall_13",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_13.png",
+      "git_sha": "d961189bd833ab6e902a375b3c76c07162511dc8",
+      "approved": false,
+      "before": [
+        400,
+        430
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        384,
+        398
+      ],
+      "after_content": [
+        2875,
+        3350
+      ],
+      "gain": 7.487,
+      "source_sha256": "331cbab65ec0dc74ace07112cdde09e87a9521d2a0b942c6dc8ba0bd39532ec5"
+    },
+    {
+      "id": "town_halls/town_hall_14",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_14.png",
+      "git_sha": "fb363d1f620939a5ad89e9e1cb4f1dbd178fe89f",
+      "approved": false,
+      "before": [
+        379,
+        407
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        378,
+        407
+      ],
+      "after_content": [
+        3335,
+        3120
+      ],
+      "gain": 7.666,
+      "source_sha256": "357ca95e95804e73447e03407fe5aedcce958724daea887fa8d903226336c3d3"
+    },
+    {
+      "id": "town_halls/town_hall_15",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_15.png",
+      "git_sha": "82e2a1ed81084585983506ebc0efa7767fe0a5e5",
+      "approved": false,
+      "before": [
+        390,
+        450
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        382,
+        435
+      ],
+      "after_content": [
+        3299,
+        3273
+      ],
+      "gain": 7.524,
+      "source_sha256": "cebb674cf472b695a616c14534a69470d6b75cb564ba98d25970ab2c72046ee8"
+    },
+    {
+      "id": "town_halls/town_hall_16",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_16.png",
+      "git_sha": "51a91fd6696b108fa6a5a761b5747f15dad08f06",
+      "approved": false,
+      "before": [
+        358,
+        418
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        358,
+        418
+      ],
+      "after_content": [
+        3043,
+        3539
+      ],
+      "gain": 8.467,
+      "source_sha256": "bb2ccccbd8c82d4de6763227bd52570a6d8373cf364f90ef1927e86d72e06daa"
+    }
+  ]
+}

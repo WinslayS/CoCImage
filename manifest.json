@@ -6064,86 +6064,79 @@
       "name_en": "Builder Hall 10",
       "kind": "hall",
       "level": 10,
-      "source_path": "images/builder/builder-hall/normal/level-10.png",
+      "source_path": "images/coc-fankit/Building_BB_Builder_Hall_level_10.png",
       "source_display_name": "builder hall level 10",
       "original": "originals/builder_halls/builder_hall_10.webp",
       "web": "web/builder_halls/builder_hall_10.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_10-64.webp",
         "128": "web/builder_halls/builder_hall_10-128.webp",
-        "256": "web/builder_halls/builder_hall_10-256.webp"
+        "256": "web/builder_halls/builder_hall_10-256.webp",
+        "512": "web/builder_halls/builder_hall_10-512.webp"
       },
       "dimensions": [
-        320,
-        320
+        560,
+        560
       ],
-      "bytes": 38482,
-      "sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
-      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-10.png",
+      "bytes": 162068,
+      "sha256": "ed98d0c51d76249d8fab35d3a8a98d0e1abc227d0543db13a3a2b2e75c037104",
+      "source": "https://github.com/Proyolo-ks1/Coc-Bot-Public-Assets/blob/e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a/images/coc-fankit/Building_BB_Builder_Hall_level_10.png",
       "full_web": "web/builder_halls/builder_hall_10-full.webp",
       "reviewed_import": true,
       "quality_upgrade": {
         "previous": {
           "dimensions": [
-            245,
-            246
+            320,
+            320
           ],
-          "bytes": 23702,
-          "sha256": "4df29e53465382d38ba9b1ae9e24843489a8f1363cc00d218233db81712c8fa2",
-          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_10.webp",
-          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+          "sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
+          "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-10.png",
+          "revision": "68f39b31f34f187c795a24796058a538036765c0"
         },
-        "source_sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
-        "source_format": "WEBP",
-        "stored_format": "WEBP",
-        "source_content_dimensions": [
-          312,
-          317
-        ],
-        "effective_gain": 1.349,
-        "review_number": 14
+        "source_sha256": "2bf83ff1c476e804d6452ecbc2ab9ba01ffb19af0a6f4897138d52310ba2fc25",
+        "effective_gain": 1.455
       },
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            320,
-            320
+            560,
+            560
           ],
           "content_bbox": [
-            4,
-            1,
-            316,
-            318
+            41,
+            48,
+            495,
+            510
           ],
           "content_dimensions": [
-            312,
-            317
+            454,
+            462
           ],
-          "content_bbox_fraction": 0.965859,
+          "content_bbox_fraction": 0.668839,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            320,
-            320
+            560,
+            560
           ],
           "content_bbox": [
-            4,
-            1,
-            316,
-            318
+            41,
+            48,
+            495,
+            510
           ],
           "content_dimensions": [
-            312,
-            317
+            454,
+            462
           ],
-          "content_bbox_fraction": 0.965859,
+          "content_bbox_fraction": 0.668839,
           "has_transparency": true
         },
         "sized_source_kind": "original",
         "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -6156,10 +6149,14 @@
           "256": [
             256,
             256
+          ],
+          "512": [
+            512,
+            512
           ]
         },
         "reviewed_replacement": true,
-        "source_sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175"
+        "source_sha256": "ed98d0c51d76249d8fab35d3a8a98d0e1abc227d0543db13a3a2b2e75c037104"
       }
     },
     {
@@ -7888,64 +7885,65 @@
       "name_en": "Capital Hall 9",
       "kind": "hall",
       "level": 9,
-      "source_path": "assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_9.png",
+      "source_path": "images/coc-fankit/Building_CC_Capital_Hall_9.png",
       "source_display_name": "Building CC Capital Hall level 9",
       "original": "originals/capital_halls/capital_hall_9.png",
       "web": "web/capital_halls/capital_hall_9.webp",
       "variants": {
         "64": "web/capital_halls/capital_hall_9-64.webp",
         "128": "web/capital_halls/capital_hall_9-128.webp",
-        "256": "web/capital_halls/capital_hall_9-256.webp"
+        "256": "web/capital_halls/capital_hall_9-256.webp",
+        "512": "web/capital_halls/capital_hall_9-512.webp"
       },
       "dimensions": [
-        500,
-        500
+        600,
+        600
       ],
-      "bytes": 198549,
-      "sha256": "5851d8ad7dd40c54f21256e54a6db9303c7de112b3bc9f1fb5c50d2e20af0320",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_9.png",
+      "bytes": 251930,
+      "sha256": "f447e382fce466a84485b434a7c32be118f55d79aef4ed89ee34f8d8ae719115",
+      "source": "https://github.com/Proyolo-ks1/Coc-Bot-Public-Assets/blob/e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a/images/coc-fankit/Building_CC_Capital_Hall_9.png",
       "full_web": "web/capital_halls/capital_hall_9-full.webp",
       "quality": {
         "source_format": "png",
         "source": {
           "dimensions": [
-            500,
-            500
+            600,
+            600
           ],
           "content_bbox": [
-            58,
-            56,
-            437,
-            455
+            70,
+            66,
+            525,
+            546
           ],
           "content_dimensions": [
-            379,
-            399
+            455,
+            480
           ],
-          "content_bbox_fraction": 0.604884,
+          "content_bbox_fraction": 0.606667,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            500,
-            500
+            600,
+            600
           ],
           "content_bbox": [
-            58,
-            56,
-            437,
-            455
+            70,
+            66,
+            525,
+            546
           ],
           "content_dimensions": [
-            379,
-            399
+            455,
+            480
           ],
-          "content_bbox_fraction": 0.604884,
+          "content_bbox_fraction": 0.606667,
           "has_transparency": true
         },
         "sized_source_kind": "original",
         "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -7958,11 +7956,29 @@
           "256": [
             256,
             256
+          ],
+          "512": [
+            512,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "5851d8ad7dd40c54f21256e54a6db9303c7de112b3bc9f1fb5c50d2e20af0320"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "f447e382fce466a84485b434a7c32be118f55d79aef4ed89ee34f8d8ae719115"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            500,
+            500
+          ],
+          "sha256": "5851d8ad7dd40c54f21256e54a6db9303c7de112b3bc9f1fb5c50d2e20af0320",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_9.png",
+          "revision": "68f39b31f34f187c795a24796058a538036765c0"
+        },
+        "source_sha256": "f447e382fce466a84485b434a7c32be118f55d79aef4ed89ee34f8d8ae719115",
+        "effective_gain": 1.201
+      },
+      "reviewed_import": true
     },
     {
       "id": "chests/2_star_snack_pack",
@@ -37937,91 +37953,115 @@
       "name_en": "Town Hall 10",
       "kind": "hall",
       "level": 10,
-      "source_path": "assets/buildings/home-village/town_hall/level_10.webp",
+      "source_path": "images/coc-fankit/Building_HV_Town_Hall_level_10.png",
       "source_display_name": "town hall level 10",
       "original": "originals/town_halls/town_hall_10.webp",
       "web": "web/town_halls/town_hall_10.webp",
       "variants": {
         "64": "web/town_halls/town_hall_10-64.webp",
-        "128": "web/town_halls/town_hall_10-128.webp"
+        "128": "web/town_halls/town_hall_10-128.webp",
+        "256": "web/town_halls/town_hall_10-256.webp",
+        "512": "web/town_halls/town_hall_10-512.webp"
       },
       "dimensions": [
-        232,
-        209
+        952,
+        976
       ],
-      "bytes": 13250,
-      "sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_10.webp",
+      "bytes": 507962,
+      "sha256": "febeda1f4ecbd08e6de21fb75d4fc8f4cf1063ea7b6d710b432c74e38e0f48e5",
+      "source": "https://github.com/Proyolo-ks1/Coc-Bot-Public-Assets/blob/e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a/images/coc-fankit/Building_HV_Town_Hall_level_10.png",
       "full_web": "web/town_halls/town_hall_10-full.webp",
       "trim": {
         "path": "web/town_halls/town_hall_10-trimmed.webp",
         "dimensions": [
-          157,
-          185
+          952,
+          975
         ],
         "bounds": [
-          39,
-          1,
-          196,
-          186
+          0,
+          0,
+          952,
+          975
         ],
         "reason": "Unusually large asymmetric transparent fields compared with neighboring Town Hall renders.",
-        "source_sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e"
+        "source_sha256": "febeda1f4ecbd08e6de21fb75d4fc8f4cf1063ea7b6d710b432c74e38e0f48e5"
       },
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            232,
-            209
+            952,
+            976
           ],
           "content_bbox": [
-            41,
-            3,
-            194,
-            184
+            1,
+            0,
+            951,
+            973
           ],
           "content_dimensions": [
-            153,
-            181
+            950,
+            973
           ],
-          "content_bbox_fraction": 0.571131,
+          "content_bbox_fraction": 0.994832,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            157,
-            185
+            952,
+            975
           ],
           "content_bbox": [
-            2,
-            2,
-            155,
-            183
+            1,
+            0,
+            951,
+            973
           ],
           "content_dimensions": [
-            153,
-            181
+            950,
+            973
           ],
-          "content_bbox_fraction": 0.953452,
+          "content_bbox_fraction": 0.995852,
           "has_transparency": true
         },
         "sized_source_kind": "trimmed",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            54,
+            62,
             64
           ],
           "128": [
-            109,
+            125,
             128
+          ],
+          "256": [
+            250,
+            256
+          ],
+          "512": [
+            500,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "febeda1f4ecbd08e6de21fb75d4fc8f4cf1063ea7b6d710b432c74e38e0f48e5"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            232,
+            209
+          ],
+          "sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_10.webp",
+          "revision": "68f39b31f34f187c795a24796058a538036765c0"
+        },
+        "source_sha256": "d6e00180248e3a1bae004c479596cfe0f6452eac0b96ca81f9f750ddeef5872b",
+        "effective_gain": 5.376
+      },
+      "reviewed_import": true
     },
     {
       "id": "town_halls/town_hall_11",

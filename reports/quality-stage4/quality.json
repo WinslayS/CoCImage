@@ -3,12 +3,12 @@
     "assets": 618,
     "native_at_least_1024": 19,
     "variants_1024": 17,
-    "indexed_files": 3385,
+    "indexed_files": 3389,
     "resolution_bands": {
       "under_128": 106,
-      "128_to_255": 241,
+      "128_to_255": 240,
       "256_to_511": 193,
-      "512_to_1023": 68,
+      "512_to_1023": 69,
       "1024_plus": 10
     },
     "notes": "Bands describe measured nonzero-alpha content dimensions, not visual fidelity or provenance. Sized variants never upscale. Source canvas retained in full_web."
@@ -4353,43 +4353,43 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            320,
-            320
+            560,
+            560
           ],
           "content_bbox": [
-            4,
-            1,
-            316,
-            318
+            41,
+            48,
+            495,
+            510
           ],
           "content_dimensions": [
-            312,
-            317
+            454,
+            462
           ],
-          "content_bbox_fraction": 0.965859,
+          "content_bbox_fraction": 0.668839,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            320,
-            320
+            560,
+            560
           ],
           "content_bbox": [
-            4,
-            1,
-            316,
-            318
+            41,
+            48,
+            495,
+            510
           ],
           "content_dimensions": [
-            312,
-            317
+            454,
+            462
           ],
-          "content_bbox_fraction": 0.965859,
+          "content_bbox_fraction": 0.668839,
           "has_transparency": true
         },
         "sized_source_kind": "original",
         "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -4402,10 +4402,14 @@
           "256": [
             256,
             256
+          ],
+          "512": [
+            512,
+            512
           ]
         },
         "reviewed_replacement": true,
-        "source_sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175"
+        "source_sha256": "ed98d0c51d76249d8fab35d3a8a98d0e1abc227d0543db13a3a2b2e75c037104"
       },
       "variant_1024": null
     },
@@ -5557,43 +5561,43 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            500,
-            500
+            600,
+            600
           ],
           "content_bbox": [
-            58,
-            56,
-            437,
-            455
+            70,
+            66,
+            525,
+            546
           ],
           "content_dimensions": [
-            379,
-            399
+            455,
+            480
           ],
-          "content_bbox_fraction": 0.604884,
+          "content_bbox_fraction": 0.606667,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            500,
-            500
+            600,
+            600
           ],
           "content_bbox": [
-            58,
-            56,
-            437,
-            455
+            70,
+            66,
+            525,
+            546
           ],
           "content_dimensions": [
-            379,
-            399
+            455,
+            480
           ],
-          "content_bbox_fraction": 0.604884,
+          "content_bbox_fraction": 0.606667,
           "has_transparency": true
         },
         "sized_source_kind": "original",
         "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -5606,10 +5610,14 @@
           "256": [
             256,
             256
+          ],
+          "512": [
+            512,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "5851d8ad7dd40c54f21256e54a6db9303c7de112b3bc9f1fb5c50d2e20af0320"
+        "reviewed_replacement": true,
+        "source_sha256": "f447e382fce466a84485b434a7c32be118f55d79aef4ed89ee34f8d8ae719115"
       },
       "variant_1024": null
     },
@@ -27120,55 +27128,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            232,
-            209
+            952,
+            976
           ],
           "content_bbox": [
-            41,
-            3,
-            194,
-            184
+            1,
+            0,
+            951,
+            973
           ],
           "content_dimensions": [
-            153,
-            181
+            950,
+            973
           ],
-          "content_bbox_fraction": 0.571131,
+          "content_bbox_fraction": 0.994832,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            157,
-            185
+            952,
+            975
           ],
           "content_bbox": [
-            2,
-            2,
-            155,
-            183
+            1,
+            0,
+            951,
+            973
           ],
           "content_dimensions": [
-            153,
-            181
+            950,
+            973
           ],
-          "content_bbox_fraction": 0.953452,
+          "content_bbox_fraction": 0.995852,
           "has_transparency": true
         },
         "sized_source_kind": "trimmed",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            54,
+            62,
             64
           ],
           "128": [
-            109,
+            125,
             128
+          ],
+          "256": [
+            250,
+            256
+          ],
+          "512": [
+            500,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e"
+        "reviewed_replacement": true,
+        "source_sha256": "febeda1f4ecbd08e6de21fb75d4fc8f4cf1063ea7b6d710b432c74e38e0f48e5"
       },
       "variant_1024": null
     },
