@@ -3,7 +3,7 @@
     "assets": 618,
     "native_at_least_1024": 20,
     "variants_1024": 18,
-    "indexed_files": 3391,
+    "indexed_files": 3392,
     "resolution_bands": {
       "under_128": 106,
       "128_to_255": 240,
@@ -7859,36 +7859,36 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox": [
             0,
             0,
-            665,
-            555
+            555,
+            665
           ],
           "content_dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox": [
             0,
             0,
-            665,
-            555
+            555,
+            665
           ],
           "content_dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
@@ -7898,24 +7898,24 @@
         "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            64,
-            53
+            53,
+            64
           ],
           "128": [
-            128,
-            107
+            107,
+            128
           ],
           "256": [
-            256,
-            214
+            214,
+            256
           ],
           "512": [
-            512,
-            427
+            427,
+            512
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048"
+        "source_sha256": "90538bfa2d0ee99baaf57fa5aed381d02508cf092e37a94f21044e96cb1c2770"
       },
       "variant_1024": null
     },
@@ -27790,37 +27790,37 @@
         },
         "sized_source": {
           "dimensions": [
-            396,
-            480
+            368,
+            358
           ],
           "content_bbox": [
             0,
-            0,
-            396,
-            480
+            1,
+            368,
+            357
           ],
           "content_dimensions": [
-            396,
-            480
+            368,
+            356
           ],
-          "content_bbox_fraction": 1.0,
+          "content_bbox_fraction": 0.994413,
           "has_transparency": true
         },
-        "sized_source_kind": "original",
+        "sized_source_kind": "trimmed",
         "resolution_band": "256_to_511",
         "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            53,
-            64
+            64,
+            62
           ],
           "128": [
-            106,
-            128
+            128,
+            125
           ],
           "256": [
-            211,
-            256
+            256,
+            249
           ]
         },
         "reviewed_replacement": true,

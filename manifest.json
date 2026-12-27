@@ -11056,11 +11056,11 @@
         "512": "web/clan_capital/troops/super_dragon_portrait-512.webp"
       },
       "dimensions": [
-        665,
-        555
+        555,
+        665
       ],
-      "bytes": 332015,
-      "sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048",
+      "bytes": 332462,
+      "sha256": "90538bfa2d0ee99baaf57fa5aed381d02508cf092e37a94f21044e96cb1c2770",
       "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
       "reviewed_import": true,
       "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
@@ -11068,36 +11068,36 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox": [
             0,
             0,
-            665,
-            555
+            555,
+            665
           ],
           "content_dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox": [
             0,
             0,
-            665,
-            555
+            555,
+            665
           ],
           "content_dimensions": [
-            665,
-            555
+            555,
+            665
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
@@ -11107,28 +11107,29 @@
         "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            64,
-            53
+            53,
+            64
           ],
           "128": [
-            128,
-            107
+            107,
+            128
           ],
           "256": [
-            256,
-            214
+            214,
+            256
           ],
           "512": [
-            512,
-            427
+            427,
+            512
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048"
+        "source_sha256": "90538bfa2d0ee99baaf57fa5aed381d02508cf092e37a94f21044e96cb1c2770"
       },
       "orientation_correction": {
-        "degrees_counterclockwise": 90,
-        "previous_sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8"
+        "degrees_counterclockwise": 180,
+        "previous_sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048",
+        "reference": "User-supplied Clan Capital in-game info screen"
       }
     },
     {
@@ -39063,37 +39064,37 @@
         },
         "sized_source": {
           "dimensions": [
-            396,
-            480
+            368,
+            358
           ],
           "content_bbox": [
             0,
-            0,
-            396,
-            480
+            1,
+            368,
+            357
           ],
           "content_dimensions": [
-            396,
-            480
+            368,
+            356
           ],
-          "content_bbox_fraction": 1.0,
+          "content_bbox_fraction": 0.994413,
           "has_transparency": true
         },
-        "sized_source_kind": "original",
+        "sized_source_kind": "trimmed",
         "resolution_band": "256_to_511",
         "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            53,
-            64
+            64,
+            62
           ],
           "128": [
-            106,
-            128
+            128,
+            125
           ],
           "256": [
-            211,
-            256
+            256,
+            249
           ]
         },
         "reviewed_replacement": true,
@@ -39112,7 +39113,22 @@
         "source_sha256": "9384495f80ae4c21922458bba77fb18ca14fec003f71a6e4cc328e8a0502b513",
         "effective_gain": 1.678
       },
-      "reviewed_import": true
+      "reviewed_import": true,
+      "trim": {
+        "path": "web/town_halls/town_hall_19_archer-trimmed.webp",
+        "dimensions": [
+          368,
+          358
+        ],
+        "bounds": [
+          28,
+          95,
+          396,
+          453
+        ],
+        "source_sha256": "a3e497793793d4d62b1dba9de247e9d273f7878382a9b0c0a77e8ef0f7732023",
+        "reason": "Remove excess low-alpha outer padding from the Archer Town Hall 19 preview; full native image retained."
+      }
     },
     {
       "id": "town_halls/town_hall_19_barbarian",

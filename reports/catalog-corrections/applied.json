@@ -1,0 +1,34 @@
+[
+  {
+    "id": "clan_capital/troops/super_dragon_portrait",
+    "before": [
+      665,
+      555
+    ],
+    "after": [
+      555,
+      665
+    ],
+    "action": "additional_90_ccw_total_180",
+    "pixel_exact": true
+  },
+  {
+    "id": "town_halls/town_hall_19_archer",
+    "before": [
+      396,
+      480
+    ],
+    "after": [
+      368,
+      358
+    ],
+    "crop": [
+      28,
+      95,
+      396,
+      453
+    ],
+    "outside_max_alpha": 4,
+    "original_preserved": true
+  }
+]
