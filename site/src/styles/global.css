@@ -188,3 +188,23 @@ dialog[open]:not(#category-dialog){animation:dialog-in 200ms cubic-bezier(.2,.8,
 .asset-art:has(>img[data-preview-state=error])::after{content:"Preview unavailable";position:absolute;inset:0;display:grid;place-items:center;padding:12px;color:var(--muted);font-size:11px;text-align:center;pointer-events:none}
 @media(hover:hover) and (pointer:fine){.asset-link:hover .asset-art img{transform:scale(1.035)}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
+
+/* Asset navigation and inspection. Zoom changes only the preview transform. */
+.standalone>.back-link{display:inline-flex;min-height:44px;padding:10px 15px;margin-bottom:24px;color:var(--text);font-size:13px;font-weight:600;white-space:normal;max-width:100%;text-align:left}
+.standalone>.back-link:hover{color:var(--accent);border-color:var(--accent)}
+.detail-art[data-zoom-stage]{position:relative;min-width:0;isolation:isolate;touch-action:pan-y pinch-zoom}
+.detail-art[data-zoom-stage]:focus-visible{outline:2px solid var(--focus);outline-offset:3px}
+.detail-art[data-zoom-stage] img{transform-origin:center;user-select:none;-webkit-user-drag:none;pointer-events:none}
+.detail-art[data-zoom-ready="true"]{cursor:zoom-in}
+.detail-art[data-zoomed="true"]{cursor:grab;touch-action:none}
+.detail-art[data-dragging="true"]{cursor:grabbing}
+.preview-zoom-bar{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-top:10px;flex-wrap:wrap}
+.zoom-buttons{display:inline-flex;align-items:stretch;border:1px solid var(--line);border-radius:6px;overflow:hidden;background:var(--surface)}
+.zoom-control{display:flex;align-items:center;justify-content:center;min-width:42px;min-height:42px;padding:0 10px;background:transparent;border:0;color:var(--text);font-size:12px}
+.zoom-control+.zoom-control{border-left:1px solid var(--line)}
+.zoom-control:hover:not(:disabled){background:var(--surface-raised);color:var(--accent)}
+.zoom-control:disabled{opacity:.42;cursor:default}
+.zoom-control:focus-visible{outline-offset:-3px}
+.zoom-reset{min-width:64px;font-family:var(--mono)}
+.zoom-hint{font-size:11px;color:var(--muted)}
+@media(max-width:640px){.standalone>.back-link{margin-bottom:20px}.zoom-control{min-width:44px;min-height:44px}.zoom-reset{min-width:64px}.zoom-hint{font-size:10px}}

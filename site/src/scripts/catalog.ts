@@ -1,3 +1,4 @@
+import {initPreviewZoom,destroyPreviewZoom} from './preview-zoom';
 import {notify} from './common';
 import {initDownloads} from './downloads';
 const search=document.querySelector<HTMLInputElement>('#asset-search');
@@ -200,7 +201,7 @@ grid?.addEventListener('click',async e=>{
   const link=e.target.closest<HTMLAnchorElement>('[data-asset-link]');
   if(!link||!dialog||!content||typeof dialog.showModal!=='function')return;
   e.preventDefault();opener=link;controller?.abort();const request=new AbortController();controller=request;
-  content.replaceChildren();const loading=document.createElement('p');loading.className='dialog-loading';loading.textContent='Loading asset…';content.append(loading);
+  destroyPreviewZoom(content);content.replaceChildren();const loading=document.createElement('p');loading.className='dialog-loading';loading.textContent='Loading asset…';content.append(loading);
   if(!dialog.open)dialog.showModal();
   try{
     const response=await fetch(link.href,{signal:request.signal});if(!response.ok)throw Error('Asset page unavailable');
@@ -208,6 +209,8 @@ grid?.addEventListener('click',async e=>{
     if(!section)throw Error('No asset data');
     if(request.signal.aborted||!dialog.open)return;
     content.replaceChildren(document.importNode(section,true));
+    content.querySelector('[data-modal-permalink]')?.removeAttribute('hidden');
+    initPreviewZoom(content);
     const img=content.querySelector<HTMLImageElement>('[data-detail-image]');
     const px=content.querySelector<HTMLElement>('[data-pixel-size]');
     if(img?.complete&&img.naturalWidth&&px)px.textContent=img.naturalWidth+' × '+img.naturalHeight+' px';
@@ -215,4 +218,4 @@ grid?.addEventListener('click',async e=>{
 });
 document.querySelector('#close-dialog')?.addEventListener('click',()=>dialog?.close());
 dialog?.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});
-dialog?.addEventListener('close',()=>{controller?.abort();content?.replaceChildren();opener?.focus();});
+dialog?.addEventListener('close',()=>{controller?.abort();if(content){destroyPreviewZoom(content);content.replaceChildren();}opener?.focus();});

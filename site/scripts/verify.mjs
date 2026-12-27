@@ -51,6 +51,9 @@ for(const a of manifest.files){
   assert.equal(Boolean(a.variants['1024']),Math.max(...q.sized_source.dimensions)>=1024);
   if(a.variants['1024'])assert(html.includes('1024 px · WebP'),'Missing 1024 option');
   assert(html.includes('data-content-dimensions')&&html.includes('data-max-preset'),'Missing quality details');
+  assert(html.includes('data-zoom-stage')&&html.includes('data-zoom-toolbar')&&html.includes('data-zoom-reset'),'Missing preview zoom');
+  assert(/<a[^>]*data-modal-permalink[^>]*hidden/.test(html),'Standalone page must hide modal-only link');
+  assert(html.includes('button secondary back-link'),'Missing accessible back button');
   if(a.trim){assert.deepEqual(byId.get(a.id).trim,a.trim);assert(html.includes('WebP · trimmed'));assert.equal(a.trim.source_sha256,a.sha256);}
   assert.equal(byId.get(a.id).defaultPixels,Math.min(Math.max(...a.dimensions),128),'Unexpected default resolution: '+a.id);
   assert(html.includes('WebP · full size'),'Missing full-size option');

@@ -7,10 +7,11 @@ const variants=options(a);
 const initial=variants.find(v=>v.path===a.trim?.path)||variants[1];
 ---
 <section class="asset-detail" data-asset-detail>
-  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(collection(a))}>{label(collection(a))}</a> / {kind(a)}</p><h1>{a.name_en}</h1><p class="mono detail-id">{a.id}</p></div><a class="button secondary permalink" href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
+  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(collection(a))}>{label(collection(a))}</a> / {kind(a)}</p><h1>{a.name_en}</h1><p class="mono detail-id">{a.id}</p></div><a class="button secondary permalink" data-modal-permalink hidden href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
   <div class="detail-grid">
     <div>
-      <div class="detail-art checker" data-preview-background="checker"><img data-detail-image src={remote(initial.path)} alt={assetTitle(a)} decoding="async" referrerpolicy="no-referrer"/></div>
+      <div class="detail-art checker" data-preview-background="checker" data-zoom-stage><img data-detail-image src={remote(initial.path)} alt={assetTitle(a)} decoding="async" referrerpolicy="no-referrer" draggable="false"/></div>
+      <div class="preview-zoom-bar" data-zoom-toolbar hidden><div class="zoom-buttons" role="group" aria-label="Image zoom"><button type="button" class="zoom-control" data-zoom-out aria-label="Zoom out" title="Zoom out" disabled><Icon name="minus" size={18}/></button><button type="button" class="zoom-control zoom-reset" data-zoom-reset aria-label="Reset zoom to fit" title="Reset zoom to fit" disabled><span data-zoom-value>Fit</span></button><button type="button" class="zoom-control" data-zoom-in aria-label="Zoom in" title="Zoom in"><Icon name="plus" size={18}/></button></div><span class="zoom-hint" data-zoom-hint>Zoom to inspect</span></div>
       <div class="preview-tools"><span data-pixel-size>Preview · WebP</span><div aria-label="Preview background"><button type="button" class="swatch checker active" data-background="checker" aria-label="Transparent grid" aria-pressed="true"></button><button type="button" class="swatch white" data-background="white" aria-label="White background" aria-pressed="false"></button><button type="button" class="swatch black" data-background="black" aria-label="Dark background" aria-pressed="false"></button></div></div>
     </div>
     <div class="detail-controls">

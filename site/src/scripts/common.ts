@@ -1,3 +1,4 @@
+import {initPreviewZoom,resetPreviewZoom} from './preview-zoom';
 let toastTimer:ReturnType<typeof setTimeout>;
 export function notify(message:string){
   const toast=document.querySelector<HTMLElement>('.toast');
@@ -27,6 +28,7 @@ document.addEventListener('load',event=>{
   if(event.target instanceof HTMLImageElement&&event.target.matches('[data-detail-image]'))detailDimensions(event.target);
 },true);
 document.querySelectorAll<HTMLImageElement>('[data-detail-image]').forEach(detailDimensions);
+initPreviewZoom(document);
 document.addEventListener('click',async event=>{
   const target=event.target instanceof Element?event.target:null;
   if(!target)return;
@@ -36,6 +38,7 @@ document.addEventListener('click',async event=>{
   if(variant){
     const detail=variant.closest<HTMLElement>('[data-asset-detail]');const url=variant.dataset.variant;const filename=variant.dataset.filename;
     if(!detail||!url||!filename)return;
+    resetPreviewZoom(detail);
     detail.querySelectorAll<HTMLButtonElement>('[data-variant]').forEach(b=>{b.classList.toggle('active',b===variant);b.setAttribute('aria-pressed',String(b===variant));});
     const img=detail.querySelector<HTMLImageElement>('[data-detail-image]');const px=detail.querySelector<HTMLElement>('[data-pixel-size]');if(px)px.textContent='Loading preview…';if(img){img.src=url;if(img.complete)detailDimensions(img);}
     const download=detail.querySelector<HTMLAnchorElement>('[data-current-download]');if(download){download.href=url;download.dataset.download=filename;}
