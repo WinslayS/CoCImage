@@ -250,3 +250,9 @@ a.artwork-tab:hover{color:var(--text);background:var(--surface)}
   #asset-dialog .detail-heading{grid-template-columns:minmax(0,1fr);align-items:start}
   #asset-dialog .detail-heading .permalink{justify-self:start}
 }
+
+/* Long asset names must remain readable without moving the card controls. */
+.asset-info{grid-template-rows:minmax(2.7em,auto) auto;align-content:start;min-height:72px}
+.asset-name{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;white-space:normal;overflow:hidden;text-overflow:ellipsis;line-height:1.35;overflow-wrap:anywhere;align-self:start}
+.asset-meta{align-self:start}
+@media(max-width:640px){.asset-info{min-height:68px}}

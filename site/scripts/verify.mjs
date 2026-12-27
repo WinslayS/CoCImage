@@ -104,3 +104,22 @@ assert(outputs.filter(p=>p.endsWith('.js')).every(p=>statSync(p).size<160*1024),
 console.log('Verified '+seen.size+' asset pages, '+expected.size+' source files, '+outputs.length+' static output files; no raster assets served by Vercel.');
 
 console.log('Verified '+uniqueCount+' distinct choices; '+duplicateCount+' byte-identical aliases hidden, all public paths preserved.');
+
+const catalogMarkup=readFileSync(join(dist,'index.html'),'utf8');
+const grouping=new Map([...catalogMarkup.matchAll(/data-id="([^"]+)"[^>]*data-group="([^"]+)"/g)].map(m=>[m[1],m[2].replace(/&amp;/g,'&')]));
+for(const a of manifest.files){
+  const g=grouping.get(a.id);
+  if(['equipment','spells','resources','battle_ui','clan_capital'].includes(a.category)){
+    assert(g,'Missing group: '+a.id);
+    assert(!/^(Other|Unclassified)|^Mega troops$/.test(g),'Incorrect fallback group: '+a.id+' '+g);
+  }
+}
+for(const [id,g] of Object.entries({
+  'equipment/electro_fangs':'Dragon Duke','equipment/monolith_arrow':'Archer Queen',
+  'equipment/frost_flake':'Royal Champion','equipment/meteor_staff':'Minion Prince',
+  'equipment/portal_pendant':'Minion Prince','spells/angry_spell':'Dark Elixir spells',
+  'spells/ice_block_spell':'Dark Elixir spells','spells/heroic_spell':'Elixir spells',
+  'spells/revive_spell':'Elixir spells','spells/totem_spell':'Elixir spells',
+  'resources/sparky_stones':'Medals & currencies','resources/gold':'Home Village resources',
+  'clan_capital/troops/flying_fortress_icon':'Capital troops'
+}))assert.equal(grouping.get(id),g,id);
