@@ -38290,102 +38290,104 @@
       "name_en": "Town Hall 13",
       "kind": "hall",
       "level": 13,
-      "source_path": "images/home/town-hall/normal/level-13.png",
+      "source_path": "Townhalls/Home Base/Town_Hall_level_13.png",
       "source_display_name": "town hall level 13",
       "original": "originals/town_halls/town_hall_13.webp",
       "web": "web/town_halls/town_hall_13.webp",
       "variants": {
         "64": "web/town_halls/town_hall_13-64.webp",
         "128": "web/town_halls/town_hall_13-128.webp",
-        "256": "web/town_halls/town_hall_13-256.webp"
+        "256": "web/town_halls/town_hall_13-256.webp",
+        "512": "web/town_halls/town_hall_13-512.webp",
+        "1024": "web/town_halls/town_hall_13-1024.webp"
       },
       "dimensions": [
-        400,
-        430
+        4096,
+        4096
       ],
-      "bytes": 45414,
-      "sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
-      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-13.png",
+      "bytes": 6127394,
+      "sha256": "381fe2d67fda478d1e28c9ef4ea96204af58da9edc910a97e4430b573684315f",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Townhalls/Home Base/Town_Hall_level_13.png",
       "full_web": "web/town_halls/town_hall_13-full.webp",
       "reviewed_import": true,
       "quality_upgrade": {
         "previous": {
           "dimensions": [
-            227,
-            219
+            400,
+            430
           ],
-          "bytes": 18262,
-          "sha256": "7036e76acd48f205f4281c57c270764feaddb29115056ba9361852f61184b414",
-          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_13.webp",
-          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+          "sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
+          "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-13.png",
+          "revision": "f48194e40e79dcedbe0d52940c17e92e37066e63"
         },
-        "source_sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
-        "source_format": "WEBP",
-        "stored_format": "WEBP",
-        "source_content_dimensions": [
-          384,
-          398
-        ],
-        "effective_gain": 1.93,
-        "review_number": 95
+        "source_sha256": "331cbab65ec0dc74ace07112cdde09e87a9521d2a0b942c6dc8ba0bd39532ec5",
+        "effective_gain": 7.487
       },
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            400,
-            430
+            4096,
+            4096
           ],
           "content_bbox": [
-            9,
-            29,
-            393,
-            427
+            707,
+            315,
+            3582,
+            3665
           ],
           "content_dimensions": [
-            384,
-            398
+            2875,
+            3350
           ],
-          "content_bbox_fraction": 0.888558,
+          "content_bbox_fraction": 0.574067,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            400,
-            430
+            4096,
+            4096
           ],
           "content_bbox": [
-            9,
-            29,
-            393,
-            427
+            707,
+            315,
+            3582,
+            3665
           ],
           "content_dimensions": [
-            384,
-            398
+            2875,
+            3350
           ],
-          "content_bbox_fraction": 0.888558,
+          "content_bbox_fraction": 0.574067,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "1024_plus",
+        "max_variant_px": 1024,
         "variant_dimensions": {
           "64": [
-            60,
+            64,
             64
           ],
           "128": [
-            119,
+            128,
             128
           ],
           "256": [
-            238,
+            256,
             256
+          ],
+          "512": [
+            512,
+            512
+          ],
+          "1024": [
+            1024,
+            1024
           ]
         },
         "reviewed_replacement": true,
-        "source_sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39"
+        "source_sha256": "381fe2d67fda478d1e28c9ef4ea96204af58da9edc910a97e4430b573684315f"
       }
     },
     {

@@ -1,0 +1,32 @@
+{
+  "applied": 1,
+  "results": [
+    {
+      "id": "town_halls/town_hall_13",
+      "repo": "Anubhav1603/clash-of-clans-assets",
+      "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+      "path": "Townhalls/Home Base/Town_Hall_level_13.png",
+      "git_sha": "d961189bd833ab6e902a375b3c76c07162511dc8",
+      "source_sha256": "331cbab65ec0dc74ace07112cdde09e87a9521d2a0b942c6dc8ba0bd39532ec5",
+      "approved": true,
+      "before": [
+        400,
+        430
+      ],
+      "after": [
+        4096,
+        4096
+      ],
+      "before_content": [
+        384,
+        398
+      ],
+      "after_content": [
+        2875,
+        3350
+      ],
+      "gain": 7.487,
+      "status": "applied"
+    }
+  ]
+}

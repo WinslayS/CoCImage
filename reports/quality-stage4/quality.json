@@ -1,15 +1,15 @@
 {
   "summary": {
     "assets": 618,
-    "native_at_least_1024": 19,
-    "variants_1024": 17,
-    "indexed_files": 3389,
+    "native_at_least_1024": 20,
+    "variants_1024": 18,
+    "indexed_files": 3391,
     "resolution_bands": {
       "under_128": 106,
       "128_to_255": 240,
-      "256_to_511": 193,
+      "256_to_511": 192,
       "512_to_1023": 69,
-      "1024_plus": 10
+      "1024_plus": 11
     },
     "notes": "Bands describe measured nonzero-alpha content dimensions, not visual fidelity or provenance. Sized variants never upscale. Source canvas retained in full_web."
   },
@@ -27326,61 +27326,69 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            400,
-            430
+            4096,
+            4096
           ],
           "content_bbox": [
-            9,
-            29,
-            393,
-            427
+            707,
+            315,
+            3582,
+            3665
           ],
           "content_dimensions": [
-            384,
-            398
+            2875,
+            3350
           ],
-          "content_bbox_fraction": 0.888558,
+          "content_bbox_fraction": 0.574067,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            400,
-            430
+            4096,
+            4096
           ],
           "content_bbox": [
-            9,
-            29,
-            393,
-            427
+            707,
+            315,
+            3582,
+            3665
           ],
           "content_dimensions": [
-            384,
-            398
+            2875,
+            3350
           ],
-          "content_bbox_fraction": 0.888558,
+          "content_bbox_fraction": 0.574067,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "1024_plus",
+        "max_variant_px": 1024,
         "variant_dimensions": {
           "64": [
-            60,
+            64,
             64
           ],
           "128": [
-            119,
+            128,
             128
           ],
           "256": [
-            238,
+            256,
             256
+          ],
+          "512": [
+            512,
+            512
+          ],
+          "1024": [
+            1024,
+            1024
           ]
         },
         "reviewed_replacement": true,
-        "source_sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39"
+        "source_sha256": "381fe2d67fda478d1e28c9ef4ea96204af58da9edc910a97e4430b573684315f"
       },
-      "variant_1024": null
+      "variant_1024": "web/town_halls/town_hall_13-1024.webp"
     },
     {
       "id": "town_halls/town_hall_14",
