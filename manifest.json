@@ -424,7 +424,22 @@
       "bytes": 65568,
       "sha256": "868ea30f38c6ea92178fede984807ff77302b70cb2a9b6ef3f4c1c78310e210f",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_Gold_Pass.png",
-      "full_web": "web/battle_ui/icon_hv_gold_pass-full.webp"
+      "full_web": "web/battle_ui/icon_hv_gold_pass-full.webp",
+      "trim": {
+        "path": "web/battle_ui/icon_hv_gold_pass-trimmed.webp",
+        "dimensions": [
+          708,
+          782
+        ],
+        "bounds": [
+          349,
+          309,
+          1057,
+          1091
+        ],
+        "reason": "Excessive empty canvas: only 28% of the original bounding area contains the badge.",
+        "source_sha256": "868ea30f38c6ea92178fede984807ff77302b70cb2a9b6ef3f4c1c78310e210f"
+      }
     },
     {
       "id": "battle_ui/icon_hv_in",
@@ -626,7 +641,22 @@
       "bytes": 21317,
       "sha256": "87cfb707a87405e1ff3ae1568cf545d7d6cd9ad872647c1b0d7f0cdaa313c38a",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_Podium.png",
-      "full_web": "web/battle_ui/icon_hv_podium-full.webp"
+      "full_web": "web/battle_ui/icon_hv_podium-full.webp",
+      "trim": {
+        "path": "web/battle_ui/icon_hv_podium-trimmed.webp",
+        "dimensions": [
+          417,
+          212
+        ],
+        "bounds": [
+          18,
+          64,
+          435,
+          276
+        ],
+        "reason": "Excessive vertical margins around the isolated podium.",
+        "source_sha256": "87cfb707a87405e1ff3ae1568cf545d7d6cd9ad872647c1b0d7f0cdaa313c38a"
+      }
     },
     {
       "id": "battle_ui/icon_hv_raid_attack",
@@ -722,7 +752,22 @@
       "bytes": 72744,
       "sha256": "2feeeaf2875ed3bf3701cb4416100b900cfdc56eb1494df5da24ae8d8285c9a3",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_Start_Flag.png",
-      "full_web": "web/battle_ui/icon_hv_start_flag-full.webp"
+      "full_web": "web/battle_ui/icon_hv_start_flag-full.webp",
+      "trim": {
+        "path": "web/battle_ui/icon_hv_start_flag-trimmed.webp",
+        "dimensions": [
+          370,
+          410
+        ],
+        "bounds": [
+          65,
+          45,
+          435,
+          455
+        ],
+        "reason": "Large empty outer margins around the isolated flag.",
+        "source_sha256": "2feeeaf2875ed3bf3701cb4416100b900cfdc56eb1494df5da24ae8d8285c9a3"
+      }
     },
     {
       "id": "battle_ui/icon_hv_sword",
@@ -868,7 +913,22 @@
       "sha256": "6a49813102fb6eb89913eab06538b28be261d98bbdd2cbab46cfaf8a115210ac",
       "source": "https://sc-clashofclans.zendesk.com/hc/article_attachments/49530533191835",
       "reviewed_import": true,
-      "full_web": "web/builder_base/baby_dragon_portrait-full.webp"
+      "full_web": "web/builder_base/baby_dragon_portrait-full.webp",
+      "trim": {
+        "path": "web/builder_base/baby_dragon_portrait-trimmed.webp",
+        "dimensions": [
+          891,
+          981
+        ],
+        "bounds": [
+          105,
+          59,
+          996,
+          1040
+        ],
+        "reason": "Large outer transparent margins around the isolated official portrait.",
+        "source_sha256": "6a49813102fb6eb89913eab06538b28be261d98bbdd2cbab46cfaf8a115210ac"
+      }
     },
     {
       "id": "builder_base/heroes/battle_copter_icon",
@@ -10455,7 +10515,22 @@
       "bytes": 13250,
       "sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e",
       "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_10.webp",
-      "full_web": "web/town_halls/town_hall_10-full.webp"
+      "full_web": "web/town_halls/town_hall_10-full.webp",
+      "trim": {
+        "path": "web/town_halls/town_hall_10-trimmed.webp",
+        "dimensions": [
+          157,
+          185
+        ],
+        "bounds": [
+          39,
+          1,
+          196,
+          186
+        ],
+        "reason": "Unusually large asymmetric transparent fields compared with neighboring Town Hall renders.",
+        "source_sha256": "cf7291061ca1a8634d48ec17cb08b0d32b20483439124b3e72903c2a6990516e"
+      }
     },
     {
       "id": "town_halls/town_hall_11",

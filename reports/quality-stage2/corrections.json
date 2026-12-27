@@ -1,0 +1,136 @@
+{
+  "approved": 5,
+  "assets": [
+    {
+      "id": "battle_ui/icon_hv_gold_pass",
+      "before": [
+        1400,
+        1400
+      ],
+      "after": [
+        708,
+        782
+      ],
+      "crop": [
+        349,
+        309,
+        1057,
+        1091
+      ],
+      "removed_pixels": 1406344,
+      "removed_visible_pixels": 0,
+      "updated_web_paths": [
+        "web/battle_ui/icon_hv_gold_pass-64.webp",
+        "web/battle_ui/icon_hv_gold_pass-128.webp",
+        "web/battle_ui/icon_hv_gold_pass-256.webp",
+        "web/battle_ui/icon_hv_gold_pass-512.webp",
+        "web/battle_ui/icon_hv_gold_pass.webp"
+      ],
+      "trimmed_web": "web/battle_ui/icon_hv_gold_pass-trimmed.webp"
+    },
+    {
+      "id": "battle_ui/icon_hv_podium",
+      "before": [
+        453,
+        340
+      ],
+      "after": [
+        417,
+        212
+      ],
+      "crop": [
+        18,
+        64,
+        435,
+        276
+      ],
+      "removed_pixels": 65616,
+      "removed_visible_pixels": 0,
+      "updated_web_paths": [
+        "web/battle_ui/icon_hv_podium-64.webp",
+        "web/battle_ui/icon_hv_podium-128.webp",
+        "web/battle_ui/icon_hv_podium-256.webp",
+        "web/battle_ui/icon_hv_podium.webp"
+      ],
+      "trimmed_web": "web/battle_ui/icon_hv_podium-trimmed.webp"
+    },
+    {
+      "id": "battle_ui/icon_hv_start_flag",
+      "before": [
+        500,
+        500
+      ],
+      "after": [
+        370,
+        410
+      ],
+      "crop": [
+        65,
+        45,
+        435,
+        455
+      ],
+      "removed_pixels": 98300,
+      "removed_visible_pixels": 0,
+      "updated_web_paths": [
+        "web/battle_ui/icon_hv_start_flag-64.webp",
+        "web/battle_ui/icon_hv_start_flag-128.webp",
+        "web/battle_ui/icon_hv_start_flag-256.webp",
+        "web/battle_ui/icon_hv_start_flag.webp"
+      ],
+      "trimmed_web": "web/battle_ui/icon_hv_start_flag-trimmed.webp"
+    },
+    {
+      "id": "builder_base/baby_dragon_portrait",
+      "before": [
+        1100,
+        1100
+      ],
+      "after": [
+        891,
+        981
+      ],
+      "crop": [
+        105,
+        59,
+        996,
+        1040
+      ],
+      "removed_pixels": 335929,
+      "removed_visible_pixels": 0,
+      "updated_web_paths": [
+        "web/builder_base/baby_dragon_portrait-64.webp",
+        "web/builder_base/baby_dragon_portrait-128.webp",
+        "web/builder_base/baby_dragon_portrait-256.webp",
+        "web/builder_base/baby_dragon_portrait-512.webp",
+        "web/builder_base/baby_dragon_portrait.webp"
+      ],
+      "trimmed_web": "web/builder_base/baby_dragon_portrait-trimmed.webp"
+    },
+    {
+      "id": "town_halls/town_hall_10",
+      "before": [
+        232,
+        209
+      ],
+      "after": [
+        157,
+        185
+      ],
+      "crop": [
+        39,
+        1,
+        196,
+        186
+      ],
+      "removed_pixels": 19443,
+      "removed_visible_pixels": 0,
+      "updated_web_paths": [
+        "web/town_halls/town_hall_10-64.webp",
+        "web/town_halls/town_hall_10-128.webp",
+        "web/town_halls/town_hall_10.webp"
+      ],
+      "trimmed_web": "web/town_halls/town_hall_10-trimmed.webp"
+    }
+  ]
+}
