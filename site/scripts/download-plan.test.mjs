@@ -12,3 +12,5 @@ test('all variants and original',()=>{const p=planDownloads([a,a],'all');assert.
 test('exact available size and original',()=>{assert.equal(planDownloads([a],'128').bytes,20);assert.equal(planDownloads([a],'original').bytes,100);});
 test('reject invalid paths and unknown byte sizes',()=>{assert.throws(()=>planDownloads([{...a,web:'web/../outside.png',sizes:{'web/../outside.png':1}}],'default'));assert.throws(()=>planDownloads([{...a,sizes:{}}],'default'));});
 test('full-size WebP preserves the explicit file; native fallback beats a small default',()=>{assert.equal(planDownloads([a],'full').bytes,80);assert.equal(planDownloads([{...a,defaultPixels:128}],'256').bytes,80);});
+
+test('reviewed crop preserves original and full URLs, participates in all and size fallback',()=>{const t={...a,defaultPixels:128,trim:{path:'web/troops/test-trimmed.webp',dimensions:[180,160]},sizes:{...a.sizes,'web/troops/test-trimmed.webp':75}};assert.equal(planDownloads([t],'full').bytes,80);assert.equal(planDownloads([t],'256').bytes,75);assert.equal(planDownloads([t],'all').files.size,6);});

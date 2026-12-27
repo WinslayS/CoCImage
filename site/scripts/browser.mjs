@@ -101,6 +101,12 @@ try{
     await icon.waitFor({state:'visible'});
     await high.waitForFunction(()=>document.querySelector('[data-id="troops/ice_golem_icon"] img[data-src]')?.currentSrc.includes('-full.webp'));
   }finally{await retina.close();}
+  await page.goto(base+'/asset/battle-ui/icon-hv-gold-pass/');
+  assert.match(await page.locator('[data-current-url]').inputValue(),/gold_pass-trimmed\.webp$/);
+  await page.locator('[data-variant]').filter({hasText:'WebP · full size'}).click();
+  assert.match(await page.locator('[data-current-url]').inputValue(),/gold_pass-full\.webp$/);
+  await page.locator('[data-variant]').last().click();
+  assert.match(await page.locator('[data-current-url]').inputValue(),/originals\/battle_ui\/icon_hv_gold_pass/);
   await page.goto(base+'/category/heroes/');
   await page.waitForSelector('#catalog-refine');
   assert.equal(await page.locator('#selected-count').textContent(),'1 selected');

@@ -5,6 +5,7 @@ export interface Asset {
   id: string; slug: string; category: string; name_en: string; kind: string;
   level: number | null; original: string; web: string; full_web: string; variants: Record<string,string>;
   dimensions: [number,number]; bytes: number; sha256: string; source: string;
+  trim?: {path:string;dimensions:[number,number];bounds:[number,number,number,number];reason:string;source_sha256:string};
 }
 // npm --prefix site runs Astro with site/ as its working directory.
 const root = resolve(process.cwd(), '..');
@@ -127,7 +128,7 @@ if (manifest.asset_count!==assets.length || new Set(assets.map(a=>a.id)).size!==
 export const categories=categoryOrder.filter(id=>assets.some(a=>collection(a)===id));
 export const views=[...categories,'leagues',...groups.map(g=>g.id)];
 export const counts=Object.fromEntries(views.map(id=>[id,assets.filter(a=>inView(a,id)).length]));
-export const fileCount = new Set(assets.flatMap(a=>[a.original,a.web,a.full_web,...Object.values(a.variants)])).size;
+export const fileCount = new Set(assets.flatMap(a=>[a.original,a.web,a.full_web,...(a.trim?[a.trim.path]:[]),...Object.values(a.variants)])).size;
 export function preview(a:Asset){return a.variants['128'] || a.web;}
 export function defaultPixels(a:Asset){
   const data=readFileSync(resolve(root,a.web));
@@ -138,15 +139,15 @@ export function defaultPixels(a:Asset){
 // descriptors relative to that long edge, not to the old 128px default.
 // Never offer the 64px thumbnail when a larger native image exists.
 export function previewSet(a:Asset){
-  const max=Math.max(...a.dimensions);
+  const max=Math.max(...(a.trim?.dimensions||a.dimensions));
   const candidates=new Map<number,string>();
   for(const size of [128,256,512])if(a.variants[String(size)])candidates.set(size,a.variants[String(size)]);
-  if(max<=512&&!candidates.has(max))candidates.set(max,max<128?a.web:a.full_web);
+  if(max<=512&&!candidates.has(max))candidates.set(max,max<128?a.web:(a.trim?.path||a.full_web));
   return [...candidates].sort(([x],[y])=>x-y).map(([size,path])=>remote(path)+' '+(size/112).toFixed(4)+'x').join(',')||undefined;
 }
 export function kind(a:Asset){return a.kind==='image' ? 'Image' : a.kind.replaceAll('_',' ').replace(/^./, c=>c.toUpperCase());}
 export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}
 export function options(a:Asset) {
-  return [{label:'WebP · default ('+defaultPixels(a)+' px)',path:a.web,bytes:fileBytes(a.web)},{label:'WebP · full size ('+a.dimensions.join(' × ')+' px)',path:a.full_web,bytes:fileBytes(a.full_web)},...Object.entries(a.variants).sort(([a],[b])=>Number(a)-Number(b)).map(([size,path])=>({label:size+' px · WebP',path,bytes:fileBytes(path)})),{label:'Original · '+a.original.split('.').pop()!.toUpperCase(),path:a.original,bytes:fileBytes(a.original)}];
+  return [{label:'WebP · default ('+defaultPixels(a)+' px)',path:a.web,bytes:fileBytes(a.web)},{label:'WebP · full size ('+a.dimensions.join(' × ')+' px)',path:a.full_web,bytes:fileBytes(a.full_web)},...(a.trim?[{label:'WebP · trimmed ('+a.trim.dimensions.join(' × ')+' px)',path:a.trim.path,bytes:fileBytes(a.trim.path)}]:[]),...Object.entries(a.variants).sort(([a],[b])=>Number(a)-Number(b)).map(([size,path])=>({label:size+' px · WebP',path,bytes:fileBytes(path)})),{label:'Original · '+a.original.split('.').pop()!.toUpperCase(),path:a.original,bytes:fileBytes(a.original)}];
 }
 export const totalPaths = ['/', '/docs/', ...views.map(categoryPath), ...assets.map(assetPath)];
