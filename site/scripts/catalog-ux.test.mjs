@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {searchIndex,matchesSearch} from '../src/lib/asset-search.ts';
-import {relatedArtwork} from '../src/lib/related-art.ts';
+import {relatedArtwork,artworkChoices} from '../src/lib/related-art.ts';
 const make=(id,name_en,kind,level=null)=>({id,name_en,category:id.split('/')[0],kind,level});
 test('exact hall abbreviation and hero alias',()=>{
   const th=searchIndex(make('town_halls/town_hall_19','Town Hall 19','hall',19),'Town Halls');
@@ -23,4 +23,12 @@ test('only actual same-entity artwork is linked, never another village or spell'
   assert.deepEqual(relatedArtwork(icon,[icon,portrait,builder,spell]),[portrait]);
   assert.deepEqual(relatedArtwork(portrait,[icon,portrait,builder]),[icon]);
   assert.deepEqual(relatedArtwork(spell,[icon,portrait,builder]),[]);
+});
+
+test('Icon then Portrait order stays fixed regardless of active artwork',()=>{
+  const icon=make('troops/baby_dragon_icon','Baby Dragon','icon');
+  const portrait=make('troops/baby_dragon_portrait','Baby Dragon','portrait');
+  assert.deepEqual(artworkChoices(icon,[portrait]),[icon,portrait]);
+  assert.deepEqual(artworkChoices(portrait,[icon]),[icon,portrait]);
+  assert.deepEqual(artworkChoices(portrait,[]),[portrait]);
 });

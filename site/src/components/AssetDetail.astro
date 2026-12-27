@@ -1,15 +1,16 @@
 ---
 import Icon from './Icon.astro';
 import {type Asset,assetPath,assetTitle,categoryPath,label,remote,options,formatBytes,kind,REPO,collection,assets} from '../lib/assets';
-import {relatedArtwork,artworkKind} from '../lib/related-art';
+import {relatedArtwork,artworkKind,artworkChoices} from '../lib/related-art';
 interface Props {asset:Asset;}
 const {asset:a}=Astro.props;
 const variants=options(a);
 const related=relatedArtwork(a,assets);
+const artwork=artworkChoices(a,related);
 const initial=variants.find(v=>v.path===a.trim?.path)||variants.find(v=>v.path===a.full_web)||variants[0];
 ---
 <section class="asset-detail" data-asset-detail>
-  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(collection(a))}>{label(collection(a))}</a> / {kind(a)}</p><h1>{a.name_en}</h1><div class="detail-id-row"><span class="mono detail-id">{a.id}</span><button type="button" class="icon-button copy-id" data-copy={a.id} data-copy-kind="id" aria-label="Copy Asset ID" title="Copy Asset ID"><Icon name="copy" size={15}/></button></div>{related.length>0&&<nav class="artwork-switch" aria-label="Artwork type"><span class="artwork-tab current" aria-current="page">{artworkKind(a.kind)}</span>{related.map(item=><a class="artwork-tab" data-related-artwork href={assetPath(item)}>{artworkKind(item.kind)}</a>)}</nav>}</div><a class="button secondary permalink" data-modal-permalink hidden href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
+  <div class="detail-heading"><div><p class="eyebrow"><a href={categoryPath(collection(a))}>{label(collection(a))}</a> / {kind(a)}</p><h1>{a.name_en}</h1><div class="detail-id-row"><span class="mono detail-id">{a.id}</span><button type="button" class="icon-button copy-id" data-copy={a.id} data-copy-kind="id" aria-label="Copy Asset ID" title="Copy Asset ID"><Icon name="copy" size={15}/></button></div>{related.length>0&&<nav class="artwork-switch" aria-label="Artwork type">{artwork.map(item=>item.id===a.id?<span class="artwork-tab current" aria-current="page">{artworkKind(item.kind)}</span>:<a class="artwork-tab" data-related-artwork href={assetPath(item)}>{artworkKind(item.kind)}</a>)}</nav>}</div><a class="button secondary permalink" data-modal-permalink hidden href={assetPath(a)}><Icon name="arrow" size={16}/> Asset page</a></div>
   <div class="detail-grid">
     <div>
       <div class="detail-art checker" data-preview-background="checker" data-zoom-stage><img data-detail-image src={remote(initial.path)} alt={assetTitle(a)} decoding="async" referrerpolicy="no-referrer" draggable="false"/></div>

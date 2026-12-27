@@ -60,6 +60,13 @@ try{
   await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_portrait"]').waitFor();
   await modal.locator('[data-related-artwork]').click();
   await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_icon"]').waitFor();
+  assert.deepEqual(await modal.locator('.artwork-tab').allTextContents(),['Icon','Portrait']);
+  await modal.locator('[data-related-artwork]').click();
+  await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_portrait"]').waitFor();
+  assert.deepEqual(await modal.locator('.artwork-tab').allTextContents(),['Icon','Portrait']);
+  assert.equal(await modal.locator('.artwork-tab.current').textContent(),'Portrait');
+  await modal.locator('[data-related-artwork]').click();
+  await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_icon"]').waitFor();
   const modalStage=modal.locator('[data-zoom-stage]');
   await modal.locator('[data-zoom-in]').click();
   assert.equal(await modalStage.getAttribute('data-zoom-level'),'1.5');
@@ -338,6 +345,35 @@ try{
   await page.waitForURL('**/category/troops/?group=Dark+troops');
   await page.waitForFunction(y=>Math.abs(window.scrollY-y)<5,savedY);
   assert.equal(await page.locator('[data-section="Dark troops"]').getAttribute('aria-pressed'),'true');
+  // Geometry checks use actual decoded artwork, not just container overflow.
+  const assertFit=async()=>{
+    await page.waitForFunction(()=>document.querySelector('[data-zoom-stage]')?.dataset.zoomReady==='true');
+    const g=await page.locator('[data-zoom-stage]').evaluate(el=>{
+      const im=el.querySelector('img'),s=el.getBoundingClientRect(),r=im.getBoundingClientRect();
+      return {within:r.left>=s.left+2&&r.top>=s.top+2&&r.right<=s.right-2&&r.bottom<=s.bottom-2,ratio:r.width/r.height,natural:im.naturalWidth/im.naturalHeight,center:Math.abs((s.left+s.right-r.left-r.right)/2)+Math.abs((s.top+s.bottom-r.top-r.bottom)/2)};
+    });
+    assert(g.within,'Fit preview clips artwork');
+    assert(Math.abs(g.ratio-g.natural)<.025,'Fit preview distorts artwork aspect ratio');
+    assert(g.center<2,'Fit preview is not centered');
+  };
+  for(const viewport of [{width:1440,height:900},{width:430,height:932},{width:320,height:680}]){
+    await page.setViewportSize(viewport);
+    for(const id of ['troops/barbarian_portrait','builder_base/heroes/battle_machine_portrait','battle_ui/icon_hv_gold_pass']){
+      await page.goto(base+'/asset/'+id.replaceAll('_','-')+'/');
+      await assertFit();
+      await page.locator('[data-zoom-in]').click();
+      await page.locator('[data-zoom-reset]').click();
+      await assertFit();
+      assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Preview page overflow');
+    }
+    await page.goto(base+'/category/troops/?q=barbarian');
+    await page.locator('[data-id="troops/barbarian_portrait"] [data-asset-link]').click();
+    await assertFit();
+    await page.locator('#asset-dialog [data-related-artwork]').click();
+    await page.locator('#asset-dialog [data-copy-kind="id"][data-copy="troops/barbarian_icon"]').waitFor();
+    await assertFit();
+    await page.keyboard.press('Escape');
+  }
   assert.deepEqual(errors,[]);
   console.log('Browser smoke passed: 48 initial cards, filters, inspector, byte-exact ZIP, selection persistence, mobile layout and theme. GitHub image requests mocked with real checkout files.');
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
