@@ -4,7 +4,7 @@
   "source_repository": "https://github.com/ClashKingInc/ClashKingAssets",
   "source_manifest_version": 2,
   "copyright": "Clash of Clans game imagery © Supercell",
-  "asset_count": 608,
+  "asset_count": 618,
   "failed_count": 0,
   "files": [
     {
@@ -9560,6 +9560,94 @@
       }
     },
     {
+      "id": "clan_capital/troops/inferno_dragon_portrait",
+      "slug": "inferno_dragon_portrait",
+      "category": "clan_capital",
+      "name_en": "Inferno Dragon",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/inferno_dragon_portrait.webp",
+      "web": "web/clan_capital/troops/inferno_dragon_portrait.webp",
+      "full_web": "web/clan_capital/troops/inferno_dragon_portrait-full.webp",
+      "source_display_name": "Inferno Dragon",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_infernodragon/0_0.png",
+      "shared_artwork_id": "troops/inferno_dragon_portrait",
+      "source_path": "troops/models/Inferno_Dragon.png",
+      "variants": {
+        "64": "web/clan_capital/troops/inferno_dragon_portrait-64.webp",
+        "128": "web/clan_capital/troops/inferno_dragon_portrait-128.webp",
+        "256": "web/clan_capital/troops/inferno_dragon_portrait-256.webp"
+      },
+      "dimensions": [
+        374,
+        374
+      ],
+      "bytes": 95202,
+      "sha256": "e1cbaf067c9b91781040f16c67b3653a7fdb5476cd1870fe9e7817348f3e3974",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Inferno_Dragon.png",
+      "reviewed_import": true,
+      "source_notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            374,
+            374
+          ],
+          "content_bbox": [
+            0,
+            0,
+            374,
+            374
+          ],
+          "content_dimensions": [
+            374,
+            374
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            374,
+            374
+          ],
+          "content_bbox": [
+            0,
+            0,
+            374,
+            374
+          ],
+          "content_dimensions": [
+            374,
+            374
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            64,
+            64
+          ],
+          "128": [
+            128,
+            128
+          ],
+          "256": [
+            256,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "e1cbaf067c9b91781040f16c67b3653a7fdb5476cd1870fe9e7817348f3e3974"
+      }
+    },
+    {
       "id": "clan_capital/troops/mega_sparky_icon",
       "slug": "mega_sparky_icon",
       "category": "clan_capital",
@@ -9818,6 +9906,93 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "4fab76a90e2c1946abf427870031ad814935cd69d061cb34892bb4b57531426a"
+      }
+    },
+    {
+      "id": "clan_capital/troops/minions_portrait",
+      "slug": "minions_portrait",
+      "category": "clan_capital",
+      "name_en": "Minions",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/minions_portrait.png",
+      "web": "web/clan_capital/troops/minions_portrait.webp",
+      "full_web": "web/clan_capital/troops/minions_portrait-full.webp",
+      "source_display_name": "Minions",
+      "artwork_scope": "single_unit",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_minion/0_0.png",
+      "source_path": "2024-11-25/info_minion/0_0.png",
+      "variants": {
+        "64": "web/clan_capital/troops/minions_portrait-64.webp",
+        "128": "web/clan_capital/troops/minions_portrait-128.webp",
+        "256": "web/clan_capital/troops/minions_portrait-256.webp"
+      },
+      "dimensions": [
+        285,
+        271
+      ],
+      "bytes": 80475,
+      "sha256": "fe9e9b177bcd6d309b6568c2b9624741a65bea7be740bee4157167ae21a12373",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_minion/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            285,
+            271
+          ],
+          "content_bbox": [
+            0,
+            0,
+            285,
+            271
+          ],
+          "content_dimensions": [
+            285,
+            271
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            285,
+            271
+          ],
+          "content_bbox": [
+            0,
+            0,
+            285,
+            271
+          ],
+          "content_dimensions": [
+            285,
+            271
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            64,
+            61
+          ],
+          "128": [
+            128,
+            122
+          ],
+          "256": [
+            256,
+            243
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "fe9e9b177bcd6d309b6568c2b9624741a65bea7be740bee4157167ae21a12373"
       }
     },
     {
@@ -10160,6 +10335,99 @@
       }
     },
     {
+      "id": "clan_capital/troops/rocket_balloons_portrait",
+      "slug": "rocket_balloons_portrait",
+      "category": "clan_capital",
+      "name_en": "Rocket Balloons",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/rocket_balloons_portrait.webp",
+      "web": "web/clan_capital/troops/rocket_balloons_portrait.webp",
+      "full_web": "web/clan_capital/troops/rocket_balloons_portrait-full.webp",
+      "source_display_name": "Rocket Balloons",
+      "artwork_scope": "single_unit",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_rocket_balloon/0_0.png",
+      "shared_artwork_id": "troops/rocket_balloon_portrait",
+      "source_path": "troops/models/Rocket_Balloon.png",
+      "variants": {
+        "64": "web/clan_capital/troops/rocket_balloons_portrait-64.webp",
+        "128": "web/clan_capital/troops/rocket_balloons_portrait-128.webp",
+        "256": "web/clan_capital/troops/rocket_balloons_portrait-256.webp",
+        "512": "web/clan_capital/troops/rocket_balloons_portrait-512.webp"
+      },
+      "dimensions": [
+        711,
+        661
+      ],
+      "bytes": 139764,
+      "sha256": "f67e697fc14fe64a88231d35a17c2f86b1df0441aa6fdb03bf4bccabe839d445",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Rocket_Balloon.png",
+      "reviewed_import": true,
+      "source_notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            711,
+            661
+          ],
+          "content_bbox": [
+            0,
+            0,
+            711,
+            661
+          ],
+          "content_dimensions": [
+            711,
+            661
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            711,
+            661
+          ],
+          "content_bbox": [
+            0,
+            0,
+            711,
+            661
+          ],
+          "content_dimensions": [
+            711,
+            661
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            60
+          ],
+          "128": [
+            128,
+            119
+          ],
+          "256": [
+            256,
+            238
+          ],
+          "512": [
+            512,
+            476
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "f67e697fc14fe64a88231d35a17c2f86b1df0441aa6fdb03bf4bccabe839d445"
+      }
+    },
+    {
       "id": "clan_capital/troops/skeleton_barrels_icon",
       "slug": "skeleton_barrels_icon",
       "category": "clan_capital",
@@ -10411,6 +10679,93 @@
       }
     },
     {
+      "id": "clan_capital/troops/sneaky_archers_portrait",
+      "slug": "sneaky_archers_portrait",
+      "category": "clan_capital",
+      "name_en": "Sneaky Archers",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/sneaky_archers_portrait.png",
+      "web": "web/clan_capital/troops/sneaky_archers_portrait.webp",
+      "full_web": "web/clan_capital/troops/sneaky_archers_portrait-full.webp",
+      "source_display_name": "Sneaky Archers",
+      "artwork_scope": "single_unit",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_sneaky_archer/0_0.png",
+      "source_path": "2024-11-25/info_sneaky_archer/0_0.png",
+      "variants": {
+        "64": "web/clan_capital/troops/sneaky_archers_portrait-64.webp",
+        "128": "web/clan_capital/troops/sneaky_archers_portrait-128.webp",
+        "256": "web/clan_capital/troops/sneaky_archers_portrait-256.webp"
+      },
+      "dimensions": [
+        363,
+        359
+      ],
+      "bytes": 132023,
+      "sha256": "7792db1d8d07a4867cd1beff035c7fd8d80fe5d267521289bcdde68307431967",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_sneaky_archer/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            363,
+            359
+          ],
+          "content_bbox": [
+            0,
+            0,
+            363,
+            359
+          ],
+          "content_dimensions": [
+            363,
+            359
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            363,
+            359
+          ],
+          "content_bbox": [
+            0,
+            0,
+            363,
+            359
+          ],
+          "content_dimensions": [
+            363,
+            359
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            64,
+            63
+          ],
+          "128": [
+            128,
+            127
+          ],
+          "256": [
+            256,
+            253
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "7792db1d8d07a4867cd1beff035c7fd8d80fe5d267521289bcdde68307431967"
+      }
+    },
+    {
       "id": "clan_capital/troops/super_barbarian_icon",
       "slug": "super_barbarian_icon",
       "category": "clan_capital",
@@ -10491,6 +10846,94 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "64991c71308ade590c85ba21c4a708a0622a0c2460fa105a8f566cb6d55e5ee7"
+      }
+    },
+    {
+      "id": "clan_capital/troops/super_barbarian_portrait",
+      "slug": "super_barbarian_portrait",
+      "category": "clan_capital",
+      "name_en": "Super Barbarian",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_barbarian_portrait.webp",
+      "web": "web/clan_capital/troops/super_barbarian_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_barbarian_portrait-full.webp",
+      "source_display_name": "Super Barbarian",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_barbarian/0_0.png",
+      "shared_artwork_id": "troops/super_barbarian_portrait",
+      "source_path": "assets/troops/super_barbarian/portrait.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/super_barbarian_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_barbarian_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_barbarian_portrait-256.webp"
+      },
+      "dimensions": [
+        312,
+        469
+      ],
+      "bytes": 39204,
+      "sha256": "bf0732e1a996f301f68baad18ef9ce7bb5e7e661096e90f6ea2a1abcc870ccc3",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_barbarian/portrait.webp",
+      "reviewed_import": true,
+      "source_notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            312,
+            469
+          ],
+          "content_bbox": [
+            3,
+            3,
+            309,
+            466
+          ],
+          "content_dimensions": [
+            306,
+            463
+          ],
+          "content_bbox_fraction": 0.968222,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            312,
+            469
+          ],
+          "content_bbox": [
+            3,
+            3,
+            309,
+            466
+          ],
+          "content_dimensions": [
+            306,
+            463
+          ],
+          "content_bbox_fraction": 0.968222,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            43,
+            64
+          ],
+          "128": [
+            85,
+            128
+          ],
+          "256": [
+            170,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "bf0732e1a996f301f68baad18ef9ce7bb5e7e661096e90f6ea2a1abcc870ccc3"
       }
     },
     {
@@ -10577,6 +11020,98 @@
       }
     },
     {
+      "id": "clan_capital/troops/super_dragon_portrait",
+      "slug": "super_dragon_portrait",
+      "category": "clan_capital",
+      "name_en": "Super Dragon",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_dragon_portrait.png",
+      "web": "web/clan_capital/troops/super_dragon_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_dragon_portrait-full.webp",
+      "source_display_name": "Super Dragon",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
+      "source_path": "2024-11-25/info_super_dragon/0_0.png",
+      "variants": {
+        "64": "web/clan_capital/troops/super_dragon_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_dragon_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_dragon_portrait-256.webp",
+        "512": "web/clan_capital/troops/super_dragon_portrait-512.webp"
+      },
+      "dimensions": [
+        555,
+        665
+      ],
+      "bytes": 334100,
+      "sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            555,
+            665
+          ],
+          "content_bbox": [
+            0,
+            0,
+            555,
+            665
+          ],
+          "content_dimensions": [
+            555,
+            665
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            555,
+            665
+          ],
+          "content_bbox": [
+            0,
+            0,
+            555,
+            665
+          ],
+          "content_dimensions": [
+            555,
+            665
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            53,
+            64
+          ],
+          "128": [
+            107,
+            128
+          ],
+          "256": [
+            214,
+            256
+          ],
+          "512": [
+            427,
+            512
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8"
+      }
+    },
+    {
       "id": "clan_capital/troops/super_giant_icon",
       "slug": "super_giant_icon",
       "category": "clan_capital",
@@ -10657,6 +11192,94 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "195d793accc55476c1df487bcbadb9982a9c77bb7d42e102a4ea473db6a7b4c8"
+      }
+    },
+    {
+      "id": "clan_capital/troops/super_giant_portrait",
+      "slug": "super_giant_portrait",
+      "category": "clan_capital",
+      "name_en": "Super Giant",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_giant_portrait.webp",
+      "web": "web/clan_capital/troops/super_giant_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_giant_portrait-full.webp",
+      "source_display_name": "Super Giant",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_giant_elite/0_0.png",
+      "shared_artwork_id": "troops/super_giant_portrait",
+      "source_path": "assets/troops/super_giant/portrait.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/super_giant_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_giant_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_giant_portrait-256.webp"
+      },
+      "dimensions": [
+        370,
+        474
+      ],
+      "bytes": 43230,
+      "sha256": "b3760c32e540a4ad746860894d00808a88209e0ce2ea109c462459cbc6162941",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_giant/portrait.webp",
+      "reviewed_import": true,
+      "source_notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            370,
+            474
+          ],
+          "content_bbox": [
+            3,
+            3,
+            368,
+            471
+          ],
+          "content_dimensions": [
+            365,
+            468
+          ],
+          "content_bbox_fraction": 0.973999,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            370,
+            474
+          ],
+          "content_bbox": [
+            3,
+            3,
+            368,
+            471
+          ],
+          "content_dimensions": [
+            365,
+            468
+          ],
+          "content_bbox_fraction": 0.973999,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            50,
+            64
+          ],
+          "128": [
+            100,
+            128
+          ],
+          "256": [
+            200,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "b3760c32e540a4ad746860894d00808a88209e0ce2ea109c462459cbc6162941"
       }
     },
     {
@@ -10743,6 +11366,93 @@
       }
     },
     {
+      "id": "clan_capital/troops/super_miner_portrait",
+      "slug": "super_miner_portrait",
+      "category": "clan_capital",
+      "name_en": "Super Miner",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_miner_portrait.png",
+      "web": "web/clan_capital/troops/super_miner_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_miner_portrait-full.webp",
+      "source_display_name": "Super Miner",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_miner/0_0.png",
+      "source_path": "2024-11-25/info_elite_miner/0_0.png",
+      "variants": {
+        "64": "web/clan_capital/troops/super_miner_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_miner_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_miner_portrait-256.webp"
+      },
+      "dimensions": [
+        447,
+        485
+      ],
+      "bytes": 270601,
+      "sha256": "bf14d12a952dbac9c2d98b03bedf3be319eaee2772b9dd0894e0504d58c4c709",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_miner/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            447,
+            485
+          ],
+          "content_bbox": [
+            0,
+            0,
+            447,
+            485
+          ],
+          "content_dimensions": [
+            447,
+            485
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            447,
+            485
+          ],
+          "content_bbox": [
+            0,
+            0,
+            447,
+            485
+          ],
+          "content_dimensions": [
+            447,
+            485
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            59,
+            64
+          ],
+          "128": [
+            118,
+            128
+          ],
+          "256": [
+            236,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "bf14d12a952dbac9c2d98b03bedf3be319eaee2772b9dd0894e0504d58c4c709"
+      }
+    },
+    {
       "id": "clan_capital/troops/super_p_e_k_k_a_icon",
       "slug": "super_p_e_k_k_a_icon",
       "category": "clan_capital",
@@ -10826,6 +11536,98 @@
       }
     },
     {
+      "id": "clan_capital/troops/super_p_e_k_k_a_portrait",
+      "slug": "super_p_e_k_k_a_portrait",
+      "category": "clan_capital",
+      "name_en": "Super P.E.K.K.A.",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_p_e_k_k_a_portrait.png",
+      "web": "web/clan_capital/troops/super_p_e_k_k_a_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_p_e_k_k_a_portrait-full.webp",
+      "source_display_name": "Super P.E.K.K.A.",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_charged_pekka/0_0.png",
+      "source_path": "2024-11-25/info_super_charged_pekka/0_0.png",
+      "variants": {
+        "64": "web/clan_capital/troops/super_p_e_k_k_a_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_p_e_k_k_a_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_p_e_k_k_a_portrait-256.webp",
+        "512": "web/clan_capital/troops/super_p_e_k_k_a_portrait-512.webp"
+      },
+      "dimensions": [
+        581,
+        549
+      ],
+      "bytes": 310376,
+      "sha256": "652b2789d0fc931cde8745016c4048bdd8e2d944dfd61ced0e7084b900d1eaed",
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_charged_pekka/0_0.png",
+      "reviewed_import": true,
+      "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
+      "quality": {
+        "source_format": "png",
+        "source": {
+          "dimensions": [
+            581,
+            549
+          ],
+          "content_bbox": [
+            0,
+            0,
+            581,
+            549
+          ],
+          "content_dimensions": [
+            581,
+            549
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            581,
+            549
+          ],
+          "content_bbox": [
+            0,
+            0,
+            581,
+            549
+          ],
+          "content_dimensions": [
+            581,
+            549
+          ],
+          "content_bbox_fraction": 1.0,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
+        "variant_dimensions": {
+          "64": [
+            64,
+            60
+          ],
+          "128": [
+            128,
+            121
+          ],
+          "256": [
+            256,
+            242
+          ],
+          "512": [
+            512,
+            484
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "652b2789d0fc931cde8745016c4048bdd8e2d944dfd61ced0e7084b900d1eaed"
+      }
+    },
+    {
       "id": "clan_capital/troops/super_wizard_icon",
       "slug": "super_wizard_icon",
       "category": "clan_capital",
@@ -10906,6 +11708,94 @@
         },
         "reviewed_replacement": false,
         "source_sha256": "cb74680cc27b24e04707888d7797eb611aa1e72916942a276d981705659a2311"
+      }
+    },
+    {
+      "id": "clan_capital/troops/super_wizard_portrait",
+      "slug": "super_wizard_portrait",
+      "category": "clan_capital",
+      "name_en": "Super Wizard",
+      "kind": "portrait",
+      "level": null,
+      "original": "originals/clan_capital/troops/super_wizard_portrait.webp",
+      "web": "web/clan_capital/troops/super_wizard_portrait.webp",
+      "full_web": "web/clan_capital/troops/super_wizard_portrait-full.webp",
+      "source_display_name": "Super Wizard",
+      "artwork_scope": "shared_model",
+      "model_reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_wizard/0_0.png",
+      "shared_artwork_id": "troops/super_wizard_portrait",
+      "source_path": "assets/troops/super_wizard/portrait.webp",
+      "variants": {
+        "64": "web/clan_capital/troops/super_wizard_portrait-64.webp",
+        "128": "web/clan_capital/troops/super_wizard_portrait-128.webp",
+        "256": "web/clan_capital/troops/super_wizard_portrait-256.webp"
+      },
+      "dimensions": [
+        307,
+        409
+      ],
+      "bytes": 31848,
+      "sha256": "2eb200f5a0360adb78fe8d3b6d911b8964b959b30d3bd4ef7d7eb44f3ead6f9d",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_wizard/portrait.webp",
+      "reviewed_import": true,
+      "source_notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected.",
+      "quality": {
+        "source_format": "webp",
+        "source": {
+          "dimensions": [
+            307,
+            409
+          ],
+          "content_bbox": [
+            3,
+            3,
+            305,
+            406
+          ],
+          "content_dimensions": [
+            302,
+            403
+          ],
+          "content_bbox_fraction": 0.969282,
+          "has_transparency": true
+        },
+        "sized_source": {
+          "dimensions": [
+            307,
+            409
+          ],
+          "content_bbox": [
+            3,
+            3,
+            305,
+            406
+          ],
+          "content_dimensions": [
+            302,
+            403
+          ],
+          "content_bbox_fraction": 0.969282,
+          "has_transparency": true
+        },
+        "sized_source_kind": "original",
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
+        "variant_dimensions": {
+          "64": [
+            48,
+            64
+          ],
+          "128": [
+            96,
+            128
+          ],
+          "256": [
+            192,
+            256
+          ]
+        },
+        "reviewed_replacement": false,
+        "source_sha256": "2eb200f5a0360adb78fe8d3b6d911b8964b959b30d3bd4ef7d7eb44f3ead6f9d"
       }
     },
     {
@@ -16507,81 +17397,107 @@
       "name_en": "Archer Queen",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/heroes/archer_queen/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Heroes/Home Base Heroes/Archer_Queen.png",
+      "source_display_name": "Archer_Queen",
       "original": "originals/heroes/archer_queen_portrait.webp",
       "web": "web/heroes/archer_queen_portrait.webp",
       "variants": {
         "64": "web/heroes/archer_queen_portrait-64.webp",
         "128": "web/heroes/archer_queen_portrait-128.webp",
-        "256": "web/heroes/archer_queen_portrait-256.webp"
+        "256": "web/heroes/archer_queen_portrait-256.webp",
+        "512": "web/heroes/archer_queen_portrait-512.webp"
       },
       "dimensions": [
-        317,
-        445
+        479,
+        670
       ],
-      "bytes": 39596,
-      "sha256": "5bbc0e34545026d2a109dd8e6617d39ddf2bbb1d32b7f89567493de35bdd52bc",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/archer_queen/portrait.webp",
+      "bytes": 235208,
+      "sha256": "d9b2fe26719f47928a0d3eb23bf50010aa55c124e4eae7dd6a57b23ec347d899",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Heroes/Home Base Heroes/Archer_Queen.png",
       "full_web": "web/heroes/archer_queen_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            317,
-            445
+            479,
+            670
           ],
           "content_bbox": [
             2,
-            3,
-            315,
-            443
+            2,
+            477,
+            668
           ],
           "content_dimensions": [
-            313,
-            440
+            475,
+            666
           ],
-          "content_bbox_fraction": 0.976288,
+          "content_bbox_fraction": 0.985729,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            317,
-            445
+            479,
+            670
           ],
           "content_bbox": [
             2,
-            3,
-            315,
-            443
+            2,
+            477,
+            668
           ],
           "content_dimensions": [
-            313,
-            440
+            475,
+            666
           ],
-          "content_bbox_fraction": 0.976288,
+          "content_bbox_fraction": 0.985729,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             46,
             64
           ],
           "128": [
-            91,
+            92,
             128
           ],
           "256": [
-            182,
+            183,
             256
+          ],
+          "512": [
+            366,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "5bbc0e34545026d2a109dd8e6617d39ddf2bbb1d32b7f89567493de35bdd52bc"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "d9b2fe26719f47928a0d3eb23bf50010aa55c124e4eae7dd6a57b23ec347d899"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            317,
+            445
+          ],
+          "bytes": 39596,
+          "sha256": "5bbc0e34545026d2a109dd8e6617d39ddf2bbb1d32b7f89567493de35bdd52bc",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/archer_queen/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "1a490ea1ed8efd0c5b518fac7b585bde5c2216c9287c7c89bac644af7393fdb6",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.514,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same default full hero artwork, larger source."
     },
     {
       "id": "heroes/barbarian_king_icon",
@@ -16668,64 +17584,65 @@
       "name_en": "Barbarian King",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/heroes/barbarian_king/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Heroes/Home Base Heroes/Barbarian_King.png",
+      "source_display_name": "Barbarian_King",
       "original": "originals/heroes/barbarian_king_portrait.webp",
       "web": "web/heroes/barbarian_king_portrait.webp",
       "variants": {
         "64": "web/heroes/barbarian_king_portrait-64.webp",
         "128": "web/heroes/barbarian_king_portrait-128.webp",
-        "256": "web/heroes/barbarian_king_portrait-256.webp"
+        "256": "web/heroes/barbarian_king_portrait-256.webp",
+        "512": "web/heroes/barbarian_king_portrait-512.webp"
       },
       "dimensions": [
-        453,
-        463
+        682,
+        697
       ],
-      "bytes": 45548,
-      "sha256": "25e1abca9158e8801cb6ae1cc32d84486c1ac5a7ac60bbc9458b6c339fef60ec",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/barbarian_king/portrait.webp",
+      "bytes": 297706,
+      "sha256": "99121d623b7c3d31360c79a2581572b28c04ae095f87948b510bbdcd17ed8d7a",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Heroes/Home Base Heroes/Barbarian_King.png",
       "full_web": "web/heroes/barbarian_king_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            453,
-            463
+            682,
+            697
           ],
           "content_bbox": [
             2,
-            3,
-            450,
-            461
+            2,
+            680,
+            695
           ],
           "content_dimensions": [
-            448,
-            458
+            678,
+            693
           ],
-          "content_bbox_fraction": 0.978283,
+          "content_bbox_fraction": 0.98843,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            453,
-            463
+            682,
+            697
           ],
           "content_bbox": [
             2,
-            3,
-            450,
-            461
+            2,
+            680,
+            695
           ],
           "content_dimensions": [
-            448,
-            458
+            678,
+            693
           ],
-          "content_bbox_fraction": 0.978283,
+          "content_bbox_fraction": 0.98843,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             63,
@@ -16738,11 +17655,36 @@
           "256": [
             250,
             256
+          ],
+          "512": [
+            501,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "25e1abca9158e8801cb6ae1cc32d84486c1ac5a7ac60bbc9458b6c339fef60ec"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "99121d623b7c3d31360c79a2581572b28c04ae095f87948b510bbdcd17ed8d7a"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            453,
+            463
+          ],
+          "bytes": 45548,
+          "sha256": "25e1abca9158e8801cb6ae1cc32d84486c1ac5a7ac60bbc9458b6c339fef60ec",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/barbarian_king/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "0b47f86f5dfd2893bbb6dc866ec38c5b5b16e71a2135703f08a4c7323f51e63a",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.513,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same default full hero artwork, larger source."
     },
     {
       "id": "heroes/dragon_duke_icon",
@@ -38710,8 +39652,8 @@
       "name_en": "Archer",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/archer/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Archer.png",
+      "source_display_name": "Archer",
       "original": "originals/troops/archer_portrait.webp",
       "web": "web/troops/archer_portrait.webp",
       "variants": {
@@ -38720,49 +39662,49 @@
         "256": "web/troops/archer_portrait-256.webp"
       },
       "dimensions": [
-        318,
-        333
+        479,
+        501
       ],
-      "bytes": 29810,
-      "sha256": "b0a722344392cbf0a3cdef5348cdcc7026a6f0f3c4f177a34e6016a6af5b88b2",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/archer/portrait.webp",
+      "bytes": 165586,
+      "sha256": "1d8898f366b97400adace8fc95e82eb73ffec96ef94f5f8ddaa93716a45147c3",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Archer.png",
       "full_web": "web/troops/archer_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            333
+            479,
+            501
           ],
           "content_bbox": [
-            3,
             2,
-            315,
-            330
+            2,
+            477,
+            499
           ],
           "content_dimensions": [
-            312,
-            328
+            475,
+            497
           ],
-          "content_bbox_fraction": 0.9664,
+          "content_bbox_fraction": 0.983732,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            333
+            479,
+            501
           ],
           "content_bbox": [
-            3,
             2,
-            315,
-            330
+            2,
+            477,
+            499
           ],
           "content_dimensions": [
-            312,
-            328
+            475,
+            497
           ],
-          "content_bbox_fraction": 0.9664,
+          "content_bbox_fraction": 0.983732,
           "has_transparency": true
         },
         "sized_source_kind": "original",
@@ -38778,13 +39720,34 @@
             128
           ],
           "256": [
-            244,
+            245,
             256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "b0a722344392cbf0a3cdef5348cdcc7026a6f0f3c4f177a34e6016a6af5b88b2"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "1d8898f366b97400adace8fc95e82eb73ffec96ef94f5f8ddaa93716a45147c3"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            333
+          ],
+          "bytes": 29810,
+          "sha256": "b0a722344392cbf0a3cdef5348cdcc7026a6f0f3c4f177a34e6016a6af5b88b2",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/archer/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "803b6161f6e83f638450858c03f381b0ea6e3a2830945a9cd53669f203546448",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.515,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/baby_dragon_icon",
@@ -39520,64 +40483,65 @@
       "name_en": "Barbarian",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/barbarian/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Barbarian.png",
+      "source_display_name": "Barbarian",
       "original": "originals/troops/barbarian_portrait.webp",
       "web": "web/troops/barbarian_portrait.webp",
       "variants": {
         "64": "web/troops/barbarian_portrait-64.webp",
         "128": "web/troops/barbarian_portrait-128.webp",
-        "256": "web/troops/barbarian_portrait-256.webp"
+        "256": "web/troops/barbarian_portrait-256.webp",
+        "512": "web/troops/barbarian_portrait-512.webp"
       },
       "dimensions": [
-        318,
-        471
+        479,
+        710
       ],
-      "bytes": 35762,
-      "sha256": "5968e3f164fa2c5d2547864537abd16d6a520ab62088052d223eee78e4d74454",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/barbarian/portrait.webp",
+      "bytes": 207184,
+      "sha256": "de49e8a33ead1ea6eded424961842618c7fcf7ffc9f0dd0fb07e5b4132e43ea9",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Barbarian.png",
       "full_web": "web/troops/barbarian_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            471
+            479,
+            710
           ],
           "content_bbox": [
-            3,
             2,
-            316,
-            469
+            2,
+            477,
+            708
           ],
           "content_dimensions": [
-            313,
-            467
+            475,
+            706
           ],
-          "content_bbox_fraction": 0.975918,
+          "content_bbox_fraction": 0.986063,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            471
+            479,
+            710
           ],
           "content_bbox": [
-            3,
             2,
-            316,
-            469
+            2,
+            477,
+            708
           ],
           "content_dimensions": [
-            313,
-            467
+            475,
+            706
           ],
-          "content_bbox_fraction": 0.975918,
+          "content_bbox_fraction": 0.986063,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             43,
@@ -39590,11 +40554,36 @@
           "256": [
             173,
             256
+          ],
+          "512": [
+            345,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "5968e3f164fa2c5d2547864537abd16d6a520ab62088052d223eee78e4d74454"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "de49e8a33ead1ea6eded424961842618c7fcf7ffc9f0dd0fb07e5b4132e43ea9"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            471
+          ],
+          "bytes": 35762,
+          "sha256": "5968e3f164fa2c5d2547864537abd16d6a520ab62088052d223eee78e4d74454",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/barbarian/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "97f53914f384883fdfcc318bc13dbb1977a8e8c9c5ea0b4a80f505a73e8a6f15",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.512,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/barch_squad_icon",
@@ -40169,64 +41158,65 @@
       "name_en": "Bowler",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/bowler/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Dark Elixir Troops/Bowler.png",
+      "source_display_name": "Bowler",
       "original": "originals/troops/bowler_portrait.webp",
       "web": "web/troops/bowler_portrait.webp",
       "variants": {
         "64": "web/troops/bowler_portrait-64.webp",
         "128": "web/troops/bowler_portrait-128.webp",
-        "256": "web/troops/bowler_portrait-256.webp"
+        "256": "web/troops/bowler_portrait-256.webp",
+        "512": "web/troops/bowler_portrait-512.webp"
       },
       "dimensions": [
-        389,
-        381
+        587,
+        574
       ],
-      "bytes": 37066,
-      "sha256": "ffee38a009311848c1a676960a6d3747ba1f1724b1c4a76fa95896c20c82c04a",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/bowler/portrait.webp",
+      "bytes": 265892,
+      "sha256": "a24c24372fe4adbc64c11fff341c9f832c52b65e13763b933a9ee2fe31667c84",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Bowler.png",
       "full_web": "web/troops/bowler_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            389,
-            381
+            587,
+            574
           ],
           "content_bbox": [
             2,
-            3,
-            386,
-            379
+            2,
+            585,
+            572
           ],
           "content_dimensions": [
-            384,
-            376
+            583,
+            570
           ],
-          "content_bbox_fraction": 0.974192,
+          "content_bbox_fraction": 0.986265,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            389,
-            381
+            587,
+            574
           ],
           "content_bbox": [
             2,
-            3,
-            386,
-            379
+            2,
+            585,
+            572
           ],
           "content_dimensions": [
-            384,
-            376
+            583,
+            570
           ],
-          "content_bbox_fraction": 0.974192,
+          "content_bbox_fraction": 0.986265,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -40238,12 +41228,37 @@
           ],
           "256": [
             256,
-            251
+            250
+          ],
+          "512": [
+            512,
+            501
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "ffee38a009311848c1a676960a6d3747ba1f1724b1c4a76fa95896c20c82c04a"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "a24c24372fe4adbc64c11fff341c9f832c52b65e13763b933a9ee2fe31667c84"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            389,
+            381
+          ],
+          "bytes": 37066,
+          "sha256": "ffee38a009311848c1a676960a6d3747ba1f1724b1c4a76fa95896c20c82c04a",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/bowler/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "33a5b2f9676a26194b9da2410161433e2a8a3c0aeb5234c9d48f5e744ca7a82e",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.516,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
     },
     {
       "id": "troops/dragon_icon",
@@ -41660,64 +42675,65 @@
       "name_en": "Giant",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/giant/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Giant.png",
+      "source_display_name": "Giant",
       "original": "originals/troops/giant_portrait.webp",
       "web": "web/troops/giant_portrait.webp",
       "variants": {
         "64": "web/troops/giant_portrait-64.webp",
         "128": "web/troops/giant_portrait-128.webp",
-        "256": "web/troops/giant_portrait-256.webp"
+        "256": "web/troops/giant_portrait-256.webp",
+        "512": "web/troops/giant_portrait-512.webp"
       },
       "dimensions": [
-        353,
-        460
+        531,
+        693
       ],
-      "bytes": 38662,
-      "sha256": "b319d9a6da086c779b2c60c8426b99a8a5ca48eeb0e68c1fee9156c3d956fa3b",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/giant/portrait.webp",
+      "bytes": 304938,
+      "sha256": "2a979f7acb80464bb32937c3558a54247d6a2bf533f2fecb6eea6b30eb24f6ff",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Giant.png",
       "full_web": "web/troops/giant_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            353,
-            460
+            531,
+            693
           ],
           "content_bbox": [
-            3,
             2,
-            350,
-            457
+            2,
+            529,
+            691
           ],
           "content_dimensions": [
-            347,
-            455
+            527,
+            689
           ],
-          "content_bbox_fraction": 0.972318,
+          "content_bbox_fraction": 0.986739,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            353,
-            460
+            531,
+            693
           ],
           "content_bbox": [
-            3,
             2,
-            350,
-            457
+            2,
+            529,
+            691
           ],
           "content_dimensions": [
-            347,
-            455
+            527,
+            689
           ],
-          "content_bbox_fraction": 0.972318,
+          "content_bbox_fraction": 0.986739,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             49,
@@ -41730,11 +42746,36 @@
           "256": [
             196,
             256
+          ],
+          "512": [
+            392,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "b319d9a6da086c779b2c60c8426b99a8a5ca48eeb0e68c1fee9156c3d956fa3b"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "2a979f7acb80464bb32937c3558a54247d6a2bf533f2fecb6eea6b30eb24f6ff"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            353,
+            460
+          ],
+          "bytes": 38662,
+          "sha256": "b319d9a6da086c779b2c60c8426b99a8a5ca48eeb0e68c1fee9156c3d956fa3b",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/giant/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "89875814e854d1b5bf82040bf1d2f52871d42b487f2addc6ccb4c68207422e9f",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.514,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/giant_wizard_squad_icon",
@@ -41987,8 +43028,8 @@
       "name_en": "Goblin",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/goblin/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Goblin.png",
+      "source_display_name": "Goblin",
       "original": "originals/troops/goblin_portrait.webp",
       "web": "web/troops/goblin_portrait.webp",
       "variants": {
@@ -41997,49 +43038,49 @@
         "256": "web/troops/goblin_portrait-256.webp"
       },
       "dimensions": [
-        318,
-        262
+        479,
+        394
       ],
-      "bytes": 27076,
-      "sha256": "5ed014af33a1735d86e2050068d2cb56ca45c059cd19cdd71b7d6d361af57c61",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/goblin/portrait.webp",
+      "bytes": 157114,
+      "sha256": "292cd273dbdf85957aedfe95e75b0229e74a8d4f7472cfe7aed4d2d8ed9ed063",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Goblin.png",
       "full_web": "web/troops/goblin_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            262
+            479,
+            394
           ],
           "content_bbox": [
-            3,
             2,
-            316,
-            260
+            2,
+            477,
+            392
           ],
           "content_dimensions": [
-            313,
-            258
+            475,
+            390
           ],
-          "content_bbox_fraction": 0.96925,
+          "content_bbox_fraction": 0.981582,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            262
+            479,
+            394
           ],
           "content_bbox": [
-            3,
             2,
-            316,
-            260
+            2,
+            477,
+            392
           ],
           "content_dimensions": [
-            313,
-            258
+            475,
+            390
           ],
-          "content_bbox_fraction": 0.96925,
+          "content_bbox_fraction": 0.981582,
           "has_transparency": true
         },
         "sized_source_kind": "original",
@@ -42059,9 +43100,30 @@
             211
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "5ed014af33a1735d86e2050068d2cb56ca45c059cd19cdd71b7d6d361af57c61"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "292cd273dbdf85957aedfe95e75b0229e74a8d4f7472cfe7aed4d2d8ed9ed063"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            262
+          ],
+          "bytes": 27076,
+          "sha256": "5ed014af33a1735d86e2050068d2cb56ca45c059cd19cdd71b7d6d361af57c61",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/goblin/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "8bc4571aaafc39494a2e2c3a61ac245be44063fb88dcf7c9ffdc1b139d37f58f",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.512,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/golem_icon",
@@ -42148,64 +43210,65 @@
       "name_en": "Golem",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/golem/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Dark Elixir Troops/Golem.png",
+      "source_display_name": "Golem",
       "original": "originals/troops/golem_portrait.webp",
       "web": "web/troops/golem_portrait.webp",
       "variants": {
         "64": "web/troops/golem_portrait-64.webp",
         "128": "web/troops/golem_portrait-128.webp",
-        "256": "web/troops/golem_portrait-256.webp"
+        "256": "web/troops/golem_portrait-256.webp",
+        "512": "web/troops/golem_portrait-512.webp"
       },
       "dimensions": [
-        395,
-        335
+        594,
+        505
       ],
-      "bytes": 37880,
-      "sha256": "1d3a97e2afa6f31397a7dbdb483774fa196cbc458ea1321d8bad34ae88ac6179",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/golem/portrait.webp",
+      "bytes": 254820,
+      "sha256": "2b4c5f97df4a343658c8b6694cfded9a7a017898d8e7fd7f749b7351fb9c5250",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Golem.png",
       "full_web": "web/troops/golem_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            395,
-            335
+            594,
+            505
           ],
           "content_bbox": [
             2,
             2,
-            392,
-            332
+            592,
+            503
           ],
           "content_dimensions": [
-            390,
-            330
+            590,
+            501
           ],
-          "content_bbox_fraction": 0.972605,
+          "content_bbox_fraction": 0.985399,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            395,
-            335
+            594,
+            505
           ],
           "content_bbox": [
             2,
             2,
-            392,
-            332
+            592,
+            503
           ],
           "content_dimensions": [
-            390,
-            330
+            590,
+            501
           ],
-          "content_bbox_fraction": 0.972605,
+          "content_bbox_fraction": 0.985399,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
@@ -42217,12 +43280,37 @@
           ],
           "256": [
             256,
-            217
+            218
+          ],
+          "512": [
+            512,
+            435
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "1d3a97e2afa6f31397a7dbdb483774fa196cbc458ea1321d8bad34ae88ac6179"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "2b4c5f97df4a343658c8b6694cfded9a7a017898d8e7fd7f749b7351fb9c5250"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            395,
+            335
+          ],
+          "bytes": 37880,
+          "sha256": "1d3a97e2afa6f31397a7dbdb483774fa196cbc458ea1321d8bad34ae88ac6179",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/golem/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "525e760cf7a46121b7a44649cc7dc2b151d48f9d52f53cd1f3584ad4cfbb3baa",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.513,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
     },
     {
       "id": "troops/golem_witch_squad_icon",
@@ -42985,64 +44073,65 @@
       "name_en": "Hog Rider",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/hog_rider/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Dark Elixir Troops/Hog_Rider.png",
+      "source_display_name": "Hog_Rider",
       "original": "originals/troops/hog_rider_portrait.webp",
       "web": "web/troops/hog_rider_portrait.webp",
       "variants": {
         "64": "web/troops/hog_rider_portrait-64.webp",
         "128": "web/troops/hog_rider_portrait-128.webp",
-        "256": "web/troops/hog_rider_portrait-256.webp"
+        "256": "web/troops/hog_rider_portrait-256.webp",
+        "512": "web/troops/hog_rider_portrait-512.webp"
       },
       "dimensions": [
-        318,
-        509
+        479,
+        766
       ],
-      "bytes": 41822,
-      "sha256": "157e445210ee4122a5f4bcc3a1a86ae6a44a897516805beccbd7d932ca6eded9",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_rider/portrait.webp",
+      "bytes": 248746,
+      "sha256": "d4277cd9e98d345293450d238ad82beff36ffff0f09d19e7fee152c9c4763c5b",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Hog_Rider.png",
       "full_web": "web/troops/hog_rider_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            509
+            479,
+            766
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            507
+            2,
+            2,
+            477,
+            766
           ],
           "content_dimensions": [
-            313,
-            504
+            475,
+            764
           ],
-          "content_bbox_fraction": 0.974608,
+          "content_bbox_fraction": 0.98906,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            509
+            479,
+            766
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            507
+            2,
+            2,
+            477,
+            766
           ],
           "content_dimensions": [
-            313,
-            504
+            475,
+            764
           ],
-          "content_bbox_fraction": 0.974608,
+          "content_bbox_fraction": 0.98906,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             40,
@@ -43055,11 +44144,36 @@
           "256": [
             160,
             256
+          ],
+          "512": [
+            320,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "157e445210ee4122a5f4bcc3a1a86ae6a44a897516805beccbd7d932ca6eded9"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "d4277cd9e98d345293450d238ad82beff36ffff0f09d19e7fee152c9c4763c5b"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            509
+          ],
+          "bytes": 41822,
+          "sha256": "157e445210ee4122a5f4bcc3a1a86ae6a44a897516805beccbd7d932ca6eded9",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_rider/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "341a2ffbd8d7f0937f4c642ac9a5b7787e69e866abd8ec4e0f05c4d41f220369",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.516,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
     },
     {
       "id": "troops/hog_rider_squad_icon",
@@ -49023,64 +50137,65 @@
       "name_en": "Valkyrie",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/valkyrie/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Dark Elixir Troops/Valkyrie.png",
+      "source_display_name": "Valkyrie",
       "original": "originals/troops/valkyrie_portrait.webp",
       "web": "web/troops/valkyrie_portrait.webp",
       "variants": {
         "64": "web/troops/valkyrie_portrait-64.webp",
         "128": "web/troops/valkyrie_portrait-128.webp",
-        "256": "web/troops/valkyrie_portrait-256.webp"
+        "256": "web/troops/valkyrie_portrait-256.webp",
+        "512": "web/troops/valkyrie_portrait-512.webp"
       },
       "dimensions": [
-        318,
-        358
+        479,
+        538
       ],
-      "bytes": 28446,
-      "sha256": "2fba73c8bc2aefa91d09512ee4ccbf32f96859dc9298795fe476fe37494dcf13",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/valkyrie/portrait.webp",
+      "bytes": 167786,
+      "sha256": "af61adb62b099d1aaba2eb3847331aa164557088463ad3ccd59fc1a3ff91ca95",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Valkyrie.png",
       "full_web": "web/troops/valkyrie_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            358
+            479,
+            538
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            356
+            2,
+            2,
+            477,
+            536
           ],
           "content_dimensions": [
-            313,
-            353
+            475,
+            534
           ],
-          "content_bbox_fraction": 0.97053,
+          "content_bbox_fraction": 0.984276,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            358
+            479,
+            538
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            356
+            2,
+            2,
+            477,
+            536
           ],
           "content_dimensions": [
-            313,
-            353
+            475,
+            534
           ],
-          "content_bbox_fraction": 0.97053,
+          "content_bbox_fraction": 0.984276,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             57,
@@ -49091,13 +50206,38 @@
             128
           ],
           "256": [
-            227,
+            228,
             256
+          ],
+          "512": [
+            456,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "2fba73c8bc2aefa91d09512ee4ccbf32f96859dc9298795fe476fe37494dcf13"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "af61adb62b099d1aaba2eb3847331aa164557088463ad3ccd59fc1a3ff91ca95"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            358
+          ],
+          "bytes": 28446,
+          "sha256": "2fba73c8bc2aefa91d09512ee4ccbf32f96859dc9298795fe476fe37494dcf13",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/valkyrie/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "97d0aa74537c8208ec3fc5d9500e37d6cf864998e0ceb25145cb8fd219cab600",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.513,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
     },
     {
       "id": "troops/wall_breaker_icon",
@@ -49184,67 +50324,68 @@
       "name_en": "Wall Breaker",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/wall_breaker/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Wall_Breaker.png",
+      "source_display_name": "Wall_Breaker",
       "original": "originals/troops/wall_breaker_portrait.webp",
       "web": "web/troops/wall_breaker_portrait.webp",
       "variants": {
         "64": "web/troops/wall_breaker_portrait-64.webp",
         "128": "web/troops/wall_breaker_portrait-128.webp",
-        "256": "web/troops/wall_breaker_portrait-256.webp"
+        "256": "web/troops/wall_breaker_portrait-256.webp",
+        "512": "web/troops/wall_breaker_portrait-512.webp"
       },
       "dimensions": [
-        318,
-        367
+        479,
+        552
       ],
-      "bytes": 33374,
-      "sha256": "d8642ad801a6795298110c2314af1ecb4f3b2731d0435311e84d35dc5439c6f3",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/wall_breaker/portrait.webp",
+      "bytes": 176388,
+      "sha256": "2097ea445b6db7693c33b5a2b6e03f6ef8ed749d562ad17fdbaa1a31c4574633",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Wall_Breaker.png",
       "full_web": "web/troops/wall_breaker_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            367
+            479,
+            552
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            365
+            2,
+            2,
+            477,
+            550
           ],
           "content_dimensions": [
-            313,
-            362
+            475,
+            548
           ],
-          "content_bbox_fraction": 0.970867,
+          "content_bbox_fraction": 0.984463,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            367
+            479,
+            552
           ],
           "content_bbox": [
-            3,
-            3,
-            316,
-            365
+            2,
+            2,
+            477,
+            550
           ],
           "content_dimensions": [
-            313,
-            362
+            475,
+            548
           ],
-          "content_bbox_fraction": 0.970867,
+          "content_bbox_fraction": 0.984463,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            55,
+            56,
             64
           ],
           "128": [
@@ -49254,11 +50395,36 @@
           "256": [
             222,
             256
+          ],
+          "512": [
+            444,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "d8642ad801a6795298110c2314af1ecb4f3b2731d0435311e84d35dc5439c6f3"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "2097ea445b6db7693c33b5a2b6e03f6ef8ed749d562ad17fdbaa1a31c4574633"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            367
+          ],
+          "bytes": 33374,
+          "sha256": "d8642ad801a6795298110c2314af1ecb4f3b2731d0435311e84d35dc5439c6f3",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/wall_breaker/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "4c44e7250a6f04873dd6b780ea5b6279bd0f41a991896aa78a1d861b1508580d",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.514,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/wall_breaker_squad_icon",
@@ -49667,67 +50833,68 @@
       "name_en": "Witch",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/witch/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Dark Elixir Troops/Witch.png",
+      "source_display_name": "Witch",
       "original": "originals/troops/witch_portrait.webp",
       "web": "web/troops/witch_portrait.webp",
       "variants": {
         "64": "web/troops/witch_portrait-64.webp",
         "128": "web/troops/witch_portrait-128.webp",
-        "256": "web/troops/witch_portrait-256.webp"
+        "256": "web/troops/witch_portrait-256.webp",
+        "512": "web/troops/witch_portrait-512.webp"
       },
       "dimensions": [
-        344,
-        411
+        517,
+        619
       ],
-      "bytes": 41462,
-      "sha256": "b7356ff8cbb85cb0c481b50651f7fd786fa6a6c032e05fe06ffb352eca07d121",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/witch/portrait.webp",
+      "bytes": 232252,
+      "sha256": "3e2a6e79e542d9c58feb1a678a1544d0e6d60c677f70082aacd3c9d6072dc54c",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Witch.png",
       "full_web": "web/troops/witch_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            344,
-            411
+            517,
+            619
           ],
           "content_bbox": [
-            3,
-            3,
-            341,
-            409
+            2,
+            2,
+            515,
+            617
           ],
           "content_dimensions": [
-            338,
-            406
+            513,
+            615
           ],
-          "content_bbox_fraction": 0.970605,
+          "content_bbox_fraction": 0.985851,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            344,
-            411
+            517,
+            619
           ],
           "content_bbox": [
-            3,
-            3,
-            341,
-            409
+            2,
+            2,
+            515,
+            617
           ],
           "content_dimensions": [
-            338,
-            406
+            513,
+            615
           ],
-          "content_bbox_fraction": 0.970605,
+          "content_bbox_fraction": 0.985851,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            54,
+            53,
             64
           ],
           "128": [
@@ -49737,11 +50904,36 @@
           "256": [
             214,
             256
+          ],
+          "512": [
+            428,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "b7356ff8cbb85cb0c481b50651f7fd786fa6a6c032e05fe06ffb352eca07d121"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "3e2a6e79e542d9c58feb1a678a1544d0e6d60c677f70082aacd3c9d6072dc54c"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            344,
+            411
+          ],
+          "bytes": 41462,
+          "sha256": "b7356ff8cbb85cb0c481b50651f7fd786fa6a6c032e05fe06ffb352eca07d121",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/witch/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "959fa384f98d610249ab13d6ac02aa353e49290bf0c64ea7b1faecbd6656492c",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.515,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
     },
     {
       "id": "troops/wizard_icon",
@@ -49828,64 +51020,65 @@
       "name_en": "Wizard",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/wizard/portrait.webp",
-      "source_display_name": "portrait",
+      "source_path": "Troops/Elixir Troops/Wizard.png",
+      "source_display_name": "Wizard",
       "original": "originals/troops/wizard_portrait.webp",
       "web": "web/troops/wizard_portrait.webp",
       "variants": {
         "64": "web/troops/wizard_portrait-64.webp",
         "128": "web/troops/wizard_portrait-128.webp",
-        "256": "web/troops/wizard_portrait-256.webp"
+        "256": "web/troops/wizard_portrait-256.webp",
+        "512": "web/troops/wizard_portrait-512.webp"
       },
       "dimensions": [
-        318,
-        352
+        479,
+        529
       ],
-      "bytes": 26972,
-      "sha256": "d7623aababe812682341f0dcf58de517be5d7092a1c30a22b9b307812feb8463",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/wizard/portrait.webp",
+      "bytes": 158132,
+      "sha256": "a339f68553e39277aa3d7ebdb7b0e3161fe5177f9dfb25884f9d42905bb3161a",
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Wizard.png",
       "full_web": "web/troops/wizard_portrait-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            318,
-            352
+            479,
+            529
           ],
           "content_bbox": [
             2,
-            3,
-            316,
-            350
+            2,
+            477,
+            527
           ],
           "content_dimensions": [
-            314,
-            347
+            475,
+            525
           ],
-          "content_bbox_fraction": 0.973396,
+          "content_bbox_fraction": 0.984151,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            318,
-            352
+            479,
+            529
           ],
           "content_bbox": [
             2,
-            3,
-            316,
-            350
+            2,
+            477,
+            527
           ],
           "content_dimensions": [
-            314,
-            347
+            475,
+            525
           ],
-          "content_bbox_fraction": 0.973396,
+          "content_bbox_fraction": 0.984151,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "256_to_511",
-        "max_variant_px": 256,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             58,
@@ -49896,13 +51089,38 @@
             128
           ],
           "256": [
-            231,
+            232,
             256
+          ],
+          "512": [
+            464,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "d7623aababe812682341f0dcf58de517be5d7092a1c30a22b9b307812feb8463"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "a339f68553e39277aa3d7ebdb7b0e3161fe5177f9dfb25884f9d42905bb3161a"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            318,
+            352
+          ],
+          "bytes": 26972,
+          "sha256": "d7623aababe812682341f0dcf58de517be5d7092a1c30a22b9b307812feb8463",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/wizard/portrait.webp",
+          "revision": "1801641b7a11f03a91bc57b30da721bb28331655"
+        },
+        "source_sha256": "0c1206ed36435185035f7e5a8d3a114d2b0f13a87ab9351efd2447bfb161da5e",
+        "source_dimensions": [
+          768,
+          768
+        ],
+        "effective_gain": 1.513,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
     },
     {
       "id": "troops/yeti_icon",

@@ -1,0 +1,499 @@
+{
+  "added": 10,
+  "replaced": 13,
+  "skipped": [],
+  "assets": [
+    {
+      "id": "troops/barbarian_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        471
+      ],
+      "before_content": [
+        313,
+        467
+      ],
+      "after": [
+        479,
+        710
+      ],
+      "after_content": [
+        475,
+        706
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Barbarian.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/archer_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        333
+      ],
+      "before_content": [
+        312,
+        328
+      ],
+      "after": [
+        479,
+        501
+      ],
+      "after_content": [
+        475,
+        497
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Archer.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/giant_portrait",
+      "action": "replace",
+      "before": [
+        353,
+        460
+      ],
+      "before_content": [
+        347,
+        455
+      ],
+      "after": [
+        531,
+        693
+      ],
+      "after_content": [
+        527,
+        689
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Giant.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/goblin_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        262
+      ],
+      "before_content": [
+        313,
+        258
+      ],
+      "after": [
+        479,
+        394
+      ],
+      "after_content": [
+        475,
+        390
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Goblin.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/wall_breaker_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        367
+      ],
+      "before_content": [
+        313,
+        362
+      ],
+      "after": [
+        479,
+        552
+      ],
+      "after_content": [
+        475,
+        548
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Wall_Breaker.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/wizard_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        352
+      ],
+      "before_content": [
+        314,
+        347
+      ],
+      "after": [
+        479,
+        529
+      ],
+      "after_content": [
+        475,
+        525
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Elixir Troops/Wizard.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Visually reviewed same grass-platform artwork, larger source; trim fully transparent exterior only."
+    },
+    {
+      "id": "troops/bowler_portrait",
+      "action": "replace",
+      "before": [
+        389,
+        381
+      ],
+      "before_content": [
+        384,
+        376
+      ],
+      "after": [
+        587,
+        574
+      ],
+      "after_content": [
+        583,
+        570
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Bowler.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
+    },
+    {
+      "id": "troops/golem_portrait",
+      "action": "replace",
+      "before": [
+        395,
+        335
+      ],
+      "before_content": [
+        390,
+        330
+      ],
+      "after": [
+        594,
+        505
+      ],
+      "after_content": [
+        590,
+        501
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Golem.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
+    },
+    {
+      "id": "troops/hog_rider_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        509
+      ],
+      "before_content": [
+        313,
+        504
+      ],
+      "after": [
+        479,
+        766
+      ],
+      "after_content": [
+        475,
+        764
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Hog_Rider.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
+    },
+    {
+      "id": "troops/valkyrie_portrait",
+      "action": "replace",
+      "before": [
+        318,
+        358
+      ],
+      "before_content": [
+        313,
+        353
+      ],
+      "after": [
+        479,
+        538
+      ],
+      "after_content": [
+        475,
+        534
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Valkyrie.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
+    },
+    {
+      "id": "troops/witch_portrait",
+      "action": "replace",
+      "before": [
+        344,
+        411
+      ],
+      "before_content": [
+        338,
+        406
+      ],
+      "after": [
+        517,
+        619
+      ],
+      "after_content": [
+        513,
+        615
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Troops/Dark Elixir Troops/Witch.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same full grass-platform artwork; visual review and minimum effective resolution increase."
+    },
+    {
+      "id": "heroes/barbarian_king_portrait",
+      "action": "replace",
+      "before": [
+        453,
+        463
+      ],
+      "before_content": [
+        448,
+        458
+      ],
+      "after": [
+        682,
+        697
+      ],
+      "after_content": [
+        678,
+        693
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Heroes/Home Base Heroes/Barbarian_King.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same default full hero artwork, larger source."
+    },
+    {
+      "id": "heroes/archer_queen_portrait",
+      "action": "replace",
+      "before": [
+        317,
+        445
+      ],
+      "before_content": [
+        313,
+        440
+      ],
+      "after": [
+        479,
+        670
+      ],
+      "after_content": [
+        475,
+        666
+      ],
+      "source": "https://github.com/Anubhav1603/clash-of-clans-assets/blob/6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502/Heroes/Home Base Heroes/Archer_Queen.png",
+      "reference": null,
+      "scope": null,
+      "notes": "Same default full hero artwork, larger source."
+    },
+    {
+      "id": "clan_capital/troops/super_barbarian_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        312,
+        469
+      ],
+      "after_content": [
+        306,
+        463
+      ],
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_barbarian/portrait.webp",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_barbarian/0_0.png",
+      "scope": "shared_model",
+      "notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected."
+    },
+    {
+      "id": "clan_capital/troops/super_giant_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        370,
+        474
+      ],
+      "after_content": [
+        365,
+        468
+      ],
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_giant/portrait.webp",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_giant_elite/0_0.png",
+      "scope": "shared_model",
+      "notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected."
+    },
+    {
+      "id": "clan_capital/troops/super_wizard_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        307,
+        409
+      ],
+      "after_content": [
+        302,
+        403
+      ],
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_wizard/portrait.webp",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_wizard/0_0.png",
+      "scope": "shared_model",
+      "notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected."
+    },
+    {
+      "id": "clan_capital/troops/inferno_dragon_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        374,
+        374
+      ],
+      "after_content": [
+        374,
+        374
+      ],
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Inferno_Dragon.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_infernodragon/0_0.png",
+      "scope": "shared_model",
+      "notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected."
+    },
+    {
+      "id": "clan_capital/troops/rocket_balloons_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        711,
+        661
+      ],
+      "after_content": [
+        711,
+        661
+      ],
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Rocket_Balloon.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_rocket_balloon/0_0.png",
+      "scope": "single_unit",
+      "notes": "Matching unit artwork verified against the extracted info-screen render and Capital icon. Existing higher-resolution source selected."
+    },
+    {
+      "id": "clan_capital/troops/super_miner_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        447,
+        485
+      ],
+      "after_content": [
+        447,
+        485
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_miner/0_0.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_elite_miner/0_0.png",
+      "scope": "shared_model",
+      "notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration."
+    },
+    {
+      "id": "clan_capital/troops/super_dragon_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        555,
+        665
+      ],
+      "after_content": [
+        555,
+        665
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
+      "scope": "shared_model",
+      "notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration."
+    },
+    {
+      "id": "clan_capital/troops/super_p_e_k_k_a_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        581,
+        549
+      ],
+      "after_content": [
+        581,
+        549
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_charged_pekka/0_0.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_charged_pekka/0_0.png",
+      "scope": "shared_model",
+      "notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration."
+    },
+    {
+      "id": "clan_capital/troops/sneaky_archers_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        363,
+        359
+      ],
+      "after_content": [
+        363,
+        359
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_sneaky_archer/0_0.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_sneaky_archer/0_0.png",
+      "scope": "single_unit",
+      "notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration."
+    },
+    {
+      "id": "clan_capital/troops/minions_portrait",
+      "action": "add",
+      "before": null,
+      "before_content": null,
+      "after": [
+        285,
+        271
+      ],
+      "after_content": [
+        285,
+        271
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_minion/0_0.png",
+      "reference": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_minion/0_0.png",
+      "scope": "single_unit",
+      "notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration."
+    }
+  ]
+}
