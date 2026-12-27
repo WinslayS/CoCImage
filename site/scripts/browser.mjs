@@ -39,7 +39,7 @@ try{
   await page.locator('#scroll-sentinel').scrollIntoViewIfNeeded();
   await page.waitForFunction(()=>document.querySelectorAll('.asset-card:not([hidden])').length>48);
   const manifest=JSON.parse(await readFile(resolve(root,'manifest.json'),'utf8'));
-  assert.equal(await page.locator('#result-count').textContent(),manifest.asset_count+' assets');
+  assert.equal(await page.locator('#result-count').textContent(),String(manifest.asset_count));
   await page.goto(base+'/category/troops/');
   await page.waitForSelector('#catalog-refine');
   await page.locator('[data-section="Dark troops"]').click();
@@ -48,13 +48,18 @@ try{
   assert.equal(await page.locator('#download-scope').inputValue(),'results');
   await page.locator('#close-download').click();
   await page.locator('#asset-search').fill('ice golem');
-  await page.waitForFunction(()=>document.querySelector('#result-count').textContent.startsWith('2 assets'));
+  await page.waitForFunction(()=>document.querySelector('#result-count').textContent==='2');
   await page.locator('[data-id="troops/ice_golem_icon"] .asset-select').check();
   assert.equal(await page.locator('#selected-count').textContent(),'1 selected');
   await page.locator('[data-id="troops/ice_golem_icon"] [data-asset-link]').click();
   await page.waitForSelector('#asset-dialog [data-asset-detail]');
   const modal=page.locator('#asset-dialog');
   assert(await modal.locator('[data-modal-permalink]').isVisible(),'Standalone link missing in modal');
+  assert.equal(await modal.locator('[data-copy-kind="id"]').getAttribute('data-copy'),'troops/ice_golem_icon');
+  await modal.locator('[data-related-artwork]').click();
+  await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_portrait"]').waitFor();
+  await modal.locator('[data-related-artwork]').click();
+  await modal.locator('[data-copy-kind="id"][data-copy="troops/ice_golem_icon"]').waitFor();
   const modalStage=modal.locator('[data-zoom-stage]');
   await modal.locator('[data-zoom-in]').click();
   assert.equal(await modalStage.getAttribute('data-zoom-level'),'1.5');
@@ -308,6 +313,31 @@ try{
   assert.deepEqual(Object.keys(hdZip),[hd.variants['1024']]);
   assert.deepEqual(Buffer.from(hdZip[hd.variants['1024']]),await readFile(resolve(root,hd.variants['1024'])));
   await page.locator('#close-download').click();
+  // Search aliases and exact level matching.
+  await page.goto(base+'/?q=TH19');
+  await page.waitForFunction(()=>document.querySelector('#result-count')?.textContent==='4');
+  assert.equal(await page.locator('.asset-card:not([hidden])').count(),4);
+  await page.locator('#asset-search').fill('TH1');
+  await page.waitForFunction(()=>document.querySelector('#result-count')?.textContent==='1');
+  assert.equal(await page.locator('.asset-card:not([hidden])').getAttribute('data-id'),'town_halls/town_hall_1');
+  await page.locator('#asset-search').fill('AQ portrait');
+  await page.waitForFunction(()=>document.querySelector('#result-count')?.textContent==='1'&&document.querySelector('.asset-card:not([hidden])')?.dataset.id==='heroes/archer_queen_portrait');
+  // Return from a standalone asset to the exact filtered, paginated catalog.
+  await page.goto(base+'/category/troops/?group=Dark+troops');
+  await page.waitForSelector('#catalog-refine');
+  const target=page.locator('[data-id="troops/ice_golem_icon"] [data-asset-link]');
+  await target.scrollIntoViewIfNeeded();
+  const savedY=await page.evaluate(()=>window.scrollY);
+  await target.click();
+  await page.locator('#asset-dialog [data-modal-permalink]').click();
+  await page.waitForURL('**/asset/troops/ice-golem-icon/');
+  assert.match(await page.locator('.back-link').getAttribute('href'),/group=Dark\+troops/);
+  await page.locator('[data-related-artwork]').click();
+  await page.waitForURL('**/asset/troops/ice-golem-portrait/');
+  await page.locator('.back-link').click();
+  await page.waitForURL('**/category/troops/?group=Dark+troops');
+  await page.waitForFunction(y=>Math.abs(window.scrollY-y)<5,savedY);
+  assert.equal(await page.locator('[data-section="Dark troops"]').getAttribute('aria-pressed'),'true');
   assert.deepEqual(errors,[]);
   console.log('Browser smoke passed: 48 initial cards, filters, inspector, byte-exact ZIP, selection persistence, mobile layout and theme. GitHub image requests mocked with real checkout files.');
 }finally{await browser?.close();await new Promise(r=>server.close(r));}

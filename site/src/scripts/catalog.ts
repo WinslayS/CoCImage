@@ -1,3 +1,5 @@
+import {matchesSearch} from '../lib/asset-search';
+import {rememberOrigin,takeReturn} from './catalog-return';
 import {initPreviewZoom,destroyPreviewZoom} from './preview-zoom';
 import {notify} from './common';
 import {initDownloads} from './downloads';
@@ -108,14 +110,15 @@ function observe(){
     while(rendered<matches.length)appendBatch();
   }
 }
-function render(){
-  const words=(search?.value||'').trim().toLowerCase().split(/[\s_-]+/).filter(Boolean);
-  matches=cards.filter(c=>words.every(w=>c.dataset.search?.includes(w))&&(!section||c.dataset.group===section));
+function render(restoreCount=0){
+  matches=cards.filter(c=>matchesSearch(c.dataset.search||'',search?.value||'')&&(!section||c.dataset.group===section));
   observer?.disconnect();
   grid?.querySelectorAll('.group-heading').forEach(n=>n.remove());
   for(const c of cards)c.hidden=true;
-  rendered=0;lastHeading='';appendBatch();observe();
-  if(result)result.textContent=matches.length+' '+(matches.length===1?'asset':'assets');
+  rendered=0;lastHeading='';appendBatch();
+  while(rendered<Math.min(restoreCount,matches.length))appendBatch();
+  observe();
+  if(result){result.textContent=String(matches.length);result.setAttribute('aria-label',matches.length+' results');}
   if(empty)empty.hidden=matches.length!==0;
   const selectResults=document.querySelector<HTMLButtonElement>('#select-results');if(selectResults)selectResults.disabled=!matches.length;
   for(const b of buttons){const active=(b.dataset.section||'')===section;b.classList.toggle('active',active);b.setAttribute('aria-pressed',String(active));}
@@ -130,7 +133,7 @@ function updateQuery(){
   const url=new URL(location.href);
   for(const key of ['type','sort'])url.searchParams.delete(key);
   for(const [key,value] of [['q',search?.value.trim()],['group',section]]){if(value)url.searchParams.set(key,value);else url.searchParams.delete(key);}
-  history.replaceState(null,'',url);
+  history.replaceState({...history.state,cocimageCatalog:null},'',url);
 }
 function resetResultScroll(){
   if(!grid||!controls)return;
@@ -192,15 +195,25 @@ if(details&&sidebar&&categoryDialog&&categoryToggle&&drawerBody&&categoryNav&&ty
 document.querySelector<HTMLElement>('#catalog-refine')?.removeAttribute('hidden');
 document.querySelector<HTMLElement>('#zip-visible')?.removeAttribute('hidden');
 document.querySelectorAll<HTMLElement>('.card-select').forEach(n=>n.hidden=false);
-updateSelection();render();
+const catalogURL=()=>location.pathname+location.search;
+const snapshot=()=>({url:catalogURL(),y:window.scrollY,rendered});
+const saveSnapshot=()=>{try{history.replaceState({...history.state,cocimageCatalog:snapshot()},'');}catch{}};
+if('scrollRestoration' in history)history.scrollRestoration='manual';
+const restored=takeReturn(catalogURL());
+updateSelection();render(restored?.rendered);
+if(restored)requestAnimationFrame(()=>window.scrollTo({top:restored.y,behavior:'instant'}));
+window.addEventListener('pagehide',saveSnapshot);
+window.addEventListener('pageshow',e=>{if(e.persisted){const s=takeReturn(catalogURL())||history.state?.cocimageCatalog;if(s?.url===catalogURL()){while(rendered<Math.min(s.rendered,matches.length))appendBatch();window.scrollTo({top:s.y,behavior:'instant'});}}});
 initDownloads(()=>matches.map(c=>c.dataset.id||''),()=>[...selected]);
 let controller:AbortController|undefined;
 let opener:HTMLAnchorElement|undefined;
-grid?.addEventListener('click',async e=>{
+document.addEventListener('click',async e=>{
   if(!(e instanceof MouseEvent)||e.button!==0||e.ctrlKey||e.metaKey||e.altKey||e.shiftKey||!(e.target instanceof Element))return;
-  const link=e.target.closest<HTMLAnchorElement>('[data-asset-link]');
+  const permalink=e.target.closest<HTMLAnchorElement>('[data-modal-permalink]');
+  if(permalink&&dialog?.open){rememberOrigin(new URL(permalink.href).pathname,snapshot());saveSnapshot();return;}
+  const link=e.target.closest<HTMLAnchorElement>('[data-asset-link], [data-related-artwork]');
   if(!link||!dialog||!content||typeof dialog.showModal!=='function')return;
-  e.preventDefault();opener=link;controller?.abort();const request=new AbortController();controller=request;
+  e.preventDefault();if(!dialog.open)opener=link;controller?.abort();const request=new AbortController();controller=request;
   destroyPreviewZoom(content);content.replaceChildren();const loading=document.createElement('p');loading.className='dialog-loading';loading.textContent='Loading asset…';content.append(loading);
   if(!dialog.open)dialog.showModal();
   try{
@@ -209,12 +222,13 @@ grid?.addEventListener('click',async e=>{
     if(!section)throw Error('No asset data');
     if(request.signal.aborted||!dialog.open)return;
     content.replaceChildren(document.importNode(section,true));
+    dialog.scrollTop=0;
     content.querySelector('[data-modal-permalink]')?.removeAttribute('hidden');
     initPreviewZoom(content);
     const img=content.querySelector<HTMLImageElement>('[data-detail-image]');
     const px=content.querySelector<HTMLElement>('[data-pixel-size]');
     if(img?.complete&&img.naturalWidth&&px)px.textContent=img.naturalWidth+' × '+img.naturalHeight+' px';
-  }catch(error){if(!request.signal.aborted){dialog.close();notify('Opening the standalone asset page');location.assign(link.href);}}
+  }catch(error){if(!request.signal.aborted){rememberOrigin(new URL(link.href).pathname,snapshot());saveSnapshot();dialog.close();notify('Opening the standalone asset page');location.assign(link.href);}}
 });
 document.querySelector('#close-dialog')?.addEventListener('click',()=>dialog?.close());
 dialog?.addEventListener('click',e=>{if(e.target===dialog){const r=dialog.getBoundingClientRect();if(e.clientX<r.left||e.clientX>r.right||e.clientY<r.top||e.clientY>r.bottom)dialog.close();}});

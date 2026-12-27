@@ -1,3 +1,4 @@
+import {initAssetReturn} from './catalog-return';
 import {initPreviewZoom,resetPreviewZoom} from './preview-zoom';
 let toastTimer:ReturnType<typeof setTimeout>;
 export function notify(message:string){
@@ -29,6 +30,7 @@ document.addEventListener('load',event=>{
 },true);
 document.querySelectorAll<HTMLImageElement>('[data-detail-image]').forEach(detailDimensions);
 initPreviewZoom(document);
+initAssetReturn();
 document.addEventListener('click',async event=>{
   const target=event.target instanceof Element?event.target:null;
   if(!target)return;
@@ -52,7 +54,7 @@ document.addEventListener('click',async event=>{
     detail?.querySelectorAll<HTMLButtonElement>('[data-background]').forEach(b=>{b.classList.toggle('active',b===bg);b.setAttribute('aria-pressed',String(b===bg));});return;
   }
   const copyButton=target.closest<HTMLButtonElement>('[data-copy]');
-  if(copyButton?.dataset.copy){try{await copy(copyButton.dataset.copy);notify('URL copied to clipboard');}catch{notify('Clipboard unavailable. Select the direct URL on the asset page.');}return;}
+  if(copyButton?.dataset.copy){try{await copy(copyButton.dataset.copy);notify(copyButton.dataset.copyKind==='id'?'Asset ID copied to clipboard':'URL copied to clipboard');}catch{notify('Clipboard unavailable. Select the text manually.');}return;}
   const download=target.closest<HTMLAnchorElement>('[data-download]');
   if(download?.dataset.download&&!event.ctrlKey&&!event.metaKey&&!event.shiftKey&&!event.altKey){
     event.preventDefault();

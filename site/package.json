@@ -8,7 +8,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "verify": "node scripts/verify.mjs",
-    "test:unit": "node --test scripts/download-plan.test.mjs",
+    "test:unit": "node --test scripts/*.test.mjs",
     "test:browser": "node scripts/browser.mjs"
   },
   "engines": {
