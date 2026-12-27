@@ -1,0 +1,31 @@
+name: Stage 2 reviewed trims (one-off)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/quality-stage2-trim-once.yml']
+permissions:
+  contents: write
+jobs:
+  trim:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow>=11,<13"
+      - run: python scripts/apply_reviewed_trims.py
+      - run: python scripts/apply_reviewed_trims.py --check
+      - run: python scripts/optimize_native.py --check
+      - name: Verify unchanged original and native WebP files
+        run: |
+          git diff --exit-code -- originals
+          if git diff --name-only -- web | grep -E -- '-full\.webp$'; then exit 1; fi
+      - name: Commit reviewed corrections
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add web manifest.json reports/quality-stage2
+          git commit -m "Trim five reviewed transparent canvases without losing visible pixels"
+          git push origin HEAD:main
