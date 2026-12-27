@@ -1,4 +1,4 @@
-import {uniqueFilePaths} from '../lib/file-choices';
+import {uniqueFilePaths} from '../lib/file-choices.ts';
 export interface DownloadAsset {
   id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];defaultPixels:number;sha256:string;
   original:string;web:string;full_web:string;trim?:{path:string;dimensions:[number,number]};variants:Record<string,string>;sizes:Record<string,number>;hashes?:Record<string,string>;
