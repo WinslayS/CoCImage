@@ -1,0 +1,89 @@
+{
+  "assets": [
+    {
+      "id": "clan_capital/troops/super_dragon_portrait",
+      "before": [
+        555,
+        665
+      ],
+      "after": [
+        665,
+        555
+      ],
+      "before_content": [
+        555,
+        665
+      ],
+      "after_content": [
+        665,
+        555
+      ],
+      "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
+      "action": "rotate_90_ccw"
+    },
+    {
+      "id": "town_halls/town_hall_19",
+      "before": [
+        205,
+        224
+      ],
+      "after": [
+        437,
+        480
+      ],
+      "before_content": [
+        199,
+        219
+      ],
+      "after_content": [
+        437,
+        480
+      ],
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168057.webp",
+      "action": "replace"
+    },
+    {
+      "id": "town_halls/town_hall_19_barbarian",
+      "before": [
+        225,
+        224
+      ],
+      "after": [
+        478,
+        480
+      ],
+      "before_content": [
+        219,
+        218
+      ],
+      "after_content": [
+        478,
+        480
+      ],
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168059.webp",
+      "action": "replace"
+    },
+    {
+      "id": "town_halls/town_hall_19_archer",
+      "before": [
+        241,
+        230
+      ],
+      "after": [
+        396,
+        480
+      ],
+      "before_content": [
+        236,
+        225
+      ],
+      "after_content": [
+        396,
+        480
+      ],
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168058.webp",
+      "action": "replace"
+    }
+  ],
+  "skipped": []
+}

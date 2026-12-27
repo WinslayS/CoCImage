@@ -11040,11 +11040,11 @@
         "512": "web/clan_capital/troops/super_dragon_portrait-512.webp"
       },
       "dimensions": [
-        555,
-        665
+        665,
+        555
       ],
-      "bytes": 334100,
-      "sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8",
+      "bytes": 332015,
+      "sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048",
       "source": "https://github.com/naathael/clashofclans-assets/blob/59eca9bca864d8cb73616a769758468e82f7e0c4/2024-11-25/info_super_dragon/0_0.png",
       "reviewed_import": true,
       "source_notes": "Verified full unit render, not a reconstruction; historical info-screen source. Shared unit model, not an exclusive Capital illustration.",
@@ -11052,36 +11052,36 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox": [
             0,
             0,
-            555,
-            665
+            665,
+            555
           ],
           "content_dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox": [
             0,
             0,
-            555,
-            665
+            665,
+            555
           ],
           "content_dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
@@ -11091,24 +11091,28 @@
         "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            53,
-            64
+            64,
+            53
           ],
           "128": [
-            107,
-            128
+            128,
+            107
           ],
           "256": [
-            214,
-            256
+            256,
+            214
           ],
           "512": [
-            427,
-            512
+            512,
+            427
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8"
+        "source_sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048"
+      },
+      "orientation_correction": {
+        "degrees_counterclockwise": 90,
+        "previous_sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8"
       }
     },
     {
@@ -38881,76 +38885,95 @@
       "name_en": "Town Hall 19",
       "kind": "hall",
       "level": 19,
-      "source_path": "assets/buildings/home-village/town_hall/level_19.webp",
+      "source_path": "town-hall-19-168057.webp",
       "source_display_name": "town hall level 19",
       "original": "originals/town_halls/town_hall_19.webp",
       "web": "web/town_halls/town_hall_19.webp",
       "variants": {
         "64": "web/town_halls/town_hall_19-64.webp",
-        "128": "web/town_halls/town_hall_19-128.webp"
+        "128": "web/town_halls/town_hall_19-128.webp",
+        "256": "web/town_halls/town_hall_19-256.webp"
       },
       "dimensions": [
-        205,
-        224
+        437,
+        480
       ],
-      "bytes": 16942,
-      "sha256": "f6b55ef63023357016c6910475ddfd081818758dda52354f527a3cea0ff61103",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19.webp",
+      "bytes": 187626,
+      "sha256": "b9c21c621a78342c36682fc8988145577e99034389caa4c9d010c06697e72378",
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168057.webp",
       "full_web": "web/town_halls/town_hall_19-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            205,
-            224
+            437,
+            480
           ],
           "content_bbox": [
-            3,
-            2,
-            202,
-            221
+            0,
+            0,
+            437,
+            480
           ],
           "content_dimensions": [
-            199,
-            219
+            437,
+            480
           ],
-          "content_bbox_fraction": 0.949064,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            205,
-            224
+            437,
+            480
           ],
           "content_bbox": [
-            3,
-            2,
-            202,
-            221
+            0,
+            0,
+            437,
+            480
           ],
           "content_dimensions": [
-            199,
-            219
+            437,
+            480
           ],
-          "content_bbox_fraction": 0.949064,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            59,
+            58,
             64
           ],
           "128": [
             117,
             128
+          ],
+          "256": [
+            233,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "f6b55ef63023357016c6910475ddfd081818758dda52354f527a3cea0ff61103"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "b9c21c621a78342c36682fc8988145577e99034389caa4c9d010c06697e72378"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            205,
+            224
+          ],
+          "sha256": "f6b55ef63023357016c6910475ddfd081818758dda52354f527a3cea0ff61103",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19.webp",
+          "revision": "60b7506b9b5b494c675f387d6883e96512e90b9e"
+        },
+        "source_sha256": "da823cab261c7d85eb1dcdbcb03301544b2dbd2078a3684e2d32c786cbc133f5",
+        "effective_gain": 2.192
+      },
+      "reviewed_import": true
     },
     {
       "id": "town_halls/town_hall_19_archer",
@@ -38959,76 +38982,95 @@
       "name_en": "Town Hall 19 — Archer",
       "kind": "hall",
       "level": 19,
-      "source_path": "assets/buildings/home-village/town_hall/level_19_archer.webp",
+      "source_path": "town-hall-19-168058.webp",
       "source_display_name": "level 19 archer",
       "original": "originals/town_halls/town_hall_19_archer.webp",
       "web": "web/town_halls/town_hall_19_archer.webp",
       "variants": {
         "64": "web/town_halls/town_hall_19_archer-64.webp",
-        "128": "web/town_halls/town_hall_19_archer-128.webp"
+        "128": "web/town_halls/town_hall_19_archer-128.webp",
+        "256": "web/town_halls/town_hall_19_archer-256.webp"
       },
       "dimensions": [
-        241,
-        230
+        396,
+        480
       ],
-      "bytes": 19972,
-      "sha256": "2be1791f20345d4e09e84e1f41c0686606547a56e4d335505195954a5d4aa0cb",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19_archer.webp",
+      "bytes": 145006,
+      "sha256": "a3e497793793d4d62b1dba9de247e9d273f7878382a9b0c0a77e8ef0f7732023",
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168058.webp",
       "full_web": "web/town_halls/town_hall_19_archer-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            241,
-            230
+            396,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            239,
-            228
+            0,
+            0,
+            396,
+            480
           ],
           "content_dimensions": [
-            236,
-            225
+            396,
+            480
           ],
-          "content_bbox_fraction": 0.957965,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            241,
-            230
+            396,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            239,
-            228
+            0,
+            0,
+            396,
+            480
           ],
           "content_dimensions": [
-            236,
-            225
+            396,
+            480
           ],
-          "content_bbox_fraction": 0.957965,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            64,
-            61
+            53,
+            64
           ],
           "128": [
-            128,
-            122
+            106,
+            128
+          ],
+          "256": [
+            211,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "2be1791f20345d4e09e84e1f41c0686606547a56e4d335505195954a5d4aa0cb"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "a3e497793793d4d62b1dba9de247e9d273f7878382a9b0c0a77e8ef0f7732023"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            241,
+            230
+          ],
+          "sha256": "2be1791f20345d4e09e84e1f41c0686606547a56e4d335505195954a5d4aa0cb",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19_archer.webp",
+          "revision": "60b7506b9b5b494c675f387d6883e96512e90b9e"
+        },
+        "source_sha256": "9384495f80ae4c21922458bba77fb18ca14fec003f71a6e4cc328e8a0502b513",
+        "effective_gain": 1.678
+      },
+      "reviewed_import": true
     },
     {
       "id": "town_halls/town_hall_19_barbarian",
@@ -39037,76 +39079,95 @@
       "name_en": "Town Hall 19 — Barbarian",
       "kind": "hall",
       "level": 19,
-      "source_path": "assets/buildings/home-village/town_hall/level_19_barbarian.webp",
+      "source_path": "town-hall-19-168059.webp",
       "source_display_name": "level 19 barbarian",
       "original": "originals/town_halls/town_hall_19_barbarian.webp",
       "web": "web/town_halls/town_hall_19_barbarian.webp",
       "variants": {
         "64": "web/town_halls/town_hall_19_barbarian-64.webp",
-        "128": "web/town_halls/town_hall_19_barbarian-128.webp"
+        "128": "web/town_halls/town_hall_19_barbarian-128.webp",
+        "256": "web/town_halls/town_hall_19_barbarian-256.webp"
       },
       "dimensions": [
-        225,
-        224
+        478,
+        480
       ],
-      "bytes": 19936,
-      "sha256": "481f07d7cbd0ab8272795d90e18831ec91ef1e126dbd98ffb9bbe3b766ec7765",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19_barbarian.webp",
+      "bytes": 202300,
+      "sha256": "3a9f0b56e1c973f278bb58493b90170e69a425077b09b3bdde901b9c36d755ee",
+      "source": "https://cocwiki.com/images/game/th19/town-hall-19-168059.webp",
       "full_web": "web/town_halls/town_hall_19_barbarian-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            225,
-            224
+            478,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            222,
-            221
+            0,
+            0,
+            478,
+            480
           ],
           "content_dimensions": [
-            219,
-            218
+            478,
+            480
           ],
-          "content_bbox_fraction": 0.947262,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            225,
-            224
+            478,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            222,
-            221
+            0,
+            0,
+            478,
+            480
           ],
           "content_dimensions": [
-            219,
-            218
+            478,
+            480
           ],
-          "content_bbox_fraction": 0.947262,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
             64,
             64
           ],
           "128": [
-            128,
-            127
+            127,
+            128
+          ],
+          "256": [
+            255,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "481f07d7cbd0ab8272795d90e18831ec91ef1e126dbd98ffb9bbe3b766ec7765"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "3a9f0b56e1c973f278bb58493b90170e69a425077b09b3bdde901b9c36d755ee"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            225,
+            224
+          ],
+          "sha256": "481f07d7cbd0ab8272795d90e18831ec91ef1e126dbd98ffb9bbe3b766ec7765",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_19_barbarian.webp",
+          "revision": "60b7506b9b5b494c675f387d6883e96512e90b9e"
+        },
+        "source_sha256": "9b191450ba526d814bbf816f94ec6fbe4b28632ce9c48eeee09c75b574b1b3d4",
+        "effective_gain": 2.183
+      },
+      "reviewed_import": true
     },
     {
       "id": "town_halls/town_hall_19_wizard",

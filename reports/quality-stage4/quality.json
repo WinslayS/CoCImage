@@ -3,11 +3,11 @@
     "assets": 618,
     "native_at_least_1024": 19,
     "variants_1024": 17,
-    "indexed_files": 3382,
+    "indexed_files": 3385,
     "resolution_bands": {
       "under_128": 106,
-      "128_to_255": 244,
-      "256_to_511": 190,
+      "128_to_255": 241,
+      "256_to_511": 193,
       "512_to_1023": 68,
       "1024_plus": 10
     },
@@ -7851,36 +7851,36 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox": [
             0,
             0,
-            555,
-            665
+            665,
+            555
           ],
           "content_dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox": [
             0,
             0,
-            555,
-            665
+            665,
+            555
           ],
           "content_dimensions": [
-            555,
-            665
+            665,
+            555
           ],
           "content_bbox_fraction": 1.0,
           "has_transparency": true
@@ -7890,24 +7890,24 @@
         "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            53,
-            64
+            64,
+            53
           ],
           "128": [
-            107,
-            128
+            128,
+            107
           ],
           "256": [
-            214,
-            256
+            256,
+            214
           ],
           "512": [
-            427,
-            512
+            512,
+            427
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "39499def46e0cf721ff0a2c3d5a86399f75bc356cc5ec67e187e669fbf0806f8"
+        "source_sha256": "50180fa7e3315563085899b51ce93f7cb6ef5c6aef4f3c91893eeb9e53b46048"
       },
       "variant_1024": null
     },
@@ -27686,55 +27686,59 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            205,
-            224
+            437,
+            480
           ],
           "content_bbox": [
-            3,
-            2,
-            202,
-            221
+            0,
+            0,
+            437,
+            480
           ],
           "content_dimensions": [
-            199,
-            219
+            437,
+            480
           ],
-          "content_bbox_fraction": 0.949064,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            205,
-            224
+            437,
+            480
           ],
           "content_bbox": [
-            3,
-            2,
-            202,
-            221
+            0,
+            0,
+            437,
+            480
           ],
           "content_dimensions": [
-            199,
-            219
+            437,
+            480
           ],
-          "content_bbox_fraction": 0.949064,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            59,
+            58,
             64
           ],
           "128": [
             117,
             128
+          ],
+          "256": [
+            233,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "f6b55ef63023357016c6910475ddfd081818758dda52354f527a3cea0ff61103"
+        "reviewed_replacement": true,
+        "source_sha256": "b9c21c621a78342c36682fc8988145577e99034389caa4c9d010c06697e72378"
       },
       "variant_1024": null
     },
@@ -27744,55 +27748,59 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            241,
-            230
+            396,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            239,
-            228
+            0,
+            0,
+            396,
+            480
           ],
           "content_dimensions": [
-            236,
-            225
+            396,
+            480
           ],
-          "content_bbox_fraction": 0.957965,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            241,
-            230
+            396,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            239,
-            228
+            0,
+            0,
+            396,
+            480
           ],
           "content_dimensions": [
-            236,
-            225
+            396,
+            480
           ],
-          "content_bbox_fraction": 0.957965,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
-            64,
-            61
+            53,
+            64
           ],
           "128": [
-            128,
-            122
+            106,
+            128
+          ],
+          "256": [
+            211,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "2be1791f20345d4e09e84e1f41c0686606547a56e4d335505195954a5d4aa0cb"
+        "reviewed_replacement": true,
+        "source_sha256": "a3e497793793d4d62b1dba9de247e9d273f7878382a9b0c0a77e8ef0f7732023"
       },
       "variant_1024": null
     },
@@ -27802,55 +27810,59 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            225,
-            224
+            478,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            222,
-            221
+            0,
+            0,
+            478,
+            480
           ],
           "content_dimensions": [
-            219,
-            218
+            478,
+            480
           ],
-          "content_bbox_fraction": 0.947262,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            225,
-            224
+            478,
+            480
           ],
           "content_bbox": [
-            3,
-            3,
-            222,
-            221
+            0,
+            0,
+            478,
+            480
           ],
           "content_dimensions": [
-            219,
-            218
+            478,
+            480
           ],
-          "content_bbox_fraction": 0.947262,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
             64,
             64
           ],
           "128": [
-            128,
-            127
+            127,
+            128
+          ],
+          "256": [
+            255,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "481f07d7cbd0ab8272795d90e18831ec91ef1e126dbd98ffb9bbe3b766ec7765"
+        "reviewed_replacement": true,
+        "source_sha256": "3a9f0b56e1c973f278bb58493b90170e69a425077b09b3bdde901b9c36d755ee"
       },
       "variant_1024": null
     },
