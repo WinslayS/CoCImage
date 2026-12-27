@@ -360,21 +360,44 @@
       "name_en": "Icon HV Clan Games Medal",
       "kind": "image",
       "level": null,
-      "source_path": "assets/icons/Icon_HV_Clan_Games_Medal.png",
+      "source_path": "assets/bot/icons/clan_games.png",
       "source_display_name": "Icon HV Clan Games Medal",
       "original": "originals/battle_ui/icon_hv_clan_games_medal.png",
       "web": "web/battle_ui/icon_hv_clan_games_medal.webp",
       "variants": {
-        "64": "web/battle_ui/icon_hv_clan_games_medal-64.webp"
+        "64": "web/battle_ui/icon_hv_clan_games_medal-64.webp",
+        "128": "web/battle_ui/icon_hv_clan_games_medal-128.webp"
       },
       "dimensions": [
-        46,
-        70
+        84,
+        128
       ],
-      "bytes": 2893,
-      "sha256": "41d6d25b59df93b279fdb0359401074c98d154f40326e8aef9816943f7f74b2c",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_Clan_Games_Medal.png",
-      "full_web": "web/battle_ui/icon_hv_clan_games_medal-full.webp"
+      "bytes": 16280,
+      "sha256": "b4dea7ce844faab7cceac492e8dde17bdf3100c9e69172237e24dc8ed00ee7fd",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/clan_games.png",
+      "full_web": "web/battle_ui/icon_hv_clan_games_medal-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            46,
+            70
+          ],
+          "bytes": 2893,
+          "sha256": "41d6d25b59df93b279fdb0359401074c98d154f40326e8aef9816943f7f74b2c",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/icons/Icon_HV_Clan_Games_Medal.png",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "b4dea7ce844faab7cceac492e8dde17bdf3100c9e69172237e24dc8ed00ee7fd",
+        "source_format": "PNG",
+        "stored_format": "PNG",
+        "source_content_dimensions": [
+          84,
+          128
+        ],
+        "effective_gain": 1.826,
+        "review_number": 2
+      }
     },
     {
       "id": "battle_ui/icon_hv_clan_war",
@@ -963,7 +986,7 @@
       "name_en": "Battle Copter",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/heroes/battle_copter/portrait.webp",
+      "source_path": "images/builder/heroes/battle-copter/icon.png",
       "source_display_name": "portrait",
       "original": "originals/builder_base/heroes/battle_copter_portrait.webp",
       "web": "web/builder_base/heroes/battle_copter_portrait.webp",
@@ -974,13 +997,35 @@
         "512": "web/builder_base/heroes/battle_copter_portrait-512.webp"
       },
       "dimensions": [
-        537,
-        486
+        3684,
+        3317
       ],
-      "bytes": 59040,
-      "sha256": "008727f8200478a60d7ae72d387567e54ee56c07d98f18d35a98114f1e85c46f",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/battle_copter/portrait.webp",
-      "full_web": "web/builder_base/heroes/battle_copter_portrait-full.webp"
+      "bytes": 987664,
+      "sha256": "1768d86bd26eb5358fff4dcbe8e6b9f3304007ea439be2f4c2722edc2045c22e",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/heroes/battle-copter/icon.png",
+      "full_web": "web/builder_base/heroes/battle_copter_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            537,
+            486
+          ],
+          "bytes": 59040,
+          "sha256": "008727f8200478a60d7ae72d387567e54ee56c07d98f18d35a98114f1e85c46f",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/battle_copter/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "1768d86bd26eb5358fff4dcbe8e6b9f3304007ea439be2f4c2722edc2045c22e",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          3684,
+          3317
+        ],
+        "effective_gain": 6.91,
+        "review_number": 3
+      }
     },
     {
       "id": "builder_base/heroes/battle_machine_icon",
@@ -1015,7 +1060,7 @@
       "name_en": "Battle Machine",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/heroes/battle_machine/portrait.webp",
+      "source_path": "images/builder/heroes/battle-machine/icon.png",
       "source_display_name": "portrait",
       "original": "originals/builder_base/heroes/battle_machine_portrait.webp",
       "web": "web/builder_base/heroes/battle_machine_portrait.webp",
@@ -1026,13 +1071,35 @@
         "512": "web/builder_base/heroes/battle_machine_portrait-512.webp"
       },
       "dimensions": [
-        529,
-        510
+        3653,
+        3492
       ],
-      "bytes": 74898,
-      "sha256": "71d5ca93d9bb4cd424da3073373ba7860b4699615e4ad197b7c65683f7494aa4",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/battle_machine/portrait.webp",
-      "full_web": "web/builder_base/heroes/battle_machine_portrait-full.webp"
+      "bytes": 1289912,
+      "sha256": "2c831335388483fa93aed10014130c3a773b15a70c04ce0c49e30a08ad211989",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/heroes/battle-machine/icon.png",
+      "full_web": "web/builder_base/heroes/battle_machine_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            529,
+            510
+          ],
+          "bytes": 74898,
+          "sha256": "71d5ca93d9bb4cd424da3073373ba7860b4699615e4ad197b7c65683f7494aa4",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/heroes/battle_machine/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "2c831335388483fa93aed10014130c3a773b15a70c04ce0c49e30a08ad211989",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          3650,
+          3483
+        ],
+        "effective_gain": 6.897,
+        "review_number": 4
+      }
     },
     {
       "id": "builder_base/troops/beta_minion_icon",
@@ -1261,23 +1328,46 @@
       "name_en": "Drop Ship",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/drop_ship/portrait.webp",
+      "source_path": "troops/models/Drop_Ship.png",
       "source_display_name": "portrait",
       "original": "originals/builder_base/troops/drop_ship_portrait.webp",
       "web": "web/builder_base/troops/drop_ship_portrait.webp",
       "variants": {
         "64": "web/builder_base/troops/drop_ship_portrait-64.webp",
         "128": "web/builder_base/troops/drop_ship_portrait-128.webp",
-        "256": "web/builder_base/troops/drop_ship_portrait-256.webp"
+        "256": "web/builder_base/troops/drop_ship_portrait-256.webp",
+        "512": "web/builder_base/troops/drop_ship_portrait-512.webp"
       },
       "dimensions": [
-        355,
-        409
+        480,
+        555
       ],
-      "bytes": 43906,
-      "sha256": "f27409108f4c7e5c0e3785efcf065f421f914b5ae0cb3c5ae3ec089892db6a8d",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/drop_ship/portrait.webp",
-      "full_web": "web/builder_base/troops/drop_ship_portrait-full.webp"
+      "bytes": 133266,
+      "sha256": "573081f9b09a749173a138eb44e644abae132f86f040ac28f880ff8c3ab7b7fc",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Drop_Ship.png",
+      "full_web": "web/builder_base/troops/drop_ship_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            355,
+            409
+          ],
+          "bytes": 43906,
+          "sha256": "f27409108f4c7e5c0e3785efcf065f421f914b5ae0cb3c5ae3ec089892db6a8d",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/drop_ship/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "8fe03d95c775283643f679e2861c1bf3f5346dd6b8d414a3cdb3c31936a74aa2",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          480,
+          555
+        ],
+        "effective_gain": 1.374,
+        "review_number": 8
+      }
     },
     {
       "id": "builder_base/troops/electrofire_wizard_icon",
@@ -1360,23 +1450,46 @@
       "name_en": "Hog Glider",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/hog_glider/portrait.webp",
+      "source_path": "troops/models/Hog_Glider.png",
       "source_display_name": "portrait",
       "original": "originals/builder_base/troops/hog_glider_portrait.webp",
       "web": "web/builder_base/troops/hog_glider_portrait.webp",
       "variants": {
         "64": "web/builder_base/troops/hog_glider_portrait-64.webp",
         "128": "web/builder_base/troops/hog_glider_portrait-128.webp",
-        "256": "web/builder_base/troops/hog_glider_portrait-256.webp"
+        "256": "web/builder_base/troops/hog_glider_portrait-256.webp",
+        "512": "web/builder_base/troops/hog_glider_portrait-512.webp"
       },
       "dimensions": [
-        487,
-        257
+        598,
+        312
       ],
-      "bytes": 33340,
-      "sha256": "e7e15a695201181e86d51f9ff0804cbec520183ca3a9beccd3ff06af2fab2af2",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_glider/portrait.webp",
-      "full_web": "web/builder_base/troops/hog_glider_portrait-full.webp"
+      "bytes": 86482,
+      "sha256": "7e30bea52b0d3ecea777f3f0802d02f30021b21c4cf20ad6589ce67de8b1cc26",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Hog_Glider.png",
+      "full_web": "web/builder_base/troops/hog_glider_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            487,
+            257
+          ],
+          "bytes": 33340,
+          "sha256": "e7e15a695201181e86d51f9ff0804cbec520183ca3a9beccd3ff06af2fab2af2",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/hog_glider/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "df21f9b59faa364281922f926d27ed38ece735583e94dcff88a64c54160e3ee9",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          598,
+          312
+        ],
+        "effective_gain": 1.243,
+        "review_number": 9
+      }
     },
     {
       "id": "builder_base/troops/night_witch_icon",
@@ -1409,23 +1522,46 @@
       "name_en": "Night Witch",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/night_witch/portrait.webp",
+      "source_path": "troops/models/Night_Witch.png",
       "source_display_name": "portrait",
       "original": "originals/builder_base/troops/night_witch_portrait.webp",
       "web": "web/builder_base/troops/night_witch_portrait.webp",
       "variants": {
         "64": "web/builder_base/troops/night_witch_portrait-64.webp",
         "128": "web/builder_base/troops/night_witch_portrait-128.webp",
-        "256": "web/builder_base/troops/night_witch_portrait-256.webp"
+        "256": "web/builder_base/troops/night_witch_portrait-256.webp",
+        "512": "web/builder_base/troops/night_witch_portrait-512.webp"
       },
       "dimensions": [
-        411,
-        415
+        520,
+        526
       ],
-      "bytes": 46020,
-      "sha256": "2f59c845492d5b9fad50dfacd7862defaeee7287a6113fe6f78be476806f9f48",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/night_witch/portrait.webp",
-      "full_web": "web/builder_base/troops/night_witch_portrait-full.webp"
+      "bytes": 123524,
+      "sha256": "2e7dee5d4ef96cf96e3aeb08ed88d738e7e31aa14b89dd83ee9dd9b0b8491f33",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Night_Witch.png",
+      "full_web": "web/builder_base/troops/night_witch_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            411,
+            415
+          ],
+          "bytes": 46020,
+          "sha256": "2f59c845492d5b9fad50dfacd7862defaeee7287a6113fe6f78be476806f9f48",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/night_witch/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "5a3e0f3cc227115abba460e9d0f2d7452b87b638e9b2ff8829bf00e45b9d6f6a",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          520,
+          526
+        ],
+        "effective_gain": 1.283,
+        "review_number": 10
+      }
     },
     {
       "id": "builder_base/troops/power_pekka_icon",
@@ -1581,22 +1717,46 @@
       "name_en": "Builder Hall 1",
       "kind": "hall",
       "level": 1,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_1.webp",
+      "source_path": "images/builder/builder-hall/normal/level-1.png",
       "source_display_name": "builder hall level 1",
       "original": "originals/builder_halls/builder_hall_1.webp",
       "web": "web/builder_halls/builder_hall_1.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_1-64.webp",
-        "128": "web/builder_halls/builder_hall_1-128.webp"
+        "128": "web/builder_halls/builder_hall_1-128.webp",
+        "256": "web/builder_halls/builder_hall_1-256.webp",
+        "512": "web/builder_halls/builder_hall_1-512.webp"
       },
       "dimensions": [
-        201,
-        168
+        1042,
+        799
       ],
-      "bytes": 16268,
-      "sha256": "ae7dd3ec24c2bb5bccc14009ada97ff3ab9672b96d13ea00dfeb9e9ced94bab1",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_1.webp",
-      "full_web": "web/builder_halls/builder_hall_1-full.webp"
+      "bytes": 187144,
+      "sha256": "5657acde81db4709d9004a16e3d3a36fb24fa9681b7371917530f44878c21272",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-1.png",
+      "full_web": "web/builder_halls/builder_hall_1-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            201,
+            168
+          ],
+          "bytes": 16268,
+          "sha256": "ae7dd3ec24c2bb5bccc14009ada97ff3ab9672b96d13ea00dfeb9e9ced94bab1",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_1.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "5657acde81db4709d9004a16e3d3a36fb24fa9681b7371917530f44878c21272",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1009,
+          786
+        ],
+        "effective_gain": 4.822,
+        "review_number": 13
+      }
     },
     {
       "id": "builder_halls/builder_hall_10",
@@ -1605,22 +1765,45 @@
       "name_en": "Builder Hall 10",
       "kind": "hall",
       "level": 10,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_10.webp",
+      "source_path": "images/builder/builder-hall/normal/level-10.png",
       "source_display_name": "builder hall level 10",
       "original": "originals/builder_halls/builder_hall_10.webp",
       "web": "web/builder_halls/builder_hall_10.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_10-64.webp",
-        "128": "web/builder_halls/builder_hall_10-128.webp"
+        "128": "web/builder_halls/builder_hall_10-128.webp",
+        "256": "web/builder_halls/builder_hall_10-256.webp"
       },
       "dimensions": [
-        245,
-        246
+        320,
+        320
       ],
-      "bytes": 23702,
-      "sha256": "4df29e53465382d38ba9b1ae9e24843489a8f1363cc00d218233db81712c8fa2",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_10.webp",
-      "full_web": "web/builder_halls/builder_hall_10-full.webp"
+      "bytes": 38482,
+      "sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-10.png",
+      "full_web": "web/builder_halls/builder_hall_10-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            245,
+            246
+          ],
+          "bytes": 23702,
+          "sha256": "4df29e53465382d38ba9b1ae9e24843489a8f1363cc00d218233db81712c8fa2",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_10.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          312,
+          317
+        ],
+        "effective_gain": 1.349,
+        "review_number": 14
+      }
     },
     {
       "id": "builder_halls/builder_hall_2",
@@ -1629,22 +1812,46 @@
       "name_en": "Builder Hall 2",
       "kind": "hall",
       "level": 2,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_2.webp",
+      "source_path": "images/builder/builder-hall/normal/level-2.png",
       "source_display_name": "builder hall level 2",
       "original": "originals/builder_halls/builder_hall_2.webp",
       "web": "web/builder_halls/builder_hall_2.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_2-64.webp",
-        "128": "web/builder_halls/builder_hall_2-128.webp"
+        "128": "web/builder_halls/builder_hall_2-128.webp",
+        "256": "web/builder_halls/builder_hall_2-256.webp",
+        "512": "web/builder_halls/builder_hall_2-512.webp"
       },
       "dimensions": [
-        221,
-        233
+        1062,
+        849
       ],
-      "bytes": 20010,
-      "sha256": "f9f921befb2694dddf129c57fbc35dd6ca6ccffff72d4499746bb52ab4e77678",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_2.webp",
-      "full_web": "web/builder_halls/builder_hall_2-full.webp"
+      "bytes": 169952,
+      "sha256": "a31d85f5a7936a81f55b49426ab236b9fa7abb15a005aae990561022f3e200e2",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-2.png",
+      "full_web": "web/builder_halls/builder_hall_2-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            221,
+            233
+          ],
+          "bytes": 20010,
+          "sha256": "f9f921befb2694dddf129c57fbc35dd6ca6ccffff72d4499746bb52ab4e77678",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_2.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "a31d85f5a7936a81f55b49426ab236b9fa7abb15a005aae990561022f3e200e2",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1007,
+          825
+        ],
+        "effective_gain": 3.733,
+        "review_number": 15
+      }
     },
     {
       "id": "builder_halls/builder_hall_3",
@@ -1653,22 +1860,46 @@
       "name_en": "Builder Hall 3",
       "kind": "hall",
       "level": 3,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_3.webp",
+      "source_path": "images/builder/builder-hall/normal/level-3.png",
       "source_display_name": "builder hall level 3",
       "original": "originals/builder_halls/builder_hall_3.webp",
       "web": "web/builder_halls/builder_hall_3.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_3-64.webp",
-        "128": "web/builder_halls/builder_hall_3-128.webp"
+        "128": "web/builder_halls/builder_hall_3-128.webp",
+        "256": "web/builder_halls/builder_hall_3-256.webp",
+        "512": "web/builder_halls/builder_hall_3-512.webp"
       },
       "dimensions": [
-        221,
-        238
+        1063,
+        932
       ],
-      "bytes": 20486,
-      "sha256": "f421099489c489b0169b819de8cf07e98fd68b3d018b0232206c428877e7b988",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_3.webp",
-      "full_web": "web/builder_halls/builder_hall_3-full.webp"
+      "bytes": 180448,
+      "sha256": "52a40aae215008fbb72b5734d96afa031d1067b99a175791eb0c0ea17faf1ca0",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-3.png",
+      "full_web": "web/builder_halls/builder_hall_3-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            221,
+            238
+          ],
+          "bytes": 20486,
+          "sha256": "f421099489c489b0169b819de8cf07e98fd68b3d018b0232206c428877e7b988",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_3.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "52a40aae215008fbb72b5734d96afa031d1067b99a175791eb0c0ea17faf1ca0",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1006,
+          912
+        ],
+        "effective_gain": 3.983,
+        "review_number": 16
+      }
     },
     {
       "id": "builder_halls/builder_hall_4",
@@ -1677,22 +1908,46 @@
       "name_en": "Builder Hall 4",
       "kind": "hall",
       "level": 4,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_4.webp",
+      "source_path": "images/builder/builder-hall/normal/level-4.png",
       "source_display_name": "builder hall level 4",
       "original": "originals/builder_halls/builder_hall_4.webp",
       "web": "web/builder_halls/builder_hall_4.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_4-64.webp",
-        "128": "web/builder_halls/builder_hall_4-128.webp"
+        "128": "web/builder_halls/builder_hall_4-128.webp",
+        "256": "web/builder_halls/builder_hall_4-256.webp",
+        "512": "web/builder_halls/builder_hall_4-512.webp"
       },
       "dimensions": [
-        221,
-        242
+        1063,
+        957
       ],
-      "bytes": 20428,
-      "sha256": "8eaf539e580c0c7c00a67583a058c2d0117de46c8994bd121d8a35473f67ca81",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_4.webp",
-      "full_web": "web/builder_halls/builder_hall_4-full.webp"
+      "bytes": 180046,
+      "sha256": "60d3c1bf49844926cb65a252e9f4deee4a8c7d0f67fbb04f2c737cf86f5b9c0b",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-4.png",
+      "full_web": "web/builder_halls/builder_hall_4-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            221,
+            242
+          ],
+          "bytes": 20428,
+          "sha256": "8eaf539e580c0c7c00a67583a058c2d0117de46c8994bd121d8a35473f67ca81",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_4.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "60d3c1bf49844926cb65a252e9f4deee4a8c7d0f67fbb04f2c737cf86f5b9c0b",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1003,
+          937
+        ],
+        "effective_gain": 4.039,
+        "review_number": 17
+      }
     },
     {
       "id": "builder_halls/builder_hall_5",
@@ -1701,22 +1956,46 @@
       "name_en": "Builder Hall 5",
       "kind": "hall",
       "level": 5,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_5.webp",
+      "source_path": "images/builder/builder-hall/normal/level-5.png",
       "source_display_name": "builder hall level 5",
       "original": "originals/builder_halls/builder_hall_5.webp",
       "web": "web/builder_halls/builder_hall_5.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_5-64.webp",
-        "128": "web/builder_halls/builder_hall_5-128.webp"
+        "128": "web/builder_halls/builder_hall_5-128.webp",
+        "256": "web/builder_halls/builder_hall_5-256.webp",
+        "512": "web/builder_halls/builder_hall_5-512.webp"
       },
       "dimensions": [
-        219,
-        237
+        1054,
+        936
       ],
-      "bytes": 20224,
-      "sha256": "e2b0bf1c807bb8427377d097ef05bf565dbdc61c646fb02d125a2c2ad6feeaeb",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_5.webp",
-      "full_web": "web/builder_halls/builder_hall_5-full.webp"
+      "bytes": 186098,
+      "sha256": "9368ce6d6dade27c9d27581401ba5b0c849512cde766cb0e80abe71a0a9f5cdf",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-5.png",
+      "full_web": "web/builder_halls/builder_hall_5-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            219,
+            237
+          ],
+          "bytes": 20224,
+          "sha256": "e2b0bf1c807bb8427377d097ef05bf565dbdc61c646fb02d125a2c2ad6feeaeb",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_5.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "9368ce6d6dade27c9d27581401ba5b0c849512cde766cb0e80abe71a0a9f5cdf",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          999,
+          917
+        ],
+        "effective_gain": 4.04,
+        "review_number": 18
+      }
     },
     {
       "id": "builder_halls/builder_hall_6",
@@ -1725,22 +2004,46 @@
       "name_en": "Builder Hall 6",
       "kind": "hall",
       "level": 6,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_6.webp",
+      "source_path": "images/builder/builder-hall/normal/level-6.png",
       "source_display_name": "builder hall level 6",
       "original": "originals/builder_halls/builder_hall_6.webp",
       "web": "web/builder_halls/builder_hall_6.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_6-64.webp",
-        "128": "web/builder_halls/builder_hall_6-128.webp"
+        "128": "web/builder_halls/builder_hall_6-128.webp",
+        "256": "web/builder_halls/builder_hall_6-256.webp",
+        "512": "web/builder_halls/builder_hall_6-512.webp"
       },
       "dimensions": [
-        220,
-        238
+        1063,
+        936
       ],
-      "bytes": 19890,
-      "sha256": "ec2a4fa5b0e5525b94fb60a1c9d422cad7449033a39908498b4c52fdde873897",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_6.webp",
-      "full_web": "web/builder_halls/builder_hall_6-full.webp"
+      "bytes": 182230,
+      "sha256": "c88e6a98d1d1ac9f815518743c9880ff855d3ba1de87baa6d8b58de48891a0ff",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-6.png",
+      "full_web": "web/builder_halls/builder_hall_6-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            220,
+            238
+          ],
+          "bytes": 19890,
+          "sha256": "ec2a4fa5b0e5525b94fb60a1c9d422cad7449033a39908498b4c52fdde873897",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_6.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "c88e6a98d1d1ac9f815518743c9880ff855d3ba1de87baa6d8b58de48891a0ff",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1013,
+          915
+        ],
+        "effective_gain": 4.031,
+        "review_number": 19
+      }
     },
     {
       "id": "builder_halls/builder_hall_7",
@@ -1749,22 +2052,46 @@
       "name_en": "Builder Hall 7",
       "kind": "hall",
       "level": 7,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_7.webp",
+      "source_path": "images/builder/builder-hall/normal/level-7.png",
       "source_display_name": "builder hall level 7",
       "original": "originals/builder_halls/builder_hall_7.webp",
       "web": "web/builder_halls/builder_hall_7.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_7-64.webp",
-        "128": "web/builder_halls/builder_hall_7-128.webp"
+        "128": "web/builder_halls/builder_hall_7-128.webp",
+        "256": "web/builder_halls/builder_hall_7-256.webp",
+        "512": "web/builder_halls/builder_hall_7-512.webp"
       },
       "dimensions": [
-        221,
-        251
+        1062,
+        936
       ],
-      "bytes": 21826,
-      "sha256": "7615bcd01928c099d8f45b5f79993aa46feea712c33f2dad1de56b9596b1f1cf",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_7.webp",
-      "full_web": "web/builder_halls/builder_hall_7-full.webp"
+      "bytes": 173024,
+      "sha256": "4c1871c5c8814307fcb4436dfef8600a929f8be159422a2018d0bf899377d3a6",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-7.png",
+      "full_web": "web/builder_halls/builder_hall_7-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            221,
+            251
+          ],
+          "bytes": 21826,
+          "sha256": "7615bcd01928c099d8f45b5f79993aa46feea712c33f2dad1de56b9596b1f1cf",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_7.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "4c1871c5c8814307fcb4436dfef8600a929f8be159422a2018d0bf899377d3a6",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1015,
+          936
+        ],
+        "effective_gain": 3.868,
+        "review_number": 20
+      }
     },
     {
       "id": "builder_halls/builder_hall_8",
@@ -1773,23 +2100,46 @@
       "name_en": "Builder Hall 8",
       "kind": "hall",
       "level": 8,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_8.webp",
+      "source_path": "images/builder/builder-hall/normal/level-8.png",
       "source_display_name": "builder hall level 8",
       "original": "originals/builder_halls/builder_hall_8.webp",
       "web": "web/builder_halls/builder_hall_8.webp",
       "variants": {
         "64": "web/builder_halls/builder_hall_8-64.webp",
         "128": "web/builder_halls/builder_hall_8-128.webp",
-        "256": "web/builder_halls/builder_hall_8-256.webp"
+        "256": "web/builder_halls/builder_hall_8-256.webp",
+        "512": "web/builder_halls/builder_hall_8-512.webp"
       },
       "dimensions": [
-        210,
-        280
+        1062,
+        1064
       ],
-      "bytes": 22440,
-      "sha256": "440c4a5180d2f80fc9978c6f63817114a1c8940bceb0b7b19835cefa31b447f7",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_8.webp",
-      "full_web": "web/builder_halls/builder_hall_8-full.webp"
+      "bytes": 167942,
+      "sha256": "7fb9f1782294629be8a8fecd23fab99176430fb3618b3872973a58f6073f56e4",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-8.png",
+      "full_web": "web/builder_halls/builder_hall_8-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            210,
+            280
+          ],
+          "bytes": 22440,
+          "sha256": "440c4a5180d2f80fc9978c6f63817114a1c8940bceb0b7b19835cefa31b447f7",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_8.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "7fb9f1782294629be8a8fecd23fab99176430fb3618b3872973a58f6073f56e4",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          1013,
+          1064
+        ],
+        "effective_gain": 3.955,
+        "review_number": 21
+      }
     },
     {
       "id": "builder_halls/builder_hall_9",
@@ -1798,7 +2148,7 @@
       "name_en": "Builder Hall 9",
       "kind": "hall",
       "level": 9,
-      "source_path": "assets/buildings/builder-base/builder_hall/level_9.webp",
+      "source_path": "images/builder/builder-hall/normal/level-9.png",
       "source_display_name": "builder hall level 9",
       "original": "originals/builder_halls/builder_hall_9.webp",
       "web": "web/builder_halls/builder_hall_9.webp",
@@ -1808,13 +2158,35 @@
         "256": "web/builder_halls/builder_hall_9-256.webp"
       },
       "dimensions": [
-        210,
-        280
+        320,
+        320
       ],
-      "bytes": 23040,
-      "sha256": "8e4470df02d3252715ed90eb1da0682f7199fbc6f83f3020832595f8a2fb70ff",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_9.webp",
-      "full_web": "web/builder_halls/builder_hall_9-full.webp"
+      "bytes": 35472,
+      "sha256": "523c43bf99644b53b73c69e95d92f840d148091c5fa37c41a7be94502c0d2f57",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/builder/builder-hall/normal/level-9.png",
+      "full_web": "web/builder_halls/builder_hall_9-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            210,
+            280
+          ],
+          "bytes": 23040,
+          "sha256": "8e4470df02d3252715ed90eb1da0682f7199fbc6f83f3020832595f8a2fb70ff",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/builder-base/builder_hall/level_9.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "523c43bf99644b53b73c69e95d92f840d148091c5fa37c41a7be94502c0d2f57",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          294,
+          310
+        ],
+        "effective_gain": 1.152,
+        "review_number": 22
+      }
     },
     {
       "id": "capital_halls/capital_hall_1",
@@ -2031,21 +2403,45 @@
       "name_en": "Capital Hall 8",
       "kind": "hall",
       "level": 8,
-      "source_path": "assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_8.png",
+      "source_path": "images/clan-capital/halls/capital-hall/normal/level-8.png",
       "source_display_name": "Building CC Capital Hall level 8",
       "original": "originals/capital_halls/capital_hall_8.png",
       "web": "web/capital_halls/capital_hall_8.webp",
       "variants": {
-        "64": "web/capital_halls/capital_hall_8-64.webp"
+        "64": "web/capital_halls/capital_hall_8-64.webp",
+        "128": "web/capital_halls/capital_hall_8-128.webp",
+        "256": "web/capital_halls/capital_hall_8-256.webp"
       },
       "dimensions": [
-        120,
-        117
+        465,
+        455
       ],
-      "bytes": 6656,
-      "sha256": "9f64089ccc9afabc842067ba88cbe4dd3c5c16dbb647b3c007935f9170aacfb1",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_8.png",
-      "full_web": "web/capital_halls/capital_hall_8-full.webp"
+      "bytes": 267095,
+      "sha256": "4fa876ca808288ba045a8732876d0da163ccb4fadc97322fa604ca30b49322f6",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/clan-capital/halls/capital-hall/normal/level-8.png",
+      "full_web": "web/capital_halls/capital_hall_8-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            120,
+            117
+          ],
+          "bytes": 6656,
+          "sha256": "9f64089ccc9afabc842067ba88cbe4dd3c5c16dbb647b3c007935f9170aacfb1",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/capital-hall-pics/Building_CC_Capital_Hall_level_8.png",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "4b93afac697d8b4d20defb55bacc883dbab1155a97653ed2b2bf6aa3ec42ae56",
+        "source_format": "WEBP",
+        "stored_format": "PNG",
+        "source_content_dimensions": [
+          461,
+          428
+        ],
+        "effective_gain": 3.788,
+        "review_number": 23
+      }
     },
     {
       "id": "capital_halls/capital_hall_9",
@@ -2484,22 +2880,45 @@
       "name_en": "Inferno Dragon",
       "kind": "troop_icon",
       "level": null,
-      "source_path": "assets/capital-base/troop-pics/Icon_CC_Troop_Inferno_Dragon.png",
+      "source_path": "images/clan-capital/troops/inferno-dragon/icon.png",
       "source_display_name": "Icon CC Troop Inferno Dragon",
       "original": "originals/clan_capital/troops/inferno_dragon_icon.png",
       "web": "web/clan_capital/troops/inferno_dragon_icon.webp",
       "variants": {
         "64": "web/clan_capital/troops/inferno_dragon_icon-64.webp",
-        "128": "web/clan_capital/troops/inferno_dragon_icon-128.webp"
+        "128": "web/clan_capital/troops/inferno_dragon_icon-128.webp",
+        "256": "web/clan_capital/troops/inferno_dragon_icon-256.webp"
       },
       "dimensions": [
-        250,
-        250
+        299,
+        299
       ],
-      "bytes": 21094,
-      "sha256": "c7c4dfd0dfc2bb5d46efb241759b514585644c71ea1c8932c5314a25add45cd3",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/troop-pics/Icon_CC_Troop_Inferno_Dragon.png",
-      "full_web": "web/clan_capital/troops/inferno_dragon_icon-full.webp"
+      "bytes": 151567,
+      "sha256": "3bd01c2dc9d9a9f39925ce88caeb9e62b887ff3c4de7a22cfba122b78ab91e23",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/clan-capital/troops/inferno-dragon/icon.png",
+      "full_web": "web/clan_capital/troops/inferno_dragon_icon-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            250,
+            250
+          ],
+          "bytes": 21094,
+          "sha256": "c7c4dfd0dfc2bb5d46efb241759b514585644c71ea1c8932c5314a25add45cd3",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/troop-pics/Icon_CC_Troop_Inferno_Dragon.png",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "a6df0e10ac6a644571e6db59ee57fc487c78c5ede95e380d08446947963071d6",
+        "source_format": "WEBP",
+        "stored_format": "PNG",
+        "source_content_dimensions": [
+          299,
+          299
+        ],
+        "effective_gain": 1.196,
+        "review_number": 24
+      }
     },
     {
       "id": "clan_capital/troops/mega_sparky_icon",
@@ -3321,22 +3740,45 @@
       "name_en": "Dark Crown",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/dark_crown.webp",
+      "source_path": "images/home/hero-equipment/dark-crown/icon.png",
       "source_display_name": "dark crown",
       "original": "originals/equipment/dark_crown.webp",
       "web": "web/equipment/dark_crown.webp",
       "variants": {
         "64": "web/equipment/dark_crown-64.webp",
-        "128": "web/equipment/dark_crown-128.webp"
+        "128": "web/equipment/dark_crown-128.webp",
+        "256": "web/equipment/dark_crown-256.webp"
       },
       "dimensions": [
-        153,
-        135
+        295,
+        262
       ],
-      "bytes": 8914,
-      "sha256": "4fe0cf510efca1e4fb4601a7e5c387422bfb20fefc1c1d70f5a5847610fcdf69",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/dark_crown.webp",
-      "full_web": "web/equipment/dark_crown-full.webp"
+      "bytes": 21320,
+      "sha256": "2d0afef305830de7a5d80c9b8ee95757887936e96beb169f6f90b2d5aa11c863",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/dark-crown/icon.png",
+      "full_web": "web/equipment/dark_crown-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            153,
+            135
+          ],
+          "bytes": 8914,
+          "sha256": "4fe0cf510efca1e4fb4601a7e5c387422bfb20fefc1c1d70f5a5847610fcdf69",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/dark_crown.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "2d0afef305830de7a5d80c9b8ee95757887936e96beb169f6f90b2d5aa11c863",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          287,
+          262
+        ],
+        "effective_gain": 1.952,
+        "review_number": 28
+      }
     },
     {
       "id": "equipment/dark_orb",
@@ -3393,22 +3835,45 @@
       "name_en": "Electro Boots",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/electro_boots.webp",
+      "source_path": "images/home/hero-equipment/electro-boots/icon.png",
       "source_display_name": "electro boots",
       "original": "originals/equipment/electro_boots.webp",
       "web": "web/equipment/electro_boots.webp",
       "variants": {
         "64": "web/equipment/electro_boots-64.webp",
-        "128": "web/equipment/electro_boots-128.webp"
+        "128": "web/equipment/electro_boots-128.webp",
+        "256": "web/equipment/electro_boots-256.webp"
       },
       "dimensions": [
-        162,
-        161
+        332,
+        332
       ],
-      "bytes": 10926,
-      "sha256": "55e0d4320654a8d04f7c9a2b558571492eb87264d4614ec55ff916265eb2bb9a",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/electro_boots.webp",
-      "full_web": "web/equipment/electro_boots-full.webp"
+      "bytes": 28948,
+      "sha256": "004eab83b4cf6950e5223c192efb41f577bf845fe40e7e9bc98c9ade87ecb34d",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/electro-boots/icon.png",
+      "full_web": "web/equipment/electro_boots-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            162,
+            161
+          ],
+          "bytes": 10926,
+          "sha256": "55e0d4320654a8d04f7c9a2b558571492eb87264d4614ec55ff916265eb2bb9a",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/electro_boots.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "004eab83b4cf6950e5223c192efb41f577bf845fe40e7e9bc98c9ade87ecb34d",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          332,
+          332
+        ],
+        "effective_gain": 2.128,
+        "review_number": 31
+      }
     },
     {
       "id": "equipment/electro_fangs",
@@ -3537,22 +4002,45 @@
       "name_en": "Frost Flake",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/frost_flake.webp",
+      "source_path": "images/home/hero-equipment/frost-flake/icon.png",
       "source_display_name": "frost flake",
       "original": "originals/equipment/frost_flake.webp",
       "web": "web/equipment/frost_flake.webp",
       "variants": {
         "64": "web/equipment/frost_flake-64.webp",
-        "128": "web/equipment/frost_flake-128.webp"
+        "128": "web/equipment/frost_flake-128.webp",
+        "256": "web/equipment/frost_flake-256.webp"
       },
       "dimensions": [
-        154,
-        147
+        307,
+        295
       ],
-      "bytes": 10024,
-      "sha256": "ac2f020481a30751d5f06b2be23b6131cfc6e27f9e041cfaf99b24f0b42b6fd5",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/frost_flake.webp",
-      "full_web": "web/equipment/frost_flake-full.webp"
+      "bytes": 26348,
+      "sha256": "1ba6ff611e4986fe256033f40b70ffe0e54434c3ae7273e9a8357ee2fb8a61f7",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/frost-flake/icon.png",
+      "full_web": "web/equipment/frost_flake-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            154,
+            147
+          ],
+          "bytes": 10024,
+          "sha256": "ac2f020481a30751d5f06b2be23b6131cfc6e27f9e041cfaf99b24f0b42b6fd5",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/frost_flake.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "1ba6ff611e4986fe256033f40b70ffe0e54434c3ae7273e9a8357ee2fb8a61f7",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          296,
+          284
+        ],
+        "effective_gain": 2.0,
+        "review_number": 37
+      }
     },
     {
       "id": "equipment/frozen_arrow",
@@ -3561,7 +4049,7 @@
       "name_en": "Frozen Arrow",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/frozen_arrow.webp",
+      "source_path": "images/home/hero-equipment/frozen-arrow/icon.png",
       "source_display_name": "frozen arrow",
       "original": "originals/equipment/frozen_arrow.webp",
       "web": "web/equipment/frozen_arrow.webp",
@@ -3570,13 +4058,35 @@
         "128": "web/equipment/frozen_arrow-128.webp"
       },
       "dimensions": [
-        152,
-        158
+        200,
+        207
       ],
-      "bytes": 9130,
-      "sha256": "7fb272400158bac90010e5c07adf254a86cb3b0a00bfdc31f9bc5b3043504553",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/frozen_arrow.webp",
-      "full_web": "web/equipment/frozen_arrow-full.webp"
+      "bytes": 11532,
+      "sha256": "b65d433ed45d9f48b95cfbeb046fef12182c6f9005a49d561e6c70abd1b45ed2",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/frozen-arrow/icon.png",
+      "full_web": "web/equipment/frozen_arrow-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            152,
+            158
+          ],
+          "bytes": 9130,
+          "sha256": "7fb272400158bac90010e5c07adf254a86cb3b0a00bfdc31f9bc5b3043504553",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/frozen_arrow.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "b65d433ed45d9f48b95cfbeb046fef12182c6f9005a49d561e6c70abd1b45ed2",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          198,
+          204
+        ],
+        "effective_gain": 1.342,
+        "review_number": 38
+      }
     },
     {
       "id": "equipment/giant_arrow",
@@ -3729,22 +4239,45 @@
       "name_en": "Heroic Torch",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/heroic_torch.webp",
+      "source_path": "images/home/hero-equipment/heroic-torch/icon.png",
       "source_display_name": "heroic torch",
       "original": "originals/equipment/heroic_torch.webp",
       "web": "web/equipment/heroic_torch.webp",
       "variants": {
         "64": "web/equipment/heroic_torch-64.webp",
-        "128": "web/equipment/heroic_torch-128.webp"
+        "128": "web/equipment/heroic_torch-128.webp",
+        "256": "web/equipment/heroic_torch-256.webp"
       },
       "dimensions": [
-        143,
-        160
+        276,
+        311
       ],
-      "bytes": 8664,
-      "sha256": "f6c1ab85531e6bdfd6e6517320301cf48f4867f8a21b6b7bf3f4d471e31f3193",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/heroic_torch.webp",
-      "full_web": "web/equipment/heroic_torch-full.webp"
+      "bytes": 17454,
+      "sha256": "8d6c34365c67eb4e716520bc7b701ae244ffe95a065ff88542be0e84b6d183bd",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/heroic-torch/icon.png",
+      "full_web": "web/equipment/heroic_torch-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            143,
+            160
+          ],
+          "bytes": 8664,
+          "sha256": "f6c1ab85531e6bdfd6e6517320301cf48f4867f8a21b6b7bf3f4d471e31f3193",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/heroic_torch.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "8d6c34365c67eb4e716520bc7b701ae244ffe95a065ff88542be0e84b6d183bd",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          276,
+          310
+        ],
+        "effective_gain": 2.0,
+        "review_number": 45
+      }
     },
     {
       "id": "equipment/hog_rider_puppet",
@@ -3801,22 +4334,45 @@
       "name_en": "Lavaloon Puppet",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/lavaloon_puppet.webp",
+      "source_path": "images/home/hero-equipment/lavaloon-puppet/icon.png",
       "source_display_name": "lavaloon puppet",
       "original": "originals/equipment/lavaloon_puppet.webp",
       "web": "web/equipment/lavaloon_puppet.webp",
       "variants": {
         "64": "web/equipment/lavaloon_puppet-64.webp",
-        "128": "web/equipment/lavaloon_puppet-128.webp"
+        "128": "web/equipment/lavaloon_puppet-128.webp",
+        "256": "web/equipment/lavaloon_puppet-256.webp"
       },
       "dimensions": [
-        141,
-        169
+        332,
+        332
       ],
-      "bytes": 11452,
-      "sha256": "1f863b8b6a95ea091d0d0217b3969a23fdd66e32220ab97adc2447053f463075",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/lavaloon_puppet.webp",
-      "full_web": "web/equipment/lavaloon_puppet-full.webp"
+      "bytes": 35050,
+      "sha256": "6fe5df015e45d70aba53b0d0ef246feda1d47a52ce1b8c9d78faae4bb4c99bfd",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/lavaloon-puppet/icon.png",
+      "full_web": "web/equipment/lavaloon_puppet-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            141,
+            169
+          ],
+          "bytes": 11452,
+          "sha256": "1f863b8b6a95ea091d0d0217b3969a23fdd66e32220ab97adc2447053f463075",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/lavaloon_puppet.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "6fe5df015e45d70aba53b0d0ef246feda1d47a52ce1b8c9d78faae4bb4c99bfd",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          270,
+          327
+        ],
+        "effective_gain": 1.994,
+        "review_number": 48
+      }
     },
     {
       "id": "equipment/life_gem",
@@ -3922,7 +4478,7 @@
       "name_en": "Monolith Arrow",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/monolith_arrow.webp",
+      "source_path": "images/home/hero-equipment/monolith-arrow/icon.png",
       "source_display_name": "monolith arrow",
       "original": "originals/equipment/monolith_arrow.webp",
       "web": "web/equipment/monolith_arrow.webp",
@@ -3931,13 +4487,35 @@
         "128": "web/equipment/monolith_arrow-128.webp"
       },
       "dimensions": [
-        151,
-        153
+        200,
+        204
       ],
-      "bytes": 8800,
-      "sha256": "58279d7c8839c89528083cb4348f219eaf37c20e5cc9e710ce4c89d045a19fb6",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/monolith_arrow.webp",
-      "full_web": "web/equipment/monolith_arrow-full.webp"
+      "bytes": 11916,
+      "sha256": "82af7f7995f8cf9430d28549e8b3bf0e00d8754af244d1ab2c001d41c1173a12",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/monolith-arrow/icon.png",
+      "full_web": "web/equipment/monolith_arrow-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            151,
+            153
+          ],
+          "bytes": 8800,
+          "sha256": "58279d7c8839c89528083cb4348f219eaf37c20e5cc9e710ce4c89d045a19fb6",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/monolith_arrow.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "82af7f7995f8cf9430d28549e8b3bf0e00d8754af244d1ab2c001d41c1173a12",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          200,
+          204
+        ],
+        "effective_gain": 1.369,
+        "review_number": 53
+      }
     },
     {
       "id": "equipment/noble_iron",
@@ -3970,22 +4548,45 @@
       "name_en": "Portal Pendant",
       "kind": "image",
       "level": null,
-      "source_path": "assets/equipment/portal_pendant.webp",
+      "source_path": "images/home/hero-equipment/portal-pendant/icon.png",
       "source_display_name": "portal pendant",
       "original": "originals/equipment/portal_pendant.webp",
       "web": "web/equipment/portal_pendant.webp",
       "variants": {
         "64": "web/equipment/portal_pendant-64.webp",
-        "128": "web/equipment/portal_pendant-128.webp"
+        "128": "web/equipment/portal_pendant-128.webp",
+        "256": "web/equipment/portal_pendant-256.webp"
       },
       "dimensions": [
-        156,
-        148
+        301,
+        286
       ],
-      "bytes": 6350,
-      "sha256": "3b25900842e6dac1ac7f0c34cf601a47cced20e7dabb49a23db47e60625922de",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/portal_pendant.webp",
-      "full_web": "web/equipment/portal_pendant-full.webp"
+      "bytes": 58394,
+      "sha256": "a7fc580c0dd49d981c9b1832927e748a24d74a461375656e621938f61a3e5e31",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/hero-equipment/portal-pendant/icon.png",
+      "full_web": "web/equipment/portal_pendant-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            156,
+            148
+          ],
+          "bytes": 6350,
+          "sha256": "3b25900842e6dac1ac7f0c34cf601a47cced20e7dabb49a23db47e60625922de",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/equipment/portal_pendant.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "0a15661e5dc149437071044e2a8cc76171099d81011a8438732c92faea3e19ce",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          301,
+          286
+        ],
+        "effective_gain": 2.007,
+        "review_number": 55
+      }
     },
     {
       "id": "equipment/rage_gem",
@@ -9122,23 +9723,46 @@
       "name_en": "Sneezy",
       "kind": "icon",
       "level": null,
-      "source_path": "assets/pets/sneezy/icon.webp",
+      "source_path": "images/home/pets/sneezy/icon.png",
       "source_display_name": "sneezy",
       "original": "originals/pets/sneezy_icon.webp",
       "web": "web/pets/sneezy_icon.webp",
       "variants": {
         "64": "web/pets/sneezy_icon-64.webp",
         "128": "web/pets/sneezy_icon-128.webp",
-        "256": "web/pets/sneezy_icon-256.webp"
+        "256": "web/pets/sneezy_icon-256.webp",
+        "512": "web/pets/sneezy_icon-512.webp"
       },
       "dimensions": [
-        306,
-        306
+        784,
+        790
       ],
-      "bytes": 21822,
-      "sha256": "5752e5ed2e6ab4026f6551e6b763638e9d9ca5e5b07f3546912606d6ae5344b5",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/pets/sneezy/icon.webp",
-      "full_web": "web/pets/sneezy_icon-full.webp"
+      "bytes": 76028,
+      "sha256": "6a4afc97b77fc01d67abb68570470e4240d5705abda049243952c4a3e146a3d1",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/pets/sneezy/icon.png",
+      "full_web": "web/pets/sneezy_icon-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            306,
+            306
+          ],
+          "bytes": 21822,
+          "sha256": "5752e5ed2e6ab4026f6551e6b763638e9d9ca5e5b07f3546912606d6ae5344b5",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/pets/sneezy/icon.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "6a4afc97b77fc01d67abb68570470e4240d5705abda049243952c4a3e146a3d1",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          784,
+          790
+        ],
+        "effective_gain": 2.613,
+        "review_number": 72
+      }
     },
     {
       "id": "pets/sneezy_portrait",
@@ -9709,19 +10333,43 @@
       "name_en": "Builder Elixir",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/builder_elixir.webp",
+      "source_path": "images/other/elixir-b.png",
       "source_display_name": "builder elixir",
       "original": "originals/resources/builder_elixir.webp",
       "web": "web/resources/builder_elixir.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/builder_elixir-64.webp"
+      },
       "dimensions": [
-        46,
-        55
+        81,
+        99
       ],
-      "bytes": 1542,
-      "sha256": "76993b5b5e9b4aadc889ebff528711acfbb4b903edeb6f28aa52cb2bf83f546a",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/builder_elixir.webp",
-      "full_web": "web/resources/builder_elixir-full.webp"
+      "bytes": 2742,
+      "sha256": "1c8f162bbc2f8101a25c0d02e0915ff8041e9b3b1467c21c97f2febb16b4a164",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/elixir-b.png",
+      "full_web": "web/resources/builder_elixir-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            46,
+            55
+          ],
+          "bytes": 1542,
+          "sha256": "76993b5b5e9b4aadc889ebff528711acfbb4b903edeb6f28aa52cb2bf83f546a",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/builder_elixir.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "1c8f162bbc2f8101a25c0d02e0915ff8041e9b3b1467c21c97f2febb16b4a164",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          81,
+          99
+        ],
+        "effective_gain": 1.976,
+        "review_number": 73
+      }
     },
     {
       "id": "resources/builder_gold",
@@ -9730,19 +10378,43 @@
       "name_en": "Builder Gold",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/builder_gold.webp",
+      "source_path": "images/other/gold-b.png",
       "source_display_name": "builder gold",
       "original": "originals/resources/builder_gold.webp",
       "web": "web/resources/builder_gold.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/builder_gold-64.webp"
+      },
       "dimensions": [
-        49,
-        51
+        87,
+        94
       ],
-      "bytes": 1354,
-      "sha256": "4fcb95bc9008486686c6ebf26998c179fc89c995362c4886b5b6c040feb0a216",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/builder_gold.webp",
-      "full_web": "web/resources/builder_gold-full.webp"
+      "bytes": 2290,
+      "sha256": "0367f5a3bce43af179587203a03efdb43b82f18dc1861b7a428eb7d83fe93a74",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/gold-b.png",
+      "full_web": "web/resources/builder_gold-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            49,
+            51
+          ],
+          "bytes": 1354,
+          "sha256": "4fcb95bc9008486686c6ebf26998c179fc89c995362c4886b5b6c040feb0a216",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/builder_gold.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "0367f5a3bce43af179587203a03efdb43b82f18dc1861b7a428eb7d83fe93a74",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          87,
+          94
+        ],
+        "effective_gain": 1.977,
+        "review_number": 74
+      }
     },
     {
       "id": "resources/capital_gold",
@@ -9751,21 +10423,44 @@
       "name_en": "Capital Gold",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/capital_gold.webp",
+      "source_path": "images/other/gold-c.png",
       "source_display_name": "capital gold",
       "original": "originals/resources/capital_gold.webp",
       "web": "web/resources/capital_gold.webp",
       "variants": {
-        "64": "web/resources/capital_gold-64.webp"
+        "64": "web/resources/capital_gold-64.webp",
+        "128": "web/resources/capital_gold-128.webp"
       },
       "dimensions": [
-        89,
-        81
+        132,
+        119
       ],
-      "bytes": 3186,
-      "sha256": "4b9b9366fc4cfb34cc6eafe3ef4eb760e2c0c3592d91a87a7fb23a40f0206282",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/capital_gold.webp",
-      "full_web": "web/resources/capital_gold-full.webp"
+      "bytes": 18228,
+      "sha256": "e6ff75a7ec951490e26dc3811aaed9700c8811f096c1c1704280beebd2a2e38f",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/gold-c.png",
+      "full_web": "web/resources/capital_gold-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            89,
+            81
+          ],
+          "bytes": 3186,
+          "sha256": "4b9b9366fc4cfb34cc6eafe3ef4eb760e2c0c3592d91a87a7fb23a40f0206282",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/capital_gold.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "e6ff75a7ec951490e26dc3811aaed9700c8811f096c1c1704280beebd2a2e38f",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          132,
+          119
+        ],
+        "effective_gain": 1.566,
+        "review_number": 75
+      }
     },
     {
       "id": "resources/dark_elixir",
@@ -9774,19 +10469,43 @@
       "name_en": "Dark Elixir",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/dark_elixir.webp",
+      "source_path": "assets/bot/icons/dark_elixir.png",
       "source_display_name": "dark elixir",
       "original": "originals/resources/dark_elixir.webp",
       "web": "web/resources/dark_elixir.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/dark_elixir-64.webp"
+      },
       "dimensions": [
-        48,
-        55
+        99,
+        99
       ],
-      "bytes": 968,
-      "sha256": "62bd1895f2db87146acafc61963eef2dee7b58c0233b485bef9dfce7a821cae5",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/dark_elixir.webp",
-      "full_web": "web/resources/dark_elixir-full.webp"
+      "bytes": 1954,
+      "sha256": "0776868068823b18775a1ad0f6bd4675d0d1e3f023c9e1407e67dddcf84edae1",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/dark_elixir.png",
+      "full_web": "web/resources/dark_elixir-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            48,
+            55
+          ],
+          "bytes": 968,
+          "sha256": "62bd1895f2db87146acafc61963eef2dee7b58c0233b485bef9dfce7a821cae5",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/dark_elixir.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "8520b2ec8f698cbf1df59df03e133ec097e9f06c5746e72dfcd0923c833e93a5",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          85,
+          99
+        ],
+        "effective_gain": 1.98,
+        "review_number": 77
+      }
     },
     {
       "id": "resources/elixir",
@@ -9795,19 +10514,43 @@
       "name_en": "Elixir",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/elixir.webp",
+      "source_path": "assets/bot/icons/elixir.png",
       "source_display_name": "elixir",
       "original": "originals/resources/elixir.webp",
       "web": "web/resources/elixir.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/elixir-64.webp"
+      },
       "dimensions": [
-        48,
-        55
+        99,
+        99
       ],
-      "bytes": 1570,
-      "sha256": "c3f6db8a767db3db7d89cefaf50ab940407a2ecbc8172887d9938e8efe220508",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/elixir.webp",
-      "full_web": "web/resources/elixir-full.webp"
+      "bytes": 2420,
+      "sha256": "5b254deb697bd2ab38e3ba2b9e73af4cc634b9a395998baff67583e365e59b2a",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/elixir.png",
+      "full_web": "web/resources/elixir-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            48,
+            55
+          ],
+          "bytes": 1570,
+          "sha256": "c3f6db8a767db3db7d89cefaf50ab940407a2ecbc8172887d9938e8efe220508",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/elixir.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "6a08d2fa60546c2a16db3d5682814debec1b6e71f76f8a9028fc324ac39c0f5e",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          85,
+          99
+        ],
+        "effective_gain": 2.02,
+        "review_number": 79
+      }
     },
     {
       "id": "resources/gems",
@@ -9816,19 +10559,44 @@
       "name_en": "Gems",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/gems.webp",
+      "source_path": "images/other/gem.png",
       "source_display_name": "gems",
       "original": "originals/resources/gems.webp",
       "web": "web/resources/gems.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/gems-64.webp",
+        "128": "web/resources/gems-128.webp"
+      },
       "dimensions": [
-        32,
-        40
+        122,
+        136
       ],
-      "bytes": 1316,
-      "sha256": "654e9183eacba5f2f9c640bc044e1e4ee3f00d0ff97d540447908055146d01d1",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/gems.webp",
-      "full_web": "web/resources/gems-full.webp"
+      "bytes": 6118,
+      "sha256": "468da3a2a9dc042a4b144edf7de827312c7f23a8d74a8b326f53ba7a37033221",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/other/gem.png",
+      "full_web": "web/resources/gems-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            32,
+            40
+          ],
+          "bytes": 1316,
+          "sha256": "654e9183eacba5f2f9c640bc044e1e4ee3f00d0ff97d540447908055146d01d1",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/gems.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "468da3a2a9dc042a4b144edf7de827312c7f23a8d74a8b326f53ba7a37033221",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          122,
+          136
+        ],
+        "effective_gain": 3.886,
+        "review_number": 81
+      }
     },
     {
       "id": "resources/glowy_ore",
@@ -9861,19 +10629,43 @@
       "name_en": "Gold",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/gold.webp",
+      "source_path": "assets/bot/icons/gold.png",
       "source_display_name": "gold",
       "original": "originals/resources/gold.webp",
       "web": "web/resources/gold.webp",
-      "variants": {},
+      "variants": {
+        "64": "web/resources/gold-64.webp"
+      },
       "dimensions": [
-        51,
-        55
+        99,
+        99
       ],
-      "bytes": 1972,
-      "sha256": "971a25bd34381097db4451949347d567276d9648ba2cfa76181306ae76f94dc7",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/gold.webp",
-      "full_web": "web/resources/gold-full.webp"
+      "bytes": 3230,
+      "sha256": "b8fa3b03cd793fdc5f5882b7cbc5988aa2b7f35edaea61fe4437800619aaab01",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/gold.png",
+      "full_web": "web/resources/gold-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            51,
+            55
+          ],
+          "bytes": 1972,
+          "sha256": "971a25bd34381097db4451949347d567276d9648ba2cfa76181306ae76f94dc7",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/gold.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "2fe11ac3fcab27a162de3878e4f165e298313c6cd77bfe3e737053f3d1a2b037",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          91,
+          99
+        ],
+        "effective_gain": 2.02,
+        "review_number": 82
+      }
     },
     {
       "id": "resources/league_medals",
@@ -9882,21 +10674,44 @@
       "name_en": "League Medals",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/league_medals.webp",
+      "source_path": "assets/bot/icons/cwl_medal.png",
       "source_display_name": "league medals",
       "original": "originals/resources/league_medals.webp",
       "web": "web/resources/league_medals.webp",
       "variants": {
-        "64": "web/resources/league_medals-64.webp"
+        "64": "web/resources/league_medals-64.webp",
+        "128": "web/resources/league_medals-128.webp"
       },
       "dimensions": [
-        66,
-        47
+        128,
+        94
       ],
-      "bytes": 2378,
-      "sha256": "c790f798cdec54f4ea143be206dd3ab75054df78102a9eb4f027f41dc926be79",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/league_medals.webp",
-      "full_web": "web/resources/league_medals-full.webp"
+      "bytes": 12108,
+      "sha256": "8f06c573f59705ad87907c4bf60624ef69f6797d03fe82cd9015107121108b95",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/cwl_medal.png",
+      "full_web": "web/resources/league_medals-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            66,
+            47
+          ],
+          "bytes": 2378,
+          "sha256": "c790f798cdec54f4ea143be206dd3ab75054df78102a9eb4f027f41dc926be79",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/league_medals.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "194e05dbc87146c258b9473085d7ae76354a8cb3b332d63da9052c491ccd298a",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          128,
+          88
+        ],
+        "effective_gain": 2.047,
+        "review_number": 84
+      }
     },
     {
       "id": "resources/raid_medals",
@@ -9905,21 +10720,44 @@
       "name_en": "Raid Medals",
       "kind": "image",
       "level": null,
-      "source_path": "assets/resources/raid_medals.webp",
+      "source_path": "assets/bot/icons/raid_medal.png",
       "source_display_name": "raid medals",
       "original": "originals/resources/raid_medals.webp",
       "web": "web/resources/raid_medals.webp",
       "variants": {
-        "64": "web/resources/raid_medals-64.webp"
+        "64": "web/resources/raid_medals-64.webp",
+        "128": "web/resources/raid_medals-128.webp"
       },
       "dimensions": [
-        89,
-        87
+        128,
+        124
       ],
-      "bytes": 3626,
-      "sha256": "fe14f3a2c029df9dff1490b1c1fe31fd7ab9177ca3c474daa848fa9e35b55692",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/raid_medals.webp",
-      "full_web": "web/resources/raid_medals-full.webp"
+      "bytes": 13908,
+      "sha256": "0ce538d192fdc2a94db4d6728c535953e21792ef1b6ef22944a1526bc6a1ff42",
+      "source": "https://github.com/webbywisp/ClashKingAssets/blob/76309b0ff339b3a2b1bb250b935dab2fbaef6b6a/assets/bot/icons/raid_medal.png",
+      "full_web": "web/resources/raid_medals-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            89,
+            87
+          ],
+          "bytes": 3626,
+          "sha256": "fe14f3a2c029df9dff1490b1c1fe31fd7ab9177ca3c474daa848fa9e35b55692",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/resources/raid_medals.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "acf92d86e1fc097368f2da557b3de8a0bcb5008cc179f686516689c02db5ee56",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          126,
+          122
+        ],
+        "effective_gain": 1.488,
+        "review_number": 85
+      }
     },
     {
       "id": "resources/ranked_medals",
@@ -10476,22 +11314,46 @@
       "name_en": "Town Hall 1",
       "kind": "hall",
       "level": 1,
-      "source_path": "assets/buildings/home-village/town_hall/level_1.webp",
+      "source_path": "images/home/town-hall/normal/level-1.png",
       "source_display_name": "town hall level 1",
       "original": "originals/town_halls/town_hall_1.webp",
       "web": "web/town_halls/town_hall_1.webp",
       "variants": {
         "64": "web/town_halls/town_hall_1-64.webp",
-        "128": "web/town_halls/town_hall_1-128.webp"
+        "128": "web/town_halls/town_hall_1-128.webp",
+        "256": "web/town_halls/town_hall_1-256.webp",
+        "512": "web/town_halls/town_hall_1-512.webp"
       },
       "dimensions": [
-        183,
-        160
+        793,
+        692
       ],
-      "bytes": 9868,
-      "sha256": "509881a2d171df13f3fd78df0c6d6d4984e9743aa229b513c6773d59b2269200",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_1.webp",
-      "full_web": "web/town_halls/town_hall_1-full.webp"
+      "bytes": 74354,
+      "sha256": "f655f8b2bdb4138fb3b56c614c0dcd9abb7d5cdc0c44a4cf445c34ef7e8d3814",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-1.png",
+      "full_web": "web/town_halls/town_hall_1-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            183,
+            160
+          ],
+          "bytes": 9868,
+          "sha256": "509881a2d171df13f3fd78df0c6d6d4984e9743aa229b513c6773d59b2269200",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_1.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "f655f8b2bdb4138fb3b56c614c0dcd9abb7d5cdc0c44a4cf445c34ef7e8d3814",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          792,
+          691
+        ],
+        "effective_gain": 4.458,
+        "review_number": 91
+      }
     },
     {
       "id": "town_halls/town_hall_10",
@@ -10539,22 +11401,46 @@
       "name_en": "Town Hall 11",
       "kind": "hall",
       "level": 11,
-      "source_path": "assets/buildings/home-village/town_hall/level_11.webp",
+      "source_path": "images/home/town-hall/normal/level-11.png",
       "source_display_name": "town hall level 11",
       "original": "originals/town_halls/town_hall_11.webp",
       "web": "web/town_halls/town_hall_11.webp",
       "variants": {
         "64": "web/town_halls/town_hall_11-64.webp",
-        "128": "web/town_halls/town_hall_11-128.webp"
+        "128": "web/town_halls/town_hall_11-128.webp",
+        "256": "web/town_halls/town_hall_11-256.webp",
+        "512": "web/town_halls/town_hall_11-512.webp"
       },
       "dimensions": [
-        187,
-        204
+        977,
+        1058
       ],
-      "bytes": 16422,
-      "sha256": "525c49ac3ce0b9f7df27133f39334d2ac020508076dd9d5b2fb4131eeb50f305",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_11.webp",
-      "full_web": "web/town_halls/town_hall_11-full.webp"
+      "bytes": 179994,
+      "sha256": "425319f15c893c784a31967b75f6ae40c0fe218790bd465fea231f4634ca4606",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-11.png",
+      "full_web": "web/town_halls/town_hall_11-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            187,
+            204
+          ],
+          "bytes": 16422,
+          "sha256": "525c49ac3ce0b9f7df27133f39334d2ac020508076dd9d5b2fb4131eeb50f305",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_11.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "425319f15c893c784a31967b75f6ae40c0fe218790bd465fea231f4634ca4606",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          977,
+          1058
+        ],
+        "effective_gain": 5.343,
+        "review_number": 93
+      }
     },
     {
       "id": "town_halls/town_hall_12",
@@ -10563,22 +11449,45 @@
       "name_en": "Town Hall 12",
       "kind": "hall",
       "level": 12,
-      "source_path": "assets/buildings/home-village/town_hall/level_12.webp",
+      "source_path": "images/home/town-hall/normal/level-12.png",
       "source_display_name": "town hall level 12",
       "original": "originals/town_halls/town_hall_12.webp",
       "web": "web/town_halls/town_hall_12.webp",
       "variants": {
         "64": "web/town_halls/town_hall_12-64.webp",
-        "128": "web/town_halls/town_hall_12-128.webp"
+        "128": "web/town_halls/town_hall_12-128.webp",
+        "256": "web/town_halls/town_hall_12-256.webp"
       },
       "dimensions": [
-        201,
-        213
+        286,
+        321
       ],
-      "bytes": 15794,
-      "sha256": "f7343ed5860a12b294978b6eca3740fc4ac837e941a1688fbe805d80b8d06e84",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_12.webp",
-      "full_web": "web/town_halls/town_hall_12-full.webp"
+      "bytes": 30704,
+      "sha256": "2b71302c89dd1f552151fa759c334188a6be189f905b770acf7452366414eb2b",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-12.png",
+      "full_web": "web/town_halls/town_hall_12-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            201,
+            213
+          ],
+          "bytes": 15794,
+          "sha256": "f7343ed5860a12b294978b6eca3740fc4ac837e941a1688fbe805d80b8d06e84",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_12.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "2b71302c89dd1f552151fa759c334188a6be189f905b770acf7452366414eb2b",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          286,
+          315
+        ],
+        "effective_gain": 1.459,
+        "review_number": 94
+      }
     },
     {
       "id": "town_halls/town_hall_13",
@@ -10587,22 +11496,45 @@
       "name_en": "Town Hall 13",
       "kind": "hall",
       "level": 13,
-      "source_path": "assets/buildings/home-village/town_hall/level_13.webp",
+      "source_path": "images/home/town-hall/normal/level-13.png",
       "source_display_name": "town hall level 13",
       "original": "originals/town_halls/town_hall_13.webp",
       "web": "web/town_halls/town_hall_13.webp",
       "variants": {
         "64": "web/town_halls/town_hall_13-64.webp",
-        "128": "web/town_halls/town_hall_13-128.webp"
+        "128": "web/town_halls/town_hall_13-128.webp",
+        "256": "web/town_halls/town_hall_13-256.webp"
       },
       "dimensions": [
-        227,
-        219
+        400,
+        430
       ],
-      "bytes": 18262,
-      "sha256": "7036e76acd48f205f4281c57c270764feaddb29115056ba9361852f61184b414",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_13.webp",
-      "full_web": "web/town_halls/town_hall_13-full.webp"
+      "bytes": 45414,
+      "sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-13.png",
+      "full_web": "web/town_halls/town_hall_13-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            227,
+            219
+          ],
+          "bytes": 18262,
+          "sha256": "7036e76acd48f205f4281c57c270764feaddb29115056ba9361852f61184b414",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_13.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          384,
+          398
+        ],
+        "effective_gain": 1.93,
+        "review_number": 95
+      }
     },
     {
       "id": "town_halls/town_hall_14",
@@ -10611,22 +11543,45 @@
       "name_en": "Town Hall 14",
       "kind": "hall",
       "level": 14,
-      "source_path": "assets/buildings/home-village/town_hall/level_14.webp",
+      "source_path": "images/home/town-hall/normal/level-14.png",
       "source_display_name": "town hall level 14",
       "original": "originals/town_halls/town_hall_14.webp",
       "web": "web/town_halls/town_hall_14.webp",
       "variants": {
         "64": "web/town_halls/town_hall_14-64.webp",
-        "128": "web/town_halls/town_hall_14-128.webp"
+        "128": "web/town_halls/town_hall_14-128.webp",
+        "256": "web/town_halls/town_hall_14-256.webp"
       },
       "dimensions": [
-        192,
-        207
+        379,
+        407
       ],
-      "bytes": 17080,
-      "sha256": "2972d9e202bef9bee79ea3c8935970a0ff298a16c2d8ed233ccc86ee7326b642",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_14.webp",
-      "full_web": "web/town_halls/town_hall_14-full.webp"
+      "bytes": 49614,
+      "sha256": "fce4ee0478474aa87624ed6ab387a28510cf6750e083b11a4ec6e70db5fe2252",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-14.png",
+      "full_web": "web/town_halls/town_hall_14-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            192,
+            207
+          ],
+          "bytes": 17080,
+          "sha256": "2972d9e202bef9bee79ea3c8935970a0ff298a16c2d8ed233ccc86ee7326b642",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_14.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "fce4ee0478474aa87624ed6ab387a28510cf6750e083b11a4ec6e70db5fe2252",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          378,
+          407
+        ],
+        "effective_gain": 2.015,
+        "review_number": 96
+      }
     },
     {
       "id": "town_halls/town_hall_15",
@@ -10635,22 +11590,45 @@
       "name_en": "Town Hall 15",
       "kind": "hall",
       "level": 15,
-      "source_path": "assets/buildings/home-village/town_hall/level_15.webp",
+      "source_path": "images/home/town-hall/normal/level-15.png",
       "source_display_name": "town hall level 15",
       "original": "originals/town_halls/town_hall_15.webp",
       "web": "web/town_halls/town_hall_15.webp",
       "variants": {
         "64": "web/town_halls/town_hall_15-64.webp",
-        "128": "web/town_halls/town_hall_15-128.webp"
+        "128": "web/town_halls/town_hall_15-128.webp",
+        "256": "web/town_halls/town_hall_15-256.webp"
       },
       "dimensions": [
-        191,
-        229
+        390,
+        450
       ],
-      "bytes": 16830,
-      "sha256": "a544536aeeeee99344814beee3b58227bd4ebb7635733cfbc6b16bf557167a69",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_15.webp",
-      "full_web": "web/town_halls/town_hall_15-full.webp"
+      "bytes": 51840,
+      "sha256": "a93c71fedc413ff46c7e87b6a65ee2a9e3d985e9372f782bac76fec48294307c",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-15.png",
+      "full_web": "web/town_halls/town_hall_15-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            191,
+            229
+          ],
+          "bytes": 16830,
+          "sha256": "a544536aeeeee99344814beee3b58227bd4ebb7635733cfbc6b16bf557167a69",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_15.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "a93c71fedc413ff46c7e87b6a65ee2a9e3d985e9372f782bac76fec48294307c",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          382,
+          435
+        ],
+        "effective_gain": 2.054,
+        "review_number": 97
+      }
     },
     {
       "id": "town_halls/town_hall_16",
@@ -10659,22 +11637,45 @@
       "name_en": "Town Hall 16",
       "kind": "hall",
       "level": 16,
-      "source_path": "assets/buildings/home-village/town_hall/level_16.webp",
+      "source_path": "images/home/town-hall/normal/level-16.png",
       "source_display_name": "town hall level 16",
       "original": "originals/town_halls/town_hall_16.webp",
       "web": "web/town_halls/town_hall_16.webp",
       "variants": {
         "64": "web/town_halls/town_hall_16-64.webp",
-        "128": "web/town_halls/town_hall_16-128.webp"
+        "128": "web/town_halls/town_hall_16-128.webp",
+        "256": "web/town_halls/town_hall_16-256.webp"
       },
       "dimensions": [
-        187,
-        217
+        358,
+        418
       ],
-      "bytes": 17320,
-      "sha256": "f50d04a853c82219986eecd819c691dbc83520a3312b34528324aaeeadbe1cbf",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_16.webp",
-      "full_web": "web/town_halls/town_hall_16-full.webp"
+      "bytes": 47386,
+      "sha256": "6b3bf3dfa09e6ab7a6dae0b6b975e3db177acd69987dec0665e8402c7f9ae851",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-16.png",
+      "full_web": "web/town_halls/town_hall_16-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            187,
+            217
+          ],
+          "bytes": 17320,
+          "sha256": "f50d04a853c82219986eecd819c691dbc83520a3312b34528324aaeeadbe1cbf",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_16.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "6b3bf3dfa09e6ab7a6dae0b6b975e3db177acd69987dec0665e8402c7f9ae851",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          358,
+          418
+        ],
+        "effective_gain": 1.978,
+        "review_number": 98
+      }
     },
     {
       "id": "town_halls/town_hall_17",
@@ -10683,7 +11684,7 @@
       "name_en": "Town Hall 17",
       "kind": "hall",
       "level": 17,
-      "source_path": "assets/buildings/home-village/town_hall/level_17.webp",
+      "source_path": "images/home/town-hall/normal/level-17.png",
       "source_display_name": "town hall level 17",
       "original": "originals/town_halls/town_hall_17.webp",
       "web": "web/town_halls/town_hall_17.webp",
@@ -10693,13 +11694,35 @@
         "256": "web/town_halls/town_hall_17-256.webp"
       },
       "dimensions": [
-        229,
-        258
+        447,
+        505
       ],
-      "bytes": 21926,
-      "sha256": "ce5dd1c9f77d9702663da18b40d02b2294c61502e750c2a647719bd231e23224",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_17.webp",
-      "full_web": "web/town_halls/town_hall_17-full.webp"
+      "bytes": 66342,
+      "sha256": "c120b8fd11df85c228221fbb82c6e11d541461cdc1496ac67949a86deaa9d93f",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-17.png",
+      "full_web": "web/town_halls/town_hall_17-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            229,
+            258
+          ],
+          "bytes": 21926,
+          "sha256": "ce5dd1c9f77d9702663da18b40d02b2294c61502e750c2a647719bd231e23224",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_17.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "c120b8fd11df85c228221fbb82c6e11d541461cdc1496ac67949a86deaa9d93f",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          447,
+          505
+        ],
+        "effective_gain": 1.987,
+        "review_number": 99
+      }
     },
     {
       "id": "town_halls/town_hall_18",
@@ -10708,22 +11731,46 @@
       "name_en": "Town Hall 18",
       "kind": "hall",
       "level": 18,
-      "source_path": "assets/buildings/home-village/town_hall/level_18.webp",
+      "source_path": "images/home/town-hall/normal/level-18.png",
       "source_display_name": "town hall level 18",
       "original": "originals/town_halls/town_hall_18.webp",
       "web": "web/town_halls/town_hall_18.webp",
       "variants": {
         "64": "web/town_halls/town_hall_18-64.webp",
-        "128": "web/town_halls/town_hall_18-128.webp"
+        "128": "web/town_halls/town_hall_18-128.webp",
+        "256": "web/town_halls/town_hall_18-256.webp",
+        "512": "web/town_halls/town_hall_18-512.webp"
       },
       "dimensions": [
-        199,
-        221
+        531,
+        534
       ],
-      "bytes": 19998,
-      "sha256": "b884a89df983d90afcb67a422f0ee62772c75c75d36e463ab78dcd5f17f5581f",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_18.webp",
-      "full_web": "web/town_halls/town_hall_18-full.webp"
+      "bytes": 85266,
+      "sha256": "7bb54ffa1534632ad4d060a0457aa9f5daf537f2ff99dccdc0e94fc3a2e2690a",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-18.png",
+      "full_web": "web/town_halls/town_hall_18-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            199,
+            221
+          ],
+          "bytes": 19998,
+          "sha256": "b884a89df983d90afcb67a422f0ee62772c75c75d36e463ab78dcd5f17f5581f",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_18.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "7bb54ffa1534632ad4d060a0457aa9f5daf537f2ff99dccdc0e94fc3a2e2690a",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          531,
+          534
+        ],
+        "effective_gain": 2.67,
+        "review_number": 100
+      }
     },
     {
       "id": "town_halls/town_hall_19",
@@ -10828,22 +11875,46 @@
       "name_en": "Town Hall 2",
       "kind": "hall",
       "level": 2,
-      "source_path": "assets/buildings/home-village/town_hall/level_2.webp",
+      "source_path": "images/home/town-hall/normal/level-2.png",
       "source_display_name": "town hall level 2",
       "original": "originals/town_halls/town_hall_2.webp",
       "web": "web/town_halls/town_hall_2.webp",
       "variants": {
         "64": "web/town_halls/town_hall_2-64.webp",
-        "128": "web/town_halls/town_hall_2-128.webp"
+        "128": "web/town_halls/town_hall_2-128.webp",
+        "256": "web/town_halls/town_hall_2-256.webp",
+        "512": "web/town_halls/town_hall_2-512.webp"
       },
       "dimensions": [
-        181,
-        166
+        792,
+        725
       ],
-      "bytes": 11586,
-      "sha256": "dc9ba22908b0e21a7fdb9aae7387be386c42efd180bca8e370225d93003fc4d0",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_2.webp",
-      "full_web": "web/town_halls/town_hall_2-full.webp"
+      "bytes": 89060,
+      "sha256": "0a32280421270dfd31a08dc60af564870db17a12618a80e114b3c8149f759b49",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-2.png",
+      "full_web": "web/town_halls/town_hall_2-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            181,
+            166
+          ],
+          "bytes": 11586,
+          "sha256": "dc9ba22908b0e21a7fdb9aae7387be386c42efd180bca8e370225d93003fc4d0",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_2.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "0a32280421270dfd31a08dc60af564870db17a12618a80e114b3c8149f759b49",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          790,
+          724
+        ],
+        "effective_gain": 4.497,
+        "review_number": 101
+      }
     },
     {
       "id": "town_halls/town_hall_3",
@@ -10852,22 +11923,46 @@
       "name_en": "Town Hall 3",
       "kind": "hall",
       "level": 3,
-      "source_path": "assets/buildings/home-village/town_hall/level_3.webp",
+      "source_path": "images/home/town-hall/normal/level-3.png",
       "source_display_name": "town hall level 3",
       "original": "originals/town_halls/town_hall_3.webp",
       "web": "web/town_halls/town_hall_3.webp",
       "variants": {
         "64": "web/town_halls/town_hall_3-64.webp",
-        "128": "web/town_halls/town_hall_3-128.webp"
+        "128": "web/town_halls/town_hall_3-128.webp",
+        "256": "web/town_halls/town_hall_3-256.webp",
+        "512": "web/town_halls/town_hall_3-512.webp"
       },
       "dimensions": [
-        181,
-        172
+        792,
+        784
       ],
-      "bytes": 12122,
-      "sha256": "65fb01d864912b12aa6f5ef1b18d657f527632a68d35445e22189ac4c4b27d50",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_3.webp",
-      "full_web": "web/town_halls/town_hall_3-full.webp"
+      "bytes": 102614,
+      "sha256": "12dd01e9b61192eda9071b0962e9bee29116397225371a1dc349154d868fcc95",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-3.png",
+      "full_web": "web/town_halls/town_hall_3-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            181,
+            172
+          ],
+          "bytes": 12122,
+          "sha256": "65fb01d864912b12aa6f5ef1b18d657f527632a68d35445e22189ac4c4b27d50",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_3.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "12dd01e9b61192eda9071b0962e9bee29116397225371a1dc349154d868fcc95",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          790,
+          783
+        ],
+        "effective_gain": 4.54,
+        "review_number": 102
+      }
     },
     {
       "id": "town_halls/town_hall_4",
@@ -10876,22 +11971,46 @@
       "name_en": "Town Hall 4",
       "kind": "hall",
       "level": 4,
-      "source_path": "assets/buildings/home-village/town_hall/level_4.webp",
+      "source_path": "images/home/town-hall/normal/level-4.png",
       "source_display_name": "town hall level 4",
       "original": "originals/town_halls/town_hall_4.webp",
       "web": "web/town_halls/town_hall_4.webp",
       "variants": {
         "64": "web/town_halls/town_hall_4-64.webp",
-        "128": "web/town_halls/town_hall_4-128.webp"
+        "128": "web/town_halls/town_hall_4-128.webp",
+        "256": "web/town_halls/town_hall_4-256.webp",
+        "512": "web/town_halls/town_hall_4-512.webp"
       },
       "dimensions": [
-        181,
-        183
+        792,
+        851
       ],
-      "bytes": 13184,
-      "sha256": "5cd09e8ef35d9a5a8d4390fda585f0f72f2307d202ac2d1e89447440d9dbd7ea",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_4.webp",
-      "full_web": "web/town_halls/town_hall_4-full.webp"
+      "bytes": 112326,
+      "sha256": "d536acd4a6d1b658e0654518257ee90fb7e797e3dc11781fb198c5e272904e52",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-4.png",
+      "full_web": "web/town_halls/town_hall_4-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            181,
+            183
+          ],
+          "bytes": 13184,
+          "sha256": "5cd09e8ef35d9a5a8d4390fda585f0f72f2307d202ac2d1e89447440d9dbd7ea",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_4.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "d536acd4a6d1b658e0654518257ee90fb7e797e3dc11781fb198c5e272904e52",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          790,
+          851
+        ],
+        "effective_gain": 4.54,
+        "review_number": 103
+      }
     },
     {
       "id": "town_halls/town_hall_5",
@@ -10900,22 +12019,46 @@
       "name_en": "Town Hall 5",
       "kind": "hall",
       "level": 5,
-      "source_path": "assets/buildings/home-village/town_hall/level_5.webp",
+      "source_path": "images/home/town-hall/normal/level-5.png",
       "source_display_name": "town hall level 5",
       "original": "originals/town_halls/town_hall_5.webp",
       "web": "web/town_halls/town_hall_5.webp",
       "variants": {
         "64": "web/town_halls/town_hall_5-64.webp",
-        "128": "web/town_halls/town_hall_5-128.webp"
+        "128": "web/town_halls/town_hall_5-128.webp",
+        "256": "web/town_halls/town_hall_5-256.webp",
+        "512": "web/town_halls/town_hall_5-512.webp"
       },
       "dimensions": [
-        181,
-        183
+        801,
+        851
       ],
-      "bytes": 13474,
-      "sha256": "acbbda0ecfb50a4d0fca8013c9a66df756c5b20d5d2863b359eac9276b224ef4",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_5.webp",
-      "full_web": "web/town_halls/town_hall_5-full.webp"
+      "bytes": 111336,
+      "sha256": "cd342c4b64f59c3f67aabbe14a3e3106cf2047f2d6b37c8bde5c06be9c4ba343",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-5.png",
+      "full_web": "web/town_halls/town_hall_5-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            181,
+            183
+          ],
+          "bytes": 13474,
+          "sha256": "acbbda0ecfb50a4d0fca8013c9a66df756c5b20d5d2863b359eac9276b224ef4",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_5.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "cd342c4b64f59c3f67aabbe14a3e3106cf2047f2d6b37c8bde5c06be9c4ba343",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          796,
+          851
+        ],
+        "effective_gain": 4.523,
+        "review_number": 104
+      }
     },
     {
       "id": "town_halls/town_hall_6",
@@ -10924,22 +12067,46 @@
       "name_en": "Town Hall 6",
       "kind": "hall",
       "level": 6,
-      "source_path": "assets/buildings/home-village/town_hall/level_6.webp",
+      "source_path": "images/home/town-hall/normal/level-6.png",
       "source_display_name": "town hall level 6",
       "original": "originals/town_halls/town_hall_6.webp",
       "web": "web/town_halls/town_hall_6.webp",
       "variants": {
         "64": "web/town_halls/town_hall_6-64.webp",
-        "128": "web/town_halls/town_hall_6-128.webp"
+        "128": "web/town_halls/town_hall_6-128.webp",
+        "256": "web/town_halls/town_hall_6-256.webp",
+        "512": "web/town_halls/town_hall_6-512.webp"
       },
       "dimensions": [
-        185,
-        184
+        801,
+        862
       ],
-      "bytes": 14208,
-      "sha256": "b007f64fcba448a5a033e5ef3436d3fcf198ec54f5f374be4b298a576daa8b1b",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_6.webp",
-      "full_web": "web/town_halls/town_hall_6-full.webp"
+      "bytes": 131752,
+      "sha256": "2ba9252049000cb10c72ca141695ecfeb6bf435bd07b56ef7bb60a9def297ac4",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-6.png",
+      "full_web": "web/town_halls/town_hall_6-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            185,
+            184
+          ],
+          "bytes": 14208,
+          "sha256": "b007f64fcba448a5a033e5ef3436d3fcf198ec54f5f374be4b298a576daa8b1b",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_6.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "2ba9252049000cb10c72ca141695ecfeb6bf435bd07b56ef7bb60a9def297ac4",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          796,
+          861
+        ],
+        "effective_gain": 4.398,
+        "review_number": 105
+      }
     },
     {
       "id": "town_halls/town_hall_7",
@@ -10948,22 +12115,46 @@
       "name_en": "Town Hall 7",
       "kind": "hall",
       "level": 7,
-      "source_path": "assets/buildings/home-village/town_hall/level_7.webp",
+      "source_path": "images/home/town-hall/normal/level-7.png",
       "source_display_name": "town hall level 7",
       "original": "originals/town_halls/town_hall_7.webp",
       "web": "web/town_halls/town_hall_7.webp",
       "variants": {
         "64": "web/town_halls/town_hall_7-64.webp",
-        "128": "web/town_halls/town_hall_7-128.webp"
+        "128": "web/town_halls/town_hall_7-128.webp",
+        "256": "web/town_halls/town_hall_7-256.webp",
+        "512": "web/town_halls/town_hall_7-512.webp"
       },
       "dimensions": [
-        185,
-        184
+        801,
+        883
       ],
-      "bytes": 14810,
-      "sha256": "244d16a28ed625dcc0d84c3a7c6a30f89147bce64c9aecc875b6f2a89528d27e",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_7.webp",
-      "full_web": "web/town_halls/town_hall_7-full.webp"
+      "bytes": 139612,
+      "sha256": "ff2e07cfad8047ee68617a85233906c16328c4b9175499f36875079da22b277e",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-7.png",
+      "full_web": "web/town_halls/town_hall_7-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            185,
+            184
+          ],
+          "bytes": 14810,
+          "sha256": "244d16a28ed625dcc0d84c3a7c6a30f89147bce64c9aecc875b6f2a89528d27e",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_7.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "ff2e07cfad8047ee68617a85233906c16328c4b9175499f36875079da22b277e",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          796,
+          881
+        ],
+        "effective_gain": 4.398,
+        "review_number": 106
+      }
     },
     {
       "id": "town_halls/town_hall_8",
@@ -10972,22 +12163,46 @@
       "name_en": "Town Hall 8",
       "kind": "hall",
       "level": 8,
-      "source_path": "assets/buildings/home-village/town_hall/level_8.webp",
+      "source_path": "images/home/town-hall/normal/level-8.png",
       "source_display_name": "town hall level 8",
       "original": "originals/town_halls/town_hall_8.webp",
       "web": "web/town_halls/town_hall_8.webp",
       "variants": {
         "64": "web/town_halls/town_hall_8-64.webp",
-        "128": "web/town_halls/town_hall_8-128.webp"
+        "128": "web/town_halls/town_hall_8-128.webp",
+        "256": "web/town_halls/town_hall_8-256.webp",
+        "512": "web/town_halls/town_hall_8-512.webp"
       },
       "dimensions": [
-        184,
-        197
+        801,
+        923
       ],
-      "bytes": 14916,
-      "sha256": "c2945f3ad772db7d1caf0e48ebde0ca1e0998d4c54205ec03985ff70868393eb",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_8.webp",
-      "full_web": "web/town_halls/town_hall_8-full.webp"
+      "bytes": 138142,
+      "sha256": "ce7f9e2dce87cda29fdda0bcf429c0502627189e275b82baf22c03d192d37ad1",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-8.png",
+      "full_web": "web/town_halls/town_hall_8-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            184,
+            197
+          ],
+          "bytes": 14916,
+          "sha256": "c2945f3ad772db7d1caf0e48ebde0ca1e0998d4c54205ec03985ff70868393eb",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_8.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "ce7f9e2dce87cda29fdda0bcf429c0502627189e275b82baf22c03d192d37ad1",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          796,
+          921
+        ],
+        "effective_gain": 4.422,
+        "review_number": 107
+      }
     },
     {
       "id": "town_halls/town_hall_9",
@@ -10996,22 +12211,46 @@
       "name_en": "Town Hall 9",
       "kind": "hall",
       "level": 9,
-      "source_path": "assets/buildings/home-village/town_hall/level_9.webp",
+      "source_path": "images/home/town-hall/normal/level-9.png",
       "source_display_name": "town hall level 9",
       "original": "originals/town_halls/town_hall_9.webp",
       "web": "web/town_halls/town_hall_9.webp",
       "variants": {
         "64": "web/town_halls/town_hall_9-64.webp",
-        "128": "web/town_halls/town_hall_9-128.webp"
+        "128": "web/town_halls/town_hall_9-128.webp",
+        "256": "web/town_halls/town_hall_9-256.webp",
+        "512": "web/town_halls/town_hall_9-512.webp"
       },
       "dimensions": [
-        196,
-        198
+        820,
+        918
       ],
-      "bytes": 13858,
-      "sha256": "3b7236833804dc64952f0e3c2666fcc83d9d5609813a91a303988bcb1692d423",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_9.webp",
-      "full_web": "web/town_halls/town_hall_9-full.webp"
+      "bytes": 125800,
+      "sha256": "b7d5a2bbc671e5768701b8d07e8ca07d1373adf6def37c8b9e83bb8a93a8e708",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/home/town-hall/normal/level-9.png",
+      "full_web": "web/town_halls/town_hall_9-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            196,
+            198
+          ],
+          "bytes": 13858,
+          "sha256": "3b7236833804dc64952f0e3c2666fcc83d9d5609813a91a303988bcb1692d423",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/buildings/home-village/town_hall/level_9.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "b7d5a2bbc671e5768701b8d07e8ca07d1373adf6def37c8b9e83bb8a93a8e708",
+        "source_format": "WEBP",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          819,
+          916
+        ],
+        "effective_gain": 4.311,
+        "review_number": 108
+      }
     },
     {
       "id": "troops/apprentice_warden_icon",
@@ -11635,7 +12874,7 @@
       "name_en": "Dragon Rider",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/dragon_rider/portrait.webp",
+      "source_path": "troops/models/Dragon_Rider.png",
       "source_display_name": "portrait",
       "original": "originals/troops/dragon_rider_portrait.webp",
       "web": "web/troops/dragon_rider_portrait.webp",
@@ -11646,13 +12885,35 @@
         "512": "web/troops/dragon_rider_portrait-512.webp"
       },
       "dimensions": [
-        628,
-        487
+        941,
+        727
       ],
-      "bytes": 60726,
-      "sha256": "fe6cffb174b735c3293dadd956bf264582428cbb7668d0b8b8ac8ac9ac4e0f79",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/dragon_rider/portrait.webp",
-      "full_web": "web/troops/dragon_rider_portrait-full.webp"
+      "bytes": 111006,
+      "sha256": "b1f043bf183b85028df4004cfde4fcdb267fa1ab025621b0464f447f6bb27648",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Dragon_Rider.png",
+      "full_web": "web/troops/dragon_rider_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            628,
+            487
+          ],
+          "bytes": 60726,
+          "sha256": "fe6cffb174b735c3293dadd956bf264582428cbb7668d0b8b8ac8ac9ac4e0f79",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/dragon_rider/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "38d91546eb1d3c9c2338fb4007812171c3f6dd2787ef11e705fad6da8b95e231",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          941,
+          727
+        ],
+        "effective_gain": 1.508,
+        "review_number": 117
+      }
     },
     {
       "id": "troops/dragons_squad_icon",
@@ -12228,7 +13489,7 @@
       "name_en": "Headhunter",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/headhunter/portrait.webp",
+      "source_path": "troops/models/Headhunter.png",
       "source_display_name": "portrait",
       "original": "originals/troops/headhunter_portrait.webp",
       "web": "web/troops/headhunter_portrait.webp",
@@ -12238,13 +13499,35 @@
         "256": "web/troops/headhunter_portrait-256.webp"
       },
       "dimensions": [
-        327,
-        334
+        398,
+        408
       ],
-      "bytes": 33596,
-      "sha256": "42c52c6f41e92ad38acb87fc347c90bcba04c12e5e9de56cb5b18e953623f743",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/headhunter/portrait.webp",
-      "full_web": "web/troops/headhunter_portrait-full.webp"
+      "bytes": 90644,
+      "sha256": "04c1fb4ac9f3236fa7c96cfa98278ba54cb026d66c313f670e5dc6a9be17c53a",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Headhunter.png",
+      "full_web": "web/troops/headhunter_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            327,
+            334
+          ],
+          "bytes": 33596,
+          "sha256": "42c52c6f41e92ad38acb87fc347c90bcba04c12e5e9de56cb5b18e953623f743",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/headhunter/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "a9e973218defe3da3e4d33e6d2c21067d0b67ab4a31f9b749f53b58aabbb879e",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          398,
+          408
+        ],
+        "effective_gain": 1.236,
+        "review_number": 125
+      }
     },
     {
       "id": "troops/healer_icon",
@@ -12575,7 +13858,7 @@
       "name_en": "Inferno Dragon",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/inferno_dragon/portrait.webp",
+      "source_path": "troops/models/Inferno_Dragon.png",
       "source_display_name": "portrait",
       "original": "originals/troops/inferno_dragon_portrait.webp",
       "web": "web/troops/inferno_dragon_portrait.webp",
@@ -12585,13 +13868,35 @@
         "256": "web/troops/inferno_dragon_portrait-256.webp"
       },
       "dimensions": [
-        305,
-        305
+        374,
+        374
       ],
-      "bytes": 30070,
-      "sha256": "b928ea25858a08d1aec63b6ccb4d1256ca7c687404e6238eb03fbebf4e1ade1b",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/inferno_dragon/portrait.webp",
-      "full_web": "web/troops/inferno_dragon_portrait-full.webp"
+      "bytes": 95202,
+      "sha256": "e1cbaf067c9b91781040f16c67b3653a7fdb5476cd1870fe9e7817348f3e3974",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Inferno_Dragon.png",
+      "full_web": "web/troops/inferno_dragon_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            305,
+            305
+          ],
+          "bytes": 30070,
+          "sha256": "b928ea25858a08d1aec63b6ccb4d1256ca7c687404e6238eb03fbebf4e1ade1b",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/inferno_dragon/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "ad22e4bb57ae7858dc42668be192f9ed1f866ec9bf120606e7940463e8fed645",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          374,
+          374
+        ],
+        "effective_gain": 1.247,
+        "review_number": 130
+      }
     },
     {
       "id": "troops/lava_hound_icon",
@@ -12771,7 +14076,7 @@
       "name_en": "Miner",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/miner/portrait.webp",
+      "source_path": "troops/models/Miner.png",
       "source_display_name": "portrait",
       "original": "originals/troops/miner_portrait.webp",
       "web": "web/troops/miner_portrait.webp",
@@ -12781,13 +14086,35 @@
         "256": "web/troops/miner_portrait-256.webp"
       },
       "dimensions": [
-        327,
-        295
+        496,
+        446
       ],
-      "bytes": 24944,
-      "sha256": "9153f3d0391dc00e1db8294aa377495d37ed774acd52a201eb006308c673a3a8",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/miner/portrait.webp",
-      "full_web": "web/troops/miner_portrait-full.webp"
+      "bytes": 103438,
+      "sha256": "bad87e1be12b8c4a4f961831beb2efa7ce90e211ce82c161a1c215fbb3b137b3",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Miner.png",
+      "full_web": "web/troops/miner_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            327,
+            295
+          ],
+          "bytes": 24944,
+          "sha256": "9153f3d0391dc00e1db8294aa377495d37ed774acd52a201eb006308c673a3a8",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/miner/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "0f3106a5687c19c0d05c38e6a5b4dd320c33d3de501c525bc36a035aaa979f14",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          496,
+          446
+        ],
+        "effective_gain": 1.536,
+        "review_number": 133
+      }
     },
     {
       "id": "troops/miner_squad_icon",
@@ -13067,23 +14394,46 @@
       "name_en": "Rocket Balloon",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/rocket_balloon/portrait.webp",
+      "source_path": "troops/models/Rocket_Balloon.png",
       "source_display_name": "portrait",
       "original": "originals/troops/rocket_balloon_portrait.webp",
       "web": "web/troops/rocket_balloon_portrait.webp",
       "variants": {
         "64": "web/troops/rocket_balloon_portrait-64.webp",
         "128": "web/troops/rocket_balloon_portrait-128.webp",
-        "256": "web/troops/rocket_balloon_portrait-256.webp"
+        "256": "web/troops/rocket_balloon_portrait-256.webp",
+        "512": "web/troops/rocket_balloon_portrait-512.webp"
       },
       "dimensions": [
-        404,
-        375
+        711,
+        661
       ],
-      "bytes": 62376,
-      "sha256": "02c283bf0a5660ac2d1bf84cbc3ebf610eaece243c4aed9793eebf2e9e246e49",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/rocket_balloon/portrait.webp",
-      "full_web": "web/troops/rocket_balloon_portrait-full.webp"
+      "bytes": 139764,
+      "sha256": "f67e697fc14fe64a88231d35a17c2f86b1df0441aa6fdb03bf4bccabe839d445",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Rocket_Balloon.png",
+      "full_web": "web/troops/rocket_balloon_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            404,
+            375
+          ],
+          "bytes": 62376,
+          "sha256": "02c283bf0a5660ac2d1bf84cbc3ebf610eaece243c4aed9793eebf2e9e246e49",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/rocket_balloon/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "30f2d327dcf72e331f4ca8b67a51956cfbad9d518970312b35e99289b74bccb3",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          711,
+          661
+        ],
+        "effective_gain": 1.782,
+        "review_number": 136
+      }
     },
     {
       "id": "troops/root_rider_icon",
@@ -13313,7 +14663,7 @@
       "name_en": "Sneaky Goblin",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/sneaky_goblin/portrait.webp",
+      "source_path": "troops/models/Sneaky_Goblin.png",
       "source_display_name": "portrait",
       "original": "originals/troops/sneaky_goblin_portrait.webp",
       "web": "web/troops/sneaky_goblin_portrait.webp",
@@ -13323,13 +14673,35 @@
         "256": "web/troops/sneaky_goblin_portrait-256.webp"
       },
       "dimensions": [
-        343,
-        389
+        422,
+        480
       ],
-      "bytes": 36358,
-      "sha256": "6428ff8ac3d65e0031c7dacac020a2e8ef7aa6f85dfb4c14fcab2a76a769013c",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/sneaky_goblin/portrait.webp",
-      "full_web": "web/troops/sneaky_goblin_portrait-full.webp"
+      "bytes": 111360,
+      "sha256": "a1a53f477e1b74fb6bc96543b6b02b243ab23caa6b572732948d2d2b2b1edda8",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Sneaky_Goblin.png",
+      "full_web": "web/troops/sneaky_goblin_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            343,
+            389
+          ],
+          "bytes": 36358,
+          "sha256": "6428ff8ac3d65e0031c7dacac020a2e8ef7aa6f85dfb4c14fcab2a76a769013c",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/sneaky_goblin/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "a1347f8508faecacfa615a8fbbb10cd74459497d40f0a4b87d5c3cb88d075a0d",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          422,
+          480
+        ],
+        "effective_gain": 1.249,
+        "review_number": 139
+      }
     },
     {
       "id": "troops/stone_slammer_icon",
@@ -13512,7 +14884,7 @@
       "name_en": "Super Bowler",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/super_bowler/portrait.webp",
+      "source_path": "troops/models/Super_Bowler.png",
       "source_display_name": "portrait",
       "original": "originals/troops/super_bowler_portrait.webp",
       "web": "web/troops/super_bowler_portrait.webp",
@@ -13523,13 +14895,35 @@
         "512": "web/troops/super_bowler_portrait-512.webp"
       },
       "dimensions": [
-        342,
-        530
+        431,
+        671
       ],
-      "bytes": 45568,
-      "sha256": "8a0fdad4218843bda876101499ce7abe4308180bd0ceab7ed371c8221c7c8112",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_bowler/portrait.webp",
-      "full_web": "web/troops/super_bowler_portrait-full.webp"
+      "bytes": 160256,
+      "sha256": "dd39a51597bdfab1a0040d3f758f3b78e767e5ba2fc96b028c6ff9aee5b0c484",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Super_Bowler.png",
+      "full_web": "web/troops/super_bowler_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            342,
+            530
+          ],
+          "bytes": 45568,
+          "sha256": "8a0fdad4218843bda876101499ce7abe4308180bd0ceab7ed371c8221c7c8112",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_bowler/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "1030756fc922fe57c3a452283e675174035c7742c9408747205ed0a3210f29d5",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          431,
+          671
+        ],
+        "effective_gain": 1.281,
+        "review_number": 143
+      }
     },
     {
       "id": "troops/super_dragon_icon",
@@ -13814,7 +15208,7 @@
       "name_en": "Super Valkyrie",
       "kind": "portrait",
       "level": null,
-      "source_path": "assets/troops/super_valkyrie/portrait.webp",
+      "source_path": "troops/models/Super_Valkyrie.png",
       "source_display_name": "portrait",
       "original": "originals/troops/super_valkyrie_portrait.webp",
       "web": "web/troops/super_valkyrie_portrait.webp",
@@ -13824,13 +15218,35 @@
         "256": "web/troops/super_valkyrie_portrait-256.webp"
       },
       "dimensions": [
-        383,
-        371
+        496,
+        482
       ],
-      "bytes": 36998,
-      "sha256": "e58322f0be0648dc7176f88772bd3e6802694976fe59a28a6191ec972d68b379",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_valkyrie/portrait.webp",
-      "full_web": "web/troops/super_valkyrie_portrait-full.webp"
+      "bytes": 109564,
+      "sha256": "776fea775fcdb736aa1656aaf0beb05d6d1e3892c20520a24b2da4bd2e718a9d",
+      "source": "https://github.com/Statscell/clash-assets/blob/d9825500724f8364a4c1244b224d9850764f0063/troops/models/Super_Valkyrie.png",
+      "full_web": "web/troops/super_valkyrie_portrait-full.webp",
+      "reviewed_import": true,
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            383,
+            371
+          ],
+          "bytes": 36998,
+          "sha256": "e58322f0be0648dc7176f88772bd3e6802694976fe59a28a6191ec972d68b379",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_valkyrie/portrait.webp",
+          "revision": "1986a8eea0825463ab554244619bc9d6ddd373e8"
+        },
+        "source_sha256": "79b08971cf90de65aac6931b9c0e8a13fe573de715946fefb2b81b08952f2a07",
+        "source_format": "PNG",
+        "stored_format": "WEBP",
+        "source_content_dimensions": [
+          496,
+          482
+        ],
+        "effective_gain": 1.316,
+        "review_number": 146
+      }
     },
     {
       "id": "troops/super_wall_breaker_icon",
