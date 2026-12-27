@@ -1,0 +1,66 @@
+[
+  {
+    "id": "town_halls/town_hall_10",
+    "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+    "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+    "path": "images/coc-fankit/Building_HV_Town_Hall_level_10.png",
+    "git_sha": "04bdf89507a49acea59df8326b2f9f168acb35b6",
+    "approved": true
+  },
+  {
+    "id": "builder_halls/builder_hall_10",
+    "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+    "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+    "path": "images/coc-fankit/Building_BB_Builder_Hall_level_10.png",
+    "git_sha": "51c89fb3f1f79ef60b9f8caa78aceb6b59ea99bf",
+    "approved": true
+  },
+  {
+    "id": "capital_halls/capital_hall_9",
+    "repo": "Proyolo-ks1/Coc-Bot-Public-Assets",
+    "ref": "e69fc3dd62acd0bb2dd6b180cde5b01a9db7b34a",
+    "path": "images/coc-fankit/Building_CC_Capital_Hall_9.png",
+    "git_sha": "6f121e8a8c778cb1a702a5bc1c2cdd7c2e5f22e9",
+    "approved": true
+  },
+  {
+    "id": "town_halls/town_hall_12",
+    "repo": "Anubhav1603/clash-of-clans-assets",
+    "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+    "path": "Townhalls/Home Base/Town_Hall_level_12.png",
+    "git_sha": "a500126f963803be31ef751f918867f32f676e50",
+    "approved": false
+  },
+  {
+    "id": "town_halls/town_hall_13",
+    "repo": "Anubhav1603/clash-of-clans-assets",
+    "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+    "path": "Townhalls/Home Base/Town_Hall_level_13.png",
+    "git_sha": "d961189bd833ab6e902a375b3c76c07162511dc8",
+    "approved": false
+  },
+  {
+    "id": "town_halls/town_hall_14",
+    "repo": "Anubhav1603/clash-of-clans-assets",
+    "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+    "path": "Townhalls/Home Base/Town_Hall_level_14.png",
+    "git_sha": "fb363d1f620939a5ad89e9e1cb4f1dbd178fe89f",
+    "approved": false
+  },
+  {
+    "id": "town_halls/town_hall_15",
+    "repo": "Anubhav1603/clash-of-clans-assets",
+    "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+    "path": "Townhalls/Home Base/Town_Hall_level_15.png",
+    "git_sha": "82e2a1ed81084585983506ebc0efa7767fe0a5e5",
+    "approved": false
+  },
+  {
+    "id": "town_halls/town_hall_16",
+    "repo": "Anubhav1603/clash-of-clans-assets",
+    "ref": "6e229ba1ea3cbd8d3374e6a29f7b6ea5d0c5a502",
+    "path": "Townhalls/Home Base/Town_Hall_level_16.png",
+    "git_sha": "51a91fd6696b108fa6a5a761b5747f15dad08f06",
+    "approved": false
+  }
+]

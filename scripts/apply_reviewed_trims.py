@@ -37,6 +37,7 @@ def run(root,check_only):
     out=root/"reports/quality-stage2"
     evidence=json.loads((out/"audit.json").read_text())
     by_id={r["id"]:r for r in evidence["assets"]}
+    archived={r["id"]:r for r in json.loads((out/"corrections.json").read_text())["assets"]} if (out/"corrections.json").exists() else {}
     rows=[]
     sheet=Image.new("RGB",(764,len(APPROVED)*212+28),"#e5e9e7")
     d=ImageDraw.Draw(sheet)
@@ -44,11 +45,14 @@ def run(root,check_only):
     for a in manifest["files"]:
         if a["id"] not in APPROVED:continue
         raw=(root/a["original"]).read_bytes()
-        assert hashlib.sha256(raw).hexdigest()==a["sha256"]==by_id[a["id"]]["sha256"],a["id"]
+        assert hashlib.sha256(raw).hexdigest()==a["sha256"],a["id"]
+        superseded=a["sha256"]!=by_id[a["id"]]["sha256"]
+        if superseded:
+            assert check_only and a.get("quality_upgrade",{}).get("previous",{}).get("sha256")==by_id[a["id"]]["sha256"],"Historical crop source replaced without reviewed provenance"
         with Image.open(io.BytesIO(raw)) as opened:
             original=ImageOps.exif_transpose(opened).convert("RGBA")
         assert list(original.size)==a["dimensions"]
-        assert list(original.getchannel("A").getbbox())==by_id[a["id"]]["alpha_bbox"]
+        if not superseded:assert list(original.getchannel("A").getbbox())==by_id[a["id"]]["alpha_bbox"]
         assert "transparent_padding" in by_id[a["id"]]["flags"]
         crop=bounds(original)
         cropped=original.crop(crop)
@@ -82,7 +86,8 @@ def run(root,check_only):
             if not check_only:dest.write_bytes(data)
             else:assert dest.read_bytes()==data,vpath
         row={"id":a["id"],"before":list(original.size),"after":list(cropped.size),"crop":list(crop),"removed_pixels":original.width*original.height-cropped.width*cropped.height,"removed_visible_pixels":0,"updated_web_paths":list(outputs),"trimmed_web":path}
-        rows.append(row)
+        # Keep the stage-2 report historical; current crop and outputs above are still verified.
+        rows.append(archived[a["id"]] if superseded else row)
         y=28+(len(rows)-1)*212
         d.text((8,y),a["id"]+"   "+str(original.size)+" -> "+str(cropped.size),fill="#18211e")
         for i,(im,bg) in enumerate([(original,"#202529"),(cropped,"#202529"),(original,"#f4f4f4"),(cropped,"#f4f4f4")]):
