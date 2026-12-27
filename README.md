@@ -17,9 +17,9 @@ All generated paths use descriptive **English lowercase snake_case** names. Nume
 | Small website icon | `web/troops/ice_golem_icon-64.webp` |
 | Normal website icon | `web/troops/ice_golem_icon-128.webp` |
 
-For the web, 64, 128, 256 and 512 px variants are produced when the source image is large enough; tiny images are never upscaled. Source content is preserved unchanged in `originals/` in its original encoding and format (including PNG when applicable), while `web/` uses compressed WebP.
+For the web, 64, 128, 256 and 512 px variants are produced when the source image is large enough; tiny images are never upscaled. Source content is preserved unchanged in `originals/` in its original encoding and format (including PNG when applicable), while `web/` uses compressed WebP. The unsuffixed WebP is 128 px or native size for smaller images. Every asset also has a `-full.webp` at native resolution, referenced as `full_web` in the manifest. Existing size-specific URLs remain stable.
 
-Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `kind`, `level` (for hall images), `original`, `web`, `variants`, image dimensions, checksum, and the original upstream path and link. The stable website asset ID uses the same category and slug, for example `troops/ice_golem_icon` and `town_halls/town_hall_19`. Display names may be refined without changing those identifiers.
+Every entry in `manifest.json` contains `id`, `slug`, `category`, `name_en`, `kind`, `level` (for hall images), `original`, `web`, `full_web`, `variants`, image dimensions, checksum, and the original upstream path and link. The stable website asset ID uses the same category and slug, for example `troops/ice_golem_icon` and `town_halls/town_hall_19`. Display names may be refined without changing those identifiers.
 
 ### Scope
 
@@ -41,4 +41,4 @@ Clash of Clans game artwork © Supercell. CoCImage is an unofficial fan project 
 
 ## Developer website
 
-The static Astro + TypeScript catalog lives in [`site/`](site/). See [website setup and deployment](site/README.md) for local development and Vercel configuration. The site reads the existing manifest and links directly to the repository images; it does not deploy game artwork to Vercel. Asset sync is unchanged.
+The static Astro + TypeScript catalog lives in [`site/`](site/). See [website setup and deployment](site/README.md) for local development and Vercel configuration. The site reads the existing manifest and links directly to the repository images; it does not deploy game artwork to Vercel. The local stage-1 quality migration (`python scripts/optimize_native.py`) never downloads or replaces originals. Do not run the legacy upstream sync until manually reviewed overrides are protected.

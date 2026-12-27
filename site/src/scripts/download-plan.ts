@@ -1,17 +1,18 @@
 export interface DownloadAsset {
   id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];defaultPixels:number;sha256:string;
-  original:string;web:string;variants:Record<string,string>;sizes:Record<string,number>;
+  original:string;web:string;full_web:string;variants:Record<string,string>;sizes:Record<string,number>;
 }
-export type DownloadFormat='default'|'original'|'all'|'64'|'128'|'256'|'512';
+export type DownloadFormat='default'|'full'|'original'|'all'|'64'|'128'|'256'|'512';
 export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
   const files=new Map<string,number>();
   const entries:{asset:DownloadAsset;paths:string[];fallback:boolean}[]=[];
   let missing=0,substituted=0;
   for(const asset of assets){
     let paths:string[]=[];let usedFallback=false;
-    if(format==='all')paths=[asset.original,asset.web,...Object.values(asset.variants)];
+    if(format==='all')paths=[asset.original,asset.web,asset.full_web,...Object.values(asset.variants)];
     else if(format==='original')paths=[asset.original];
     else if(format==='default')paths=[asset.web];
+    else if(format==='full')paths=[asset.full_web];
     else if(asset.variants[format])paths=[asset.variants[format]];
     else {
       const requested=Number(format);
@@ -19,7 +20,8 @@ export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
       // Default WebP may be identical to a generated variant. Use its actual
       // longest edge, not the original's dimensions.
       const native=asset.defaultPixels;
-      if(native<=requested&&(!smaller||native>smaller))paths=[asset.web];
+      if(Math.max(...asset.dimensions)<=requested&&Math.max(...asset.dimensions)>Math.max(smaller||0,native))paths=[asset.full_web];
+      else if(native<=requested&&(!smaller||native>smaller))paths=[asset.web];
       else if(smaller)paths=[asset.variants[String(smaller)]];
       else {
         const smallest=Object.keys(asset.variants).map(Number).filter(Number.isFinite).sort((a,b)=>a-b)[0];

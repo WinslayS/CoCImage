@@ -53,6 +53,7 @@ try{
   assert.equal(await page.locator('#selected-count').textContent(),'1 selected');
   await page.locator('[data-id="troops/ice_golem_icon"] [data-asset-link]').click();
   await page.waitForSelector('#asset-dialog [data-asset-detail]');
+  assert.match(await page.locator('#asset-dialog [data-current-url]').inputValue(),/ice_golem_icon-full\.webp$/);
   await page.locator('#asset-dialog [data-variant]').last().click();
   assert.match(await page.locator('#asset-dialog [data-current-url]').inputValue(),/originals\/troops\/ice_golem_icon/);
   await page.keyboard.press('Escape');
@@ -67,6 +68,11 @@ try{
   const result=await download;const bytes=await readFile(await result.path());const zipped=unzipSync(new Uint8Array(bytes));
   assert.deepEqual(Object.keys(zipped),['web/troops/ice_golem_icon-128.webp']);
   assert.deepEqual(Buffer.from(zipped['web/troops/ice_golem_icon-128.webp']),await readFile(resolve(root,'web/troops/ice_golem_icon-128.webp')));
+  await page.locator('#download-format').selectOption('full');
+  const fullDownload=page.waitForEvent('download');await page.locator('#download-zip').click();
+  const fullZip=unzipSync(new Uint8Array(await readFile(await (await fullDownload).path())));
+  assert.deepEqual(Object.keys(fullZip),['web/troops/ice_golem_icon-full.webp']);
+  assert.deepEqual(Buffer.from(fullZip['web/troops/ice_golem_icon-full.webp']),await readFile(resolve(root,'web/troops/ice_golem_icon-full.webp')));
   await page.locator('#download-format').selectOption('512');
   await page.waitForFunction(()=>document.querySelector('#download-summary').textContent.includes('closest available quality'));
   assert(await page.locator('#download-zip').isEnabled());
@@ -82,6 +88,19 @@ try{
   await page.goto(base+'/category/resources/');
   await page.waitForSelector('#catalog-refine');
   assert.match(await page.locator('[data-id="resources/shiny_ore"] img').getAttribute('src'),/shiny_ore\.webp$/);
+  const ore=page.locator('[data-id="resources/shiny_ore"] img[data-src]');
+  assert(!(await ore.getAttribute('srcset')).includes('-64.webp'),'Small preview still uses 64px');
+  const retina=await browser.newContext({viewport:{width:1440,height:900},deviceScaleFactor:2});
+  try{
+    await retina.route('https://raw.githubusercontent.com/WinslayS/CoCImage/main/**',async route=>{
+      const p=decodeURIComponent(new URL(route.request().url()).pathname.split('/').slice(4).join('/'));
+      try{await route.fulfill({body:await readFile(resolve(root,p)),contentType:'image/webp'});}catch{await route.abort();}
+    });
+    const high=await retina.newPage();await high.goto(base+'/category/troops/?q=ice+golem');
+    const icon=high.locator('[data-id="troops/ice_golem_icon"] img[data-src]');
+    await icon.waitFor({state:'visible'});
+    await high.waitForFunction(()=>document.querySelector('[data-id="troops/ice_golem_icon"] img[data-src]')?.currentSrc.includes('-full.webp'));
+  }finally{await retina.close();}
   await page.goto(base+'/category/heroes/');
   await page.waitForSelector('#catalog-refine');
   assert.equal(await page.locator('#selected-count').textContent(),'1 selected');

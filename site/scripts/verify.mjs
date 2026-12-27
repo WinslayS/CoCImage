@@ -24,9 +24,12 @@ for(const a of manifest.files){
   assert(existsSync(join(dist,route)),'Missing asset route '+route);
   const html=readFileSync(join(dist,route),'utf8');
   assert(html.includes('data-asset-detail')&&html.includes('raw.githubusercontent.com/WinslayS/CoCImage/main/'),'Broken detail '+route);
-  for(const p of [a.original,a.web,...Object.values(a.variants)]){
+  for(const p of [a.original,a.web,a.full_web,...Object.values(a.variants)]){
     assert(/^(originals|web)\//.test(p)&&statSync(join(root,p)).isFile(),'Missing image '+p);expected.add(p);assert.equal(byId.get(a.id).sizes[p],statSync(join(root,p)).size,'Indexed size mismatch: '+p);
   }
+  assert.equal(byId.get(a.id).full_web,a.full_web,'Full WebP missing from export');
+  assert.equal(byId.get(a.id).defaultPixels,Math.min(Math.max(...a.dimensions),128),'Unexpected default resolution: '+a.id);
+  assert(html.includes('WebP · full size'),'Missing full-size option');
   assert(existsSync(join(dist,'category',a.category.replaceAll('_','-'),'index.html')),'Missing category');
 }
 for(const p of ['index.html','docs/index.html','robots.txt','sitemap.xml','404.html'])assert(existsSync(join(dist,p)),'Missing '+p);
