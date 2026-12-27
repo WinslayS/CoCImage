@@ -190,7 +190,7 @@ dialog[open]:not(#category-dialog){animation:dialog-in 200ms cubic-bezier(.2,.8,
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;transition:none!important;animation:none!important}}
 
 /* Asset navigation and inspection. Zoom changes only the preview transform. */
-.standalone>.back-link{display:inline-flex;min-height:44px;padding:10px 15px;margin-bottom:24px;color:var(--text);font-size:13px;font-weight:600;white-space:normal;max-width:100%;text-align:left}
+.standalone>.back-link{display:inline-flex;min-height:48px;padding:12px 16px;animation:none;margin-bottom:24px;color:var(--text);font-size:13px;font-weight:600;white-space:normal;max-width:100%;text-align:left}
 .standalone>.back-link:hover{color:var(--accent);border-color:var(--accent)}
 .detail-art[data-zoom-stage]{position:relative;min-width:0;isolation:isolate;touch-action:pan-y pinch-zoom}
 .detail-art[data-zoom-stage]:focus-visible{outline:2px solid var(--focus);outline-offset:3px}

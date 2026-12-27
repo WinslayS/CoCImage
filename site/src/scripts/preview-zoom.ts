@@ -20,7 +20,7 @@ function setup(detail:HTMLElement){
   const abort=new AbortController(),signal=abort.signal;
   const pointers=new Map<number,Point>();
   let zoom=MIN,x=0,y=0;
-  const ready=()=>img.complete&&img.naturalWidth>0;
+  const ready=()=>img.complete&&img.naturalWidth>0&&img.currentSrc===img.src;
   function paint(){
     const available=ready();
     const limitX=Math.max(0,(img.offsetWidth*zoom-stage.clientWidth)/2);
@@ -35,7 +35,7 @@ function setup(detail:HTMLElement){
     plus.disabled=!available||zoom>=MAX;
     resetButton.disabled=!available||zoom<=MIN;
     value.textContent=zoom<=MIN?'Fit':Math.round(zoom*100)+'%';
-    hint.textContent=zoom>MIN?'Drag to move':'Zoom to inspect';
+    hint.textContent=zoom>MIN?'Drag to move':matchMedia('(pointer:coarse)').matches?'Tap + to zoom':'Double-click or + to zoom';
   }
   function stopPointers(){
     for(const id of pointers.keys())if(stage.hasPointerCapture(id))stage.releasePointerCapture(id);

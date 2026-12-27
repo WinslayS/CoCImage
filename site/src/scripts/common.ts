@@ -38,9 +38,8 @@ document.addEventListener('click',async event=>{
   if(variant){
     const detail=variant.closest<HTMLElement>('[data-asset-detail]');const url=variant.dataset.variant;const filename=variant.dataset.filename;
     if(!detail||!url||!filename)return;
-    resetPreviewZoom(detail);
     detail.querySelectorAll<HTMLButtonElement>('[data-variant]').forEach(b=>{b.classList.toggle('active',b===variant);b.setAttribute('aria-pressed',String(b===variant));});
-    const img=detail.querySelector<HTMLImageElement>('[data-detail-image]');const px=detail.querySelector<HTMLElement>('[data-pixel-size]');if(px)px.textContent='Loading preview…';if(img){img.src=url;if(img.complete)detailDimensions(img);}
+    const img=detail.querySelector<HTMLImageElement>('[data-detail-image]');const px=detail.querySelector<HTMLElement>('[data-pixel-size]');if(px)px.textContent='Loading preview…';if(img){img.src=url;resetPreviewZoom(detail);if(img.complete)detailDimensions(img);}
     const download=detail.querySelector<HTMLAnchorElement>('[data-current-download]');if(download){download.href=url;download.dataset.download=filename;}
     const copyButton=detail.querySelector<HTMLButtonElement>('[data-current-copy]');if(copyButton)copyButton.dataset.copy=url;
     const field=detail.querySelector<HTMLInputElement>('[data-current-url]');if(field)field.value=url;

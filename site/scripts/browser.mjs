@@ -112,6 +112,7 @@ try{
   const back=page.locator('.back-link');
   assert(await back.isVisible());
   assert.equal(await back.getAttribute('href'),'/category/battle-ui/');
+  await page.waitForFunction(()=>document.querySelector('.back-link')?.getBoundingClientRect().height>=44);
   assert((await back.boundingBox()).height>=44,'Back button too small');
   assert(!(await page.locator('[data-modal-permalink]').isVisible()),'Duplicate asset-page link on standalone page');
   const stage=page.locator('[data-zoom-stage]');
@@ -122,8 +123,8 @@ try{
   const bounds=await stage.boundingBox();
   await page.mouse.move(bounds.x+bounds.width/2,bounds.y+bounds.height/2);
   await page.mouse.down();await page.mouse.move(bounds.x+bounds.width/2+40,bounds.y+bounds.height/2+20,{steps:4});await page.mouse.up();
-  const transform=await stage.locator('img').evaluate(el=>el.style.transform);
-  assert(!transform.startsWith('translate(0px,0px)'),'Zoomed image did not pan');
+  const pan=await stage.locator('img').evaluate(el=>{const m=new DOMMatrix(getComputedStyle(el).transform);return Math.abs(m.m41)+Math.abs(m.m42);});
+  assert(pan>1,'Zoomed image did not pan');
   await zoomOut.click();
   assert.equal(await stage.getAttribute('data-zoom-level'),'1.5');
   await page.locator('[data-zoom-reset]').click();
@@ -137,6 +138,7 @@ try{
   assert.equal(await stage.getAttribute('data-zoom-level'),'1','Variant change did not reset zoom');
   await page.locator('[data-variant]').filter({hasText:'WebP · trimmed'}).click();
   await page.setViewportSize({width:390,height:844});
+  await page.waitForFunction(()=>document.querySelector('[data-zoom-stage]')?.dataset.zoomReady==='true');
   await zoomIn.click();
   assert.equal(await stage.getAttribute('data-zoom-level'),'1.5');
   assert(await page.evaluate(()=>document.documentElement.scrollWidth<=window.innerWidth),'Zoom caused mobile horizontal overflow');
