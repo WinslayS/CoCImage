@@ -3,12 +3,12 @@
     "assets": 618,
     "native_at_least_1024": 19,
     "variants_1024": 17,
-    "indexed_files": 3355,
+    "indexed_files": 3382,
     "resolution_bands": {
-      "under_128": 130,
-      "128_to_255": 226,
-      "256_to_511": 189,
-      "512_to_1023": 63,
+      "under_128": 106,
+      "128_to_255": 244,
+      "256_to_511": 190,
+      "512_to_1023": 68,
       "1024_plus": 10
     },
     "notes": "Bands describe measured nonzero-alpha content dimensions, not visual fidelity or provenance. Sized variants never upscale. Source canvas retained in full_web."
@@ -20575,51 +20575,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c152f039ab5e9e6ca8f7bd3f00d015d19644105009d73779e7bad95653853cfc"
+        "reviewed_replacement": true,
+        "source_sha256": "a2c28538fc5a35892ef66218a54a2ad255c6914cb5b7e6fec4e6670e7a90a61f"
       },
       "variant_1024": null
     },
@@ -20629,51 +20633,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "ae27747c6e8e86bfc967e42e78e4738626353cea56020be9957ce6a4b21336e8"
+        "reviewed_replacement": true,
+        "source_sha256": "f83aec0f3c90ced4e0df43a3827aa40330c5de8b325449b4f82824eae4874e5c"
       },
       "variant_1024": null
     },
@@ -20683,51 +20691,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "028053b51f091c7f3a63e56c856f1792d9235f17c8ea72d41b1c27316d76f1d2"
+        "reviewed_replacement": true,
+        "source_sha256": "95b21de25b0422a5b3020f5a4967c19bbd68410255f1f20ebced24f477cb6b24"
       },
       "variant_1024": null
     },
@@ -20737,51 +20749,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c67360c27c479a7a80a14da4a9b2bd49285ba9596cc73670e98f83db7647cd22"
+        "reviewed_replacement": true,
+        "source_sha256": "fcb1b2bfc83439c768cd4db7b459cefb1e145a1fa5619d779ebbefb3a2e85a03"
       },
       "variant_1024": null
     },
@@ -20791,51 +20807,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "3ad78607ca88b2558adfd9557e677189abeacb3ce8f1f3b5085f8104214d9597"
+        "reviewed_replacement": true,
+        "source_sha256": "a011e935e6585ba25e95d105d25895e464de8917d3ace977d474379b9b58d345"
       },
       "variant_1024": null
     },
@@ -20845,42 +20865,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -20888,12 +20908,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "355956654cddad260382e34cbf1c98d91d8422fac9f1976f10653d4d7c2a6cc0"
+        "reviewed_replacement": true,
+        "source_sha256": "b10859064cf87d2ede055e19e553bef716584c8e0cd19aab5a291c13ae66844a"
       },
       "variant_1024": null
     },
@@ -20903,55 +20923,59 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            114,
-            139
+            375,
+            461
           ],
           "content_bbox": [
-            2,
-            2,
-            111,
-            136
+            0,
+            0,
+            375,
+            461
           ],
           "content_dimensions": [
-            109,
-            134
+            375,
+            461
           ],
-          "content_bbox_fraction": 0.921747,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            114,
-            139
+            375,
+            461
           ],
           "content_bbox": [
-            2,
-            2,
-            111,
-            136
+            0,
+            0,
+            375,
+            461
           ],
           "content_dimensions": [
-            109,
-            134
+            375,
+            461
           ],
-          "content_bbox_fraction": 0.921747,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
             52,
             64
           ],
           "128": [
-            105,
+            104,
             128
+          ],
+          "256": [
+            208,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "b1d261a1b03b28beaa010cbc2175f9f8e009f1a7863cba1b488b5698428c0621"
+        "reviewed_replacement": true,
+        "source_sha256": "db0661fb81c869aea4b17ff87b15b7629637dcf704b1654da64ba913f91e084f"
       },
       "variant_1024": null
     },
@@ -20961,42 +20985,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21004,12 +21028,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "93fcec769f64b62c55ed901be96616d92cfc5742740be9b4cd5fc1ad95d4ca77"
+        "reviewed_replacement": true,
+        "source_sha256": "46115fce1263962992dc408cc99f7b2fd193a9b51d4da0d10bc1b39bf94a51d1"
       },
       "variant_1024": null
     },
@@ -21019,51 +21043,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            81,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            78,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.891975,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            81,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            78,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.891975,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            96,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "86de61fa7b6a543dc01965da86aba9cce4fafc636f0539f7a87e0f68a0c746aa"
+        "reviewed_replacement": true,
+        "source_sha256": "bcab8a0c131b818a1e60e7515b1b2d8c8c4a544fca1ea7e1189f84bb8b7ef770"
       },
       "variant_1024": null
     },
@@ -21073,51 +21101,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            160,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            158,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            156,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965758,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            160,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            158,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            156,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965758,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            49,
             64
+          ],
+          "128": [
+            97,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "da50519acc2a4086db71497a6ecb0d11cc334083b5613481d2a4e14ab7f841c6"
+        "reviewed_replacement": true,
+        "source_sha256": "bb117bfd2d748dd6a0b8d9602b02e7796d3f56487c7a83db518e10506abd6130"
       },
       "variant_1024": null
     },
@@ -21127,51 +21159,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            157,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            116
+            2,
+            2,
+            155,
+            211
           ],
           "content_dimensions": [
-            77,
-            113
+            153,
+            209
           ],
-          "content_bbox_fraction": 0.888401,
+          "content_bbox_fraction": 0.965285,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            157,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            116
+            2,
+            2,
+            155,
+            211
           ],
           "content_dimensions": [
-            77,
-            113
+            153,
+            209
           ],
-          "content_bbox_fraction": 0.888401,
+          "content_bbox_fraction": 0.965285,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            95,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "9e0a14140552ca0b1b64fe91090aaeafed8ef06a661e70e33b9085b25c2fc859"
+        "reviewed_replacement": true,
+        "source_sha256": "6f0d5c080a7b2d4c2ec631277a1802da079ac019355df79253d588f66472b46e"
       },
       "variant_1024": null
     },
@@ -21181,51 +21217,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            96,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "7a1bad1eda82a95bf81c4cce76f44c2fc60f919499096d3741e485b5fc7a4829"
+        "reviewed_replacement": true,
+        "source_sha256": "4ce023cfaa5c843b2ae8c7e71cdbfb55c140ab6693882b303e8c598d959b46b1"
       },
       "variant_1024": null
     },
@@ -21235,55 +21275,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            190,
+            251
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            190,
+            251
           ],
           "content_dimensions": [
-            96,
-            127
+            190,
+            251
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            190,
+            251
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            190,
+            251
           ],
           "content_dimensions": [
-            96,
-            127
+            190,
+            251
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            49,
+            48,
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8fea5c77f4ed5d1455b158e74751db586c691aeefb852df558f9305d35e3456a"
+        "reviewed_replacement": true,
+        "source_sha256": "ad4454118242c728dca7b18f77a9dc8032d34ebd3a83c591ee6af402a157a9fd"
       },
       "variant_1024": null
     },
@@ -21293,42 +21333,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21336,12 +21376,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "7f3b3087b641ef3dc91430f1630f9f5190191823e71b7f3d7f98aeefb687a7cf"
+        "reviewed_replacement": true,
+        "source_sha256": "63c68cd95d92dca19e1a2ac6bceec82069daf3c639d1b7898a918ccc8ff24c00"
       },
       "variant_1024": null
     },
@@ -21351,42 +21391,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21394,12 +21434,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c8ef86dc44d349d409dee59fa299dca731a98d9d6e08ca2f0ed1bbf80e243db3"
+        "reviewed_replacement": true,
+        "source_sha256": "10db70d3fde3ace1bbdc00a9d0f88f3242184dc02f15b2f10325f1c544d42b95"
       },
       "variant_1024": null
     },
@@ -21409,42 +21449,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21452,12 +21492,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8f958d3de0115239f90bea8048996a3f706972e030bf1e89d6dfc742410d4592"
+        "reviewed_replacement": true,
+        "source_sha256": "3a78f0a02c3087f17e1ed14f510fbdf931d9cf76a5d6ad19516cca0cda0573fc"
       },
       "variant_1024": null
     },
@@ -21467,42 +21507,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21510,12 +21550,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "914f3da6980718aa2a1368752522497e577104bd75b91514c4f4cfdb997c4955"
+        "reviewed_replacement": true,
+        "source_sha256": "4b696129ff4ce3d69b2e99b4a277549b362f0c2e019f913d93e9e22544e0122b"
       },
       "variant_1024": null
     },
@@ -21795,51 +21835,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            94,
-            116
+            185,
+            231
           ],
           "content_bbox": [
-            2,
-            2,
-            91,
-            114
+            0,
+            0,
+            185,
+            231
           ],
           "content_dimensions": [
-            89,
-            112
+            185,
+            231
           ],
-          "content_bbox_fraction": 0.91416,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            94,
-            116
+            185,
+            231
           ],
           "content_bbox": [
-            2,
-            2,
-            91,
-            114
+            0,
+            0,
+            185,
+            231
           ],
           "content_dimensions": [
-            89,
-            112
+            185,
+            231
           ],
-          "content_bbox_fraction": 0.91416,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            52,
+            51,
             64
+          ],
+          "128": [
+            103,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "2232da270679247ed2096b751f41787bec62e720942ffe7cf9e385fa3a90f00c"
+        "reviewed_replacement": true,
+        "source_sha256": "dd8bdc6a3fc1ff218e2339a88c92bd11200fde8dbb019fe1402bc86258fc5b8e"
       },
       "variant_1024": null
     },
@@ -21849,42 +21893,42 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -21892,12 +21936,12 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "64e1b9f729a91c0f739895bdc93878134b72f4fad553854eccc0fba872ec8781"
+        "reviewed_replacement": true,
+        "source_sha256": "ca4ea6df322b6fe45ec03ec0665fccd692be0422542d9a9f74b467f5f1bfa09f"
       },
       "variant_1024": null
     },
@@ -21907,51 +21951,55 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            111,
-            96
+            212,
+            184
           ],
           "content_bbox": [
-            2,
-            2,
-            108,
-            94
+            0,
+            0,
+            212,
+            184
           ],
           "content_dimensions": [
-            106,
-            92
+            212,
+            184
           ],
-          "content_bbox_fraction": 0.915165,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            111,
-            96
+            212,
+            184
           ],
           "content_bbox": [
-            2,
-            2,
-            108,
-            94
+            0,
+            0,
+            212,
+            184
           ],
           "content_dimensions": [
-            106,
-            92
+            212,
+            184
           ],
-          "content_bbox_fraction": 0.915165,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             64,
-            55
+            56
+          ],
+          "128": [
+            128,
+            111
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8766f65d095ed47bbe5d67802e0dbcd0e54bfd9456366ca237778ec00422a932"
+        "reviewed_replacement": true,
+        "source_sha256": "bfe244efaaa4f70eb8e8d0cb9c20e178b8943e749c9d773abec50f8e2fadc2e6"
       },
       "variant_1024": null
     },
@@ -22123,51 +22171,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            102,
-            100
+            631,
+            615
           ],
           "content_bbox": [
-            3,
-            3,
-            100,
-            97
+            0,
+            0,
+            631,
+            615
           ],
           "content_dimensions": [
-            97,
-            94
+            631,
+            615
           ],
-          "content_bbox_fraction": 0.893922,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            102,
-            100
+            631,
+            615
           ],
           "content_bbox": [
-            3,
-            3,
-            100,
-            97
+            0,
+            0,
+            631,
+            615
           ],
           "content_dimensions": [
-            97,
-            94
+            631,
+            615
           ],
-          "content_bbox_fraction": 0.893922,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            63
+            62
+          ],
+          "128": [
+            128,
+            125
+          ],
+          "256": [
+            256,
+            250
+          ],
+          "512": [
+            512,
+            499
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "03ec767edc9198da7ba58c79ffdaf2783871244f725939bfc14131db4364b1ed"
+        "reviewed_replacement": true,
+        "source_sha256": "6430bd55882e7d8bf86817cfb12b66050ff7d6e3b6108c2d724b2733addd61c0"
       },
       "variant_1024": null
     },
@@ -22177,51 +22237,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            104
+            620,
+            647
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            101
+            0,
+            0,
+            620,
+            647
           ],
           "content_dimensions": [
-            95,
-            98
+            620,
+            647
           ],
-          "content_bbox_fraction": 0.895192,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            104
+            620,
+            647
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            101
+            0,
+            0,
+            620,
+            647
           ],
           "content_dimensions": [
-            95,
-            98
+            620,
+            647
           ],
-          "content_bbox_fraction": 0.895192,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            62,
+            61,
             64
+          ],
+          "128": [
+            123,
+            128
+          ],
+          "256": [
+            245,
+            256
+          ],
+          "512": [
+            491,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "53b10d3db0e0c90e1b72de0a8726bd38830be42e7231079f81422162383d38bf"
+        "reviewed_replacement": true,
+        "source_sha256": "b2d6d6a1c1f3c091e3d408e8441e6fdfc97e084bc3d2f589ce92fe72e2ce58c7"
       },
       "variant_1024": null
     },
@@ -22339,51 +22411,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            105,
-            100
+            649,
+            612
           ],
           "content_bbox": [
-            2,
-            2,
-            103,
-            97
+            0,
+            0,
+            649,
+            612
           ],
           "content_dimensions": [
-            101,
-            95
+            649,
+            612
           ],
-          "content_bbox_fraction": 0.91381,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            105,
-            100
+            649,
+            612
           ],
           "content_bbox": [
-            2,
-            2,
-            103,
-            97
+            0,
+            0,
+            649,
+            612
           ],
           "content_dimensions": [
-            101,
-            95
+            649,
+            612
           ],
-          "content_bbox_fraction": 0.91381,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            61
+            60
+          ],
+          "128": [
+            128,
+            121
+          ],
+          "256": [
+            256,
+            241
+          ],
+          "512": [
+            512,
+            483
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "61c94ab7945a463680025804979f75c9c3dd0884bcedf85ddef67af1e43bd507"
+        "reviewed_replacement": true,
+        "source_sha256": "75353c27df0b9d44f6dc8b80c7932c60a69a1683ed307506dcf22a21c5d31545"
       },
       "variant_1024": null
     },
@@ -22393,51 +22477,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            103,
-            107
+            618,
+            652
           ],
           "content_bbox": [
-            3,
-            3,
-            101,
-            104
+            0,
+            0,
+            618,
+            652
           ],
           "content_dimensions": [
-            98,
-            101
+            618,
+            652
           ],
-          "content_bbox_fraction": 0.898104,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            103,
-            107
+            618,
+            652
           ],
           "content_bbox": [
-            3,
-            3,
-            101,
-            104
+            0,
+            0,
+            618,
+            652
           ],
           "content_dimensions": [
-            98,
-            101
+            618,
+            652
           ],
-          "content_bbox_fraction": 0.898104,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            62,
+            61,
             64
+          ],
+          "128": [
+            121,
+            128
+          ],
+          "256": [
+            243,
+            256
+          ],
+          "512": [
+            485,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "aa120b4ae574ba98df0937c5aba95c41249cb8fbdf54df633752dbd480e2890a"
+        "reviewed_replacement": true,
+        "source_sha256": "b3f9d8a521ad2e4fa151fefc1dd12419594e15e497c3043a1a22c56b5a9d7347"
       },
       "variant_1024": null
     },
@@ -22501,51 +22597,63 @@
         "source_format": "webp",
         "source": {
           "dimensions": [
-            104,
-            84
+            699,
+            553
           ],
           "content_bbox": [
-            2,
-            3,
-            101,
-            81
+            0,
+            0,
+            699,
+            553
           ],
           "content_dimensions": [
-            99,
-            78
+            699,
+            553
           ],
-          "content_bbox_fraction": 0.883929,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            104,
-            84
+            699,
+            553
           ],
           "content_bbox": [
-            2,
-            3,
-            101,
-            81
+            0,
+            0,
+            699,
+            553
           ],
           "content_dimensions": [
-            99,
-            78
+            699,
+            553
           ],
-          "content_bbox_fraction": 0.883929,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            52
+            51
+          ],
+          "128": [
+            128,
+            101
+          ],
+          "256": [
+            256,
+            203
+          ],
+          "512": [
+            512,
+            405
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "1299108059f95b36bc838c5646fc8e1f0ba735ffb05b4c9e335157d465bd7494"
+        "reviewed_replacement": true,
+        "source_sha256": "6244d561c76742c931811bcfaef517188edc0fe31789617c110dfa3ea81634d4"
       },
       "variant_1024": null
     },

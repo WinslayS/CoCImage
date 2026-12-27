@@ -28360,71 +28360,97 @@
       "name_en": "Book Of Building",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/book_of_building.webp",
-      "source_display_name": "book of building",
+      "source_path": "images/magic-items/books/book-of-building.png",
+      "source_display_name": "book-of-building",
       "original": "originals/magic_items/book_of_building.webp",
       "web": "web/magic_items/book_of_building.webp",
       "variants": {
-        "64": "web/magic_items/book_of_building-64.webp"
+        "64": "web/magic_items/book_of_building-64.webp",
+        "128": "web/magic_items/book_of_building-128.webp"
       },
       "dimensions": [
-        100,
-        125
+        190,
+        239
       ],
-      "bytes": 5476,
-      "sha256": "c152f039ab5e9e6ca8f7bd3f00d015d19644105009d73779e7bad95653853cfc",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_building.webp",
+      "bytes": 35118,
+      "sha256": "a2c28538fc5a35892ef66218a54a2ad255c6914cb5b7e6fec4e6670e7a90a61f",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/books/book-of-building.png",
       "full_web": "web/magic_items/book_of_building-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c152f039ab5e9e6ca8f7bd3f00d015d19644105009d73779e7bad95653853cfc"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "a2c28538fc5a35892ef66218a54a2ad255c6914cb5b7e6fec4e6670e7a90a61f"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            125
+          ],
+          "bytes": 5476,
+          "sha256": "c152f039ab5e9e6ca8f7bd3f00d015d19644105009d73779e7bad95653853cfc",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_building.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "4ea41a106801eae465793a735fdf1587253f2b540cb04f56629625328291283f",
+        "source_dimensions": [
+          190,
+          239
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/book_of_everything",
@@ -28433,71 +28459,97 @@
       "name_en": "Book Of Everything",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/book_of_everything.webp",
-      "source_display_name": "book of everything",
+      "source_path": "images/magic-items/books/book-of-everything.png",
+      "source_display_name": "book-of-everything",
       "original": "originals/magic_items/book_of_everything.webp",
       "web": "web/magic_items/book_of_everything.webp",
       "variants": {
-        "64": "web/magic_items/book_of_everything-64.webp"
+        "64": "web/magic_items/book_of_everything-64.webp",
+        "128": "web/magic_items/book_of_everything-128.webp"
       },
       "dimensions": [
-        100,
-        125
+        190,
+        239
       ],
-      "bytes": 5458,
-      "sha256": "ae27747c6e8e86bfc967e42e78e4738626353cea56020be9957ce6a4b21336e8",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_everything.webp",
+      "bytes": 34446,
+      "sha256": "f83aec0f3c90ced4e0df43a3827aa40330c5de8b325449b4f82824eae4874e5c",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/books/book-of-everything.png",
       "full_web": "web/magic_items/book_of_everything-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "ae27747c6e8e86bfc967e42e78e4738626353cea56020be9957ce6a4b21336e8"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "f83aec0f3c90ced4e0df43a3827aa40330c5de8b325449b4f82824eae4874e5c"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            125
+          ],
+          "bytes": 5458,
+          "sha256": "ae27747c6e8e86bfc967e42e78e4738626353cea56020be9957ce6a4b21336e8",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_everything.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "c2f2131c95043e7fc2c1f4268e0bc34d27ec15e18bd443d42bbac11441423b1f",
+        "source_dimensions": [
+          190,
+          239
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/book_of_fighting",
@@ -28506,71 +28558,97 @@
       "name_en": "Book Of Fighting",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/book_of_fighting.webp",
-      "source_display_name": "book of fighting",
+      "source_path": "images/magic-items/books/book-of-fighting.png",
+      "source_display_name": "book-of-fighting",
       "original": "originals/magic_items/book_of_fighting.webp",
       "web": "web/magic_items/book_of_fighting.webp",
       "variants": {
-        "64": "web/magic_items/book_of_fighting-64.webp"
+        "64": "web/magic_items/book_of_fighting-64.webp",
+        "128": "web/magic_items/book_of_fighting-128.webp"
       },
       "dimensions": [
-        100,
-        125
+        190,
+        239
       ],
-      "bytes": 5290,
-      "sha256": "028053b51f091c7f3a63e56c856f1792d9235f17c8ea72d41b1c27316d76f1d2",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_fighting.webp",
+      "bytes": 33026,
+      "sha256": "95b21de25b0422a5b3020f5a4967c19bbd68410255f1f20ebced24f477cb6b24",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/books/book-of-fighting.png",
       "full_web": "web/magic_items/book_of_fighting-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "028053b51f091c7f3a63e56c856f1792d9235f17c8ea72d41b1c27316d76f1d2"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "95b21de25b0422a5b3020f5a4967c19bbd68410255f1f20ebced24f477cb6b24"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            125
+          ],
+          "bytes": 5290,
+          "sha256": "028053b51f091c7f3a63e56c856f1792d9235f17c8ea72d41b1c27316d76f1d2",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_fighting.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "672d9bee6252509410e23a2d27464b321d9bd7d802745933e94f4d396de1f69b",
+        "source_dimensions": [
+          190,
+          239
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/book_of_heroes",
@@ -28579,71 +28657,97 @@
       "name_en": "Book Of Heroes",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/book_of_heroes.webp",
-      "source_display_name": "book of heroes",
+      "source_path": "images/magic-items/books/book-of-heroes.png",
+      "source_display_name": "book-of-heroes",
       "original": "originals/magic_items/book_of_heroes.webp",
       "web": "web/magic_items/book_of_heroes.webp",
       "variants": {
-        "64": "web/magic_items/book_of_heroes-64.webp"
+        "64": "web/magic_items/book_of_heroes-64.webp",
+        "128": "web/magic_items/book_of_heroes-128.webp"
       },
       "dimensions": [
-        100,
-        125
+        190,
+        239
       ],
-      "bytes": 5536,
-      "sha256": "c67360c27c479a7a80a14da4a9b2bd49285ba9596cc73670e98f83db7647cd22",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_heroes.webp",
+      "bytes": 34774,
+      "sha256": "fcb1b2bfc83439c768cd4db7b459cefb1e145a1fa5619d779ebbefb3a2e85a03",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/books/book-of-heroes.png",
       "full_web": "web/magic_items/book_of_heroes-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c67360c27c479a7a80a14da4a9b2bd49285ba9596cc73670e98f83db7647cd22"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "fcb1b2bfc83439c768cd4db7b459cefb1e145a1fa5619d779ebbefb3a2e85a03"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            125
+          ],
+          "bytes": 5536,
+          "sha256": "c67360c27c479a7a80a14da4a9b2bd49285ba9596cc73670e98f83db7647cd22",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_heroes.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "89ad006067b75661bfbad699bba3db9aa4bd3831be9795d31cf6bfee29ff695e",
+        "source_dimensions": [
+          190,
+          239
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/book_of_spells",
@@ -28652,71 +28756,97 @@
       "name_en": "Book Of Spells",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/book_of_spells.webp",
-      "source_display_name": "book of spells",
+      "source_path": "images/magic-items/books/book-of-spells.png",
+      "source_display_name": "book-of-spells",
       "original": "originals/magic_items/book_of_spells.webp",
       "web": "web/magic_items/book_of_spells.webp",
       "variants": {
-        "64": "web/magic_items/book_of_spells-64.webp"
+        "64": "web/magic_items/book_of_spells-64.webp",
+        "128": "web/magic_items/book_of_spells-128.webp"
       },
       "dimensions": [
-        100,
-        125
+        190,
+        239
       ],
-      "bytes": 5234,
-      "sha256": "3ad78607ca88b2558adfd9557e677189abeacb3ce8f1f3b5085f8104214d9597",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_spells.webp",
+      "bytes": 32552,
+      "sha256": "a011e935e6585ba25e95d105d25895e464de8917d3ace977d474379b9b58d345",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/books/book-of-spells.png",
       "full_web": "web/magic_items/book_of_spells-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            125
+            190,
+            239
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            122
+            0,
+            0,
+            190,
+            239
           ],
           "content_dimensions": [
-            95,
-            119
+            190,
+            239
           ],
-          "content_bbox_fraction": 0.9044,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             51,
             64
+          ],
+          "128": [
+            102,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "3ad78607ca88b2558adfd9557e677189abeacb3ce8f1f3b5085f8104214d9597"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "a011e935e6585ba25e95d105d25895e464de8917d3ace977d474379b9b58d345"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            125
+          ],
+          "bytes": 5234,
+          "sha256": "3ad78607ca88b2558adfd9557e677189abeacb3ce8f1f3b5085f8104214d9597",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/book_of_spells.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "660d28867d3b123f7e88aadb379ab35865cada4be7f047004ffac9b3b8d68ac0",
+        "source_dimensions": [
+          190,
+          239
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/builder_potion",
@@ -28725,8 +28855,8 @@
       "name_en": "Builder Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/builder_potion.webp",
-      "source_display_name": "builder potion",
+      "source_path": "images/magic-items/potions/builder-potion.png",
+      "source_display_name": "builder-potion",
       "original": "originals/magic_items/builder_potion.webp",
       "web": "web/magic_items/builder_potion.webp",
       "variants": {
@@ -28734,53 +28864,53 @@
         "128": "web/magic_items/builder_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6964,
-      "sha256": "355956654cddad260382e34cbf1c98d91d8422fac9f1976f10653d4d7c2a6cc0",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/builder_potion.webp",
+      "bytes": 44834,
+      "sha256": "b10859064cf87d2ede055e19e553bef716584c8e0cd19aab5a291c13ae66844a",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/builder-potion.png",
       "full_web": "web/magic_items/builder_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -28788,13 +28918,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "355956654cddad260382e34cbf1c98d91d8422fac9f1976f10653d4d7c2a6cc0"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "b10859064cf87d2ede055e19e553bef716584c8e0cd19aab5a291c13ae66844a"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6964,
+          "sha256": "355956654cddad260382e34cbf1c98d91d8422fac9f1976f10653d4d7c2a6cc0",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/builder_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "a7b795f0fac74a95c34ffa0b5b8cd689b9911a8b4ed0402ba20d6e2e815940f3",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/builder_star_jar",
@@ -28803,76 +28954,102 @@
       "name_en": "Builder Star Jar",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/builder_star_jar.webp",
-      "source_display_name": "builder star jar",
+      "source_path": "images/magic-items/utilities/builder-star-jar.png",
+      "source_display_name": "builder-star-jar",
       "original": "originals/magic_items/builder_star_jar.webp",
       "web": "web/magic_items/builder_star_jar.webp",
       "variants": {
         "64": "web/magic_items/builder_star_jar-64.webp",
-        "128": "web/magic_items/builder_star_jar-128.webp"
+        "128": "web/magic_items/builder_star_jar-128.webp",
+        "256": "web/magic_items/builder_star_jar-256.webp"
       },
       "dimensions": [
-        114,
-        139
+        375,
+        461
       ],
-      "bytes": 8852,
-      "sha256": "b1d261a1b03b28beaa010cbc2175f9f8e009f1a7863cba1b488b5698428c0621",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/builder_star_jar.webp",
+      "bytes": 139202,
+      "sha256": "db0661fb81c869aea4b17ff87b15b7629637dcf704b1654da64ba913f91e084f",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/utilities/builder-star-jar.png",
       "full_web": "web/magic_items/builder_star_jar-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            114,
-            139
+            375,
+            461
           ],
           "content_bbox": [
-            2,
-            2,
-            111,
-            136
+            0,
+            0,
+            375,
+            461
           ],
           "content_dimensions": [
-            109,
-            134
+            375,
+            461
           ],
-          "content_bbox_fraction": 0.921747,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            114,
-            139
+            375,
+            461
           ],
           "content_bbox": [
-            2,
-            2,
-            111,
-            136
+            0,
+            0,
+            375,
+            461
           ],
           "content_dimensions": [
-            109,
-            134
+            375,
+            461
           ],
-          "content_bbox_fraction": 0.921747,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "128_to_255",
-        "max_variant_px": 128,
+        "resolution_band": "256_to_511",
+        "max_variant_px": 256,
         "variant_dimensions": {
           "64": [
             52,
             64
           ],
           "128": [
-            105,
+            104,
             128
+          ],
+          "256": [
+            208,
+            256
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "b1d261a1b03b28beaa010cbc2175f9f8e009f1a7863cba1b488b5698428c0621"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "db0661fb81c869aea4b17ff87b15b7629637dcf704b1654da64ba913f91e084f"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            114,
+            139
+          ],
+          "bytes": 8852,
+          "sha256": "b1d261a1b03b28beaa010cbc2175f9f8e009f1a7863cba1b488b5698428c0621",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/builder_star_jar.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "b06a44bd66273e7488eefde3bc1d62bd5535e92066408ad6897761ec4a5c0407",
+        "source_dimensions": [
+          375,
+          461
+        ],
+        "effective_gain": 3.44,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/clock_tower_potion",
@@ -28881,8 +29058,8 @@
       "name_en": "Clock Tower Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/clock_tower_potion.webp",
-      "source_display_name": "clock tower potion",
+      "source_path": "images/magic-items/potions/clock-tower-potion.png",
+      "source_display_name": "clock-tower-potion",
       "original": "originals/magic_items/clock_tower_potion.webp",
       "web": "web/magic_items/clock_tower_potion.webp",
       "variants": {
@@ -28890,53 +29067,53 @@
         "128": "web/magic_items/clock_tower_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6828,
-      "sha256": "93fcec769f64b62c55ed901be96616d92cfc5742740be9b4cd5fc1ad95d4ca77",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/clock_tower_potion.webp",
+      "bytes": 41038,
+      "sha256": "46115fce1263962992dc408cc99f7b2fd193a9b51d4da0d10bc1b39bf94a51d1",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/clock-tower-potion.png",
       "full_web": "web/magic_items/clock_tower_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -28944,13 +29121,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "93fcec769f64b62c55ed901be96616d92cfc5742740be9b4cd5fc1ad95d4ca77"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "46115fce1263962992dc408cc99f7b2fd193a9b51d4da0d10bc1b39bf94a51d1"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6828,
+          "sha256": "93fcec769f64b62c55ed901be96616d92cfc5742740be9b4cd5fc1ad95d4ca77",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/clock_tower_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "b2527393cf543d2c3015bb0109664563cd901b7e86046ccb524c93a5cb0d38b5",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/hammer_of_building",
@@ -28959,71 +29157,97 @@
       "name_en": "Hammer Of Building",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/hammer_of_building.webp",
-      "source_display_name": "hammer of building",
+      "source_path": "images/magic-items/hammers/hammer-of-building.png",
+      "source_display_name": "hammer-of-building",
       "original": "originals/magic_items/hammer_of_building.webp",
       "web": "web/magic_items/hammer_of_building.webp",
       "variants": {
-        "64": "web/magic_items/hammer_of_building-64.webp"
+        "64": "web/magic_items/hammer_of_building-64.webp",
+        "128": "web/magic_items/hammer_of_building-128.webp"
       },
       "dimensions": [
-        83,
-        118
+        159,
+        211
       ],
-      "bytes": 3740,
-      "sha256": "86de61fa7b6a543dc01965da86aba9cce4fafc636f0539f7a87e0f68a0c746aa",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_building.webp",
+      "bytes": 26362,
+      "sha256": "bcab8a0c131b818a1e60e7515b1b2d8c8c4a544fca1ea7e1189f84bb8b7ef770",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/hammers/hammer-of-building.png",
       "full_web": "web/magic_items/hammer_of_building-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            81,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            78,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.891975,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            81,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            78,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.891975,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            96,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "86de61fa7b6a543dc01965da86aba9cce4fafc636f0539f7a87e0f68a0c746aa"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "bcab8a0c131b818a1e60e7515b1b2d8c8c4a544fca1ea7e1189f84bb8b7ef770"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            83,
+            118
+          ],
+          "bytes": 3740,
+          "sha256": "86de61fa7b6a543dc01965da86aba9cce4fafc636f0539f7a87e0f68a0c746aa",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_building.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "e304c47e8f9966df4c1e733839c4029e6cbf2b37d68f8261780b36bb8ea56f16",
+        "source_dimensions": [
+          164,
+          212
+        ],
+        "effective_gain": 1.866,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/hammer_of_fighting",
@@ -29032,71 +29256,97 @@
       "name_en": "Hammer Of Fighting",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/hammer_of_fighting.webp",
-      "source_display_name": "hammer of fighting",
+      "source_path": "images/magic-items/hammers/hammer-of-fighting.png",
+      "source_display_name": "hammer-of-fighting",
       "original": "originals/magic_items/hammer_of_fighting.webp",
       "web": "web/magic_items/hammer_of_fighting.webp",
       "variants": {
-        "64": "web/magic_items/hammer_of_fighting-64.webp"
+        "64": "web/magic_items/hammer_of_fighting-64.webp",
+        "128": "web/magic_items/hammer_of_fighting-128.webp"
       },
       "dimensions": [
-        83,
-        118
+        160,
+        211
       ],
-      "bytes": 3630,
-      "sha256": "da50519acc2a4086db71497a6ecb0d11cc334083b5613481d2a4e14ab7f841c6",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_fighting.webp",
+      "bytes": 26182,
+      "sha256": "bb117bfd2d748dd6a0b8d9602b02e7796d3f56487c7a83db518e10506abd6130",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/hammers/hammer-of-fighting.png",
       "full_web": "web/magic_items/hammer_of_fighting-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            160,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            158,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            156,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965758,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            160,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            158,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            156,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965758,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            49,
             64
+          ],
+          "128": [
+            97,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "da50519acc2a4086db71497a6ecb0d11cc334083b5613481d2a4e14ab7f841c6"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "bb117bfd2d748dd6a0b8d9602b02e7796d3f56487c7a83db518e10506abd6130"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            83,
+            118
+          ],
+          "bytes": 3630,
+          "sha256": "da50519acc2a4086db71497a6ecb0d11cc334083b5613481d2a4e14ab7f841c6",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_fighting.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "b96930ff1e4af08f4a9b43c3f81639dc343d82cee38b26b29bf506303a99149d",
+        "source_dimensions": [
+          164,
+          212
+        ],
+        "effective_gain": 1.866,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/hammer_of_heroes",
@@ -29105,71 +29355,97 @@
       "name_en": "Hammer Of Heroes",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/hammer_of_heroes.webp",
-      "source_display_name": "hammer of heroes",
+      "source_path": "images/magic-items/hammers/hammer-of-heroes.png",
+      "source_display_name": "hammer-of-heroes",
       "original": "originals/magic_items/hammer_of_heroes.webp",
       "web": "web/magic_items/hammer_of_heroes.webp",
       "variants": {
-        "64": "web/magic_items/hammer_of_heroes-64.webp"
+        "64": "web/magic_items/hammer_of_heroes-64.webp",
+        "128": "web/magic_items/hammer_of_heroes-128.webp"
       },
       "dimensions": [
-        83,
-        118
+        157,
+        211
       ],
-      "bytes": 3746,
-      "sha256": "9e0a14140552ca0b1b64fe91090aaeafed8ef06a661e70e33b9085b25c2fc859",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_heroes.webp",
+      "bytes": 25654,
+      "sha256": "6f0d5c080a7b2d4c2ec631277a1802da079ac019355df79253d588f66472b46e",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/hammers/hammer-of-heroes.png",
       "full_web": "web/magic_items/hammer_of_heroes-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            157,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            116
+            2,
+            2,
+            155,
+            211
           ],
           "content_dimensions": [
-            77,
-            113
+            153,
+            209
           ],
-          "content_bbox_fraction": 0.888401,
+          "content_bbox_fraction": 0.965285,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            157,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            116
+            2,
+            2,
+            155,
+            211
           ],
           "content_dimensions": [
-            77,
-            113
+            153,
+            209
           ],
-          "content_bbox_fraction": 0.888401,
+          "content_bbox_fraction": 0.965285,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            95,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "9e0a14140552ca0b1b64fe91090aaeafed8ef06a661e70e33b9085b25c2fc859"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "6f0d5c080a7b2d4c2ec631277a1802da079ac019355df79253d588f66472b46e"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            83,
+            118
+          ],
+          "bytes": 3746,
+          "sha256": "9e0a14140552ca0b1b64fe91090aaeafed8ef06a661e70e33b9085b25c2fc859",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_heroes.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "a531b50f9d8f96ada905bbadc4997e081614b7072e87c0a048b3b4706307fa87",
+        "source_dimensions": [
+          164,
+          212
+        ],
+        "effective_gain": 1.85,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/hammer_of_spells",
@@ -29178,71 +29454,97 @@
       "name_en": "Hammer Of Spells",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/hammer_of_spells.webp",
-      "source_display_name": "hammer of spells",
+      "source_path": "images/magic-items/hammers/hammer-of-spells.png",
+      "source_display_name": "hammer-of-spells",
       "original": "originals/magic_items/hammer_of_spells.webp",
       "web": "web/magic_items/hammer_of_spells.webp",
       "variants": {
-        "64": "web/magic_items/hammer_of_spells-64.webp"
+        "64": "web/magic_items/hammer_of_spells-64.webp",
+        "128": "web/magic_items/hammer_of_spells-128.webp"
       },
       "dimensions": [
-        83,
-        118
+        159,
+        211
       ],
-      "bytes": 3530,
-      "sha256": "7a1bad1eda82a95bf81c4cce76f44c2fc60f919499096d3741e485b5fc7a4829",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_spells.webp",
+      "bytes": 24508,
+      "sha256": "4ce023cfaa5c843b2ae8c7e71cdbfb55c140ab6693882b303e8c598d959b46b1",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/hammers/hammer-of-spells.png",
       "full_web": "web/magic_items/hammer_of_spells-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            83,
-            118
+            159,
+            211
           ],
           "content_bbox": [
-            3,
-            3,
-            80,
-            115
+            2,
+            2,
+            157,
+            211
           ],
           "content_dimensions": [
-            77,
-            112
+            155,
+            209
           ],
-          "content_bbox_fraction": 0.880539,
+          "content_bbox_fraction": 0.965603,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            45,
+            48,
             64
+          ],
+          "128": [
+            96,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "7a1bad1eda82a95bf81c4cce76f44c2fc60f919499096d3741e485b5fc7a4829"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "4ce023cfaa5c843b2ae8c7e71cdbfb55c140ab6693882b303e8c598d959b46b1"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            83,
+            118
+          ],
+          "bytes": 3530,
+          "sha256": "7a1bad1eda82a95bf81c4cce76f44c2fc60f919499096d3741e485b5fc7a4829",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hammer_of_spells.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "ccab47830a66bed1bac8337f15752cbc4bbe085c1fc65201ae9f551c829da54b",
+        "source_dimensions": [
+          164,
+          212
+        ],
+        "effective_gain": 1.866,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/hero_potion",
@@ -29251,8 +29553,8 @@
       "name_en": "Hero Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/hero_potion.webp",
-      "source_display_name": "hero potion",
+      "source_path": "images/magic-items/potions/hero-potion.png",
+      "source_display_name": "hero-potion",
       "original": "originals/magic_items/hero_potion.webp",
       "web": "web/magic_items/hero_potion.webp",
       "variants": {
@@ -29260,67 +29562,88 @@
         "128": "web/magic_items/hero_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        190,
+        251
       ],
-      "bytes": 6918,
-      "sha256": "8fea5c77f4ed5d1455b158e74751db586c691aeefb852df558f9305d35e3456a",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hero_potion.webp",
+      "bytes": 45036,
+      "sha256": "ad4454118242c728dca7b18f77a9dc8032d34ebd3a83c591ee6af402a157a9fd",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/hero-potion.png",
       "full_web": "web/magic_items/hero_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            190,
+            251
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            190,
+            251
           ],
           "content_dimensions": [
-            96,
-            127
+            190,
+            251
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            190,
+            251
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            190,
+            251
           ],
           "content_dimensions": [
-            96,
-            127
+            190,
+            251
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            49,
+            48,
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8fea5c77f4ed5d1455b158e74751db586c691aeefb852df558f9305d35e3456a"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "ad4454118242c728dca7b18f77a9dc8032d34ebd3a83c591ee6af402a157a9fd"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6918,
+          "sha256": "8fea5c77f4ed5d1455b158e74751db586c691aeefb852df558f9305d35e3456a",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/hero_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "2b4b7b2e9063cfceb3062cd5be88f10e08f158329de50d3294939161138822da",
+        "source_dimensions": [
+          190,
+          251
+        ],
+        "effective_gain": 1.976,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/pet_potion",
@@ -29329,8 +29652,8 @@
       "name_en": "Pet Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/pet_potion.webp",
-      "source_display_name": "pet potion",
+      "source_path": "images/magic-items/potions/pet-potion.png",
+      "source_display_name": "pet-potion",
       "original": "originals/magic_items/pet_potion.webp",
       "web": "web/magic_items/pet_potion.webp",
       "variants": {
@@ -29338,53 +29661,53 @@
         "128": "web/magic_items/pet_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6824,
-      "sha256": "7f3b3087b641ef3dc91430f1630f9f5190191823e71b7f3d7f98aeefb687a7cf",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/pet_potion.webp",
+      "bytes": 41316,
+      "sha256": "63c68cd95d92dca19e1a2ac6bceec82069daf3c639d1b7898a918ccc8ff24c00",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/pet-potion.png",
       "full_web": "web/magic_items/pet_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -29392,13 +29715,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "7f3b3087b641ef3dc91430f1630f9f5190191823e71b7f3d7f98aeefb687a7cf"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "63c68cd95d92dca19e1a2ac6bceec82069daf3c639d1b7898a918ccc8ff24c00"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6824,
+          "sha256": "7f3b3087b641ef3dc91430f1630f9f5190191823e71b7f3d7f98aeefb687a7cf",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/pet_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "decbda487e135f692930cebdf20c0e188f5185cf9893b9fd986b3dd573b59bda",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/power_potion",
@@ -29407,8 +29751,8 @@
       "name_en": "Power Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/power_potion.webp",
-      "source_display_name": "power potion",
+      "source_path": "images/magic-items/potions/power-potion.png",
+      "source_display_name": "power-potion",
       "original": "originals/magic_items/power_potion.webp",
       "web": "web/magic_items/power_potion.webp",
       "variants": {
@@ -29416,53 +29760,53 @@
         "128": "web/magic_items/power_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6922,
-      "sha256": "c8ef86dc44d349d409dee59fa299dca731a98d9d6e08ca2f0ed1bbf80e243db3",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/power_potion.webp",
+      "bytes": 44634,
+      "sha256": "10db70d3fde3ace1bbdc00a9d0f88f3242184dc02f15b2f10325f1c544d42b95",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/power-potion.png",
       "full_web": "web/magic_items/power_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -29470,13 +29814,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "c8ef86dc44d349d409dee59fa299dca731a98d9d6e08ca2f0ed1bbf80e243db3"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "10db70d3fde3ace1bbdc00a9d0f88f3242184dc02f15b2f10325f1c544d42b95"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6922,
+          "sha256": "c8ef86dc44d349d409dee59fa299dca731a98d9d6e08ca2f0ed1bbf80e243db3",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/power_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "bb445d9ee9eb0885643b401c92b8571c1aa539478d51a26dcf28d484ef25695b",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/research_potion",
@@ -29485,8 +29850,8 @@
       "name_en": "Research Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/research_potion.webp",
-      "source_display_name": "research potion",
+      "source_path": "images/magic-items/potions/research-potion.png",
+      "source_display_name": "research-potion",
       "original": "originals/magic_items/research_potion.webp",
       "web": "web/magic_items/research_potion.webp",
       "variants": {
@@ -29494,53 +29859,53 @@
         "128": "web/magic_items/research_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6678,
-      "sha256": "8f958d3de0115239f90bea8048996a3f706972e030bf1e89d6dfc742410d4592",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/research_potion.webp",
+      "bytes": 42220,
+      "sha256": "3a78f0a02c3087f17e1ed14f510fbdf931d9cf76a5d6ad19516cca0cda0573fc",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/research-potion.png",
       "full_web": "web/magic_items/research_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -29548,13 +29913,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8f958d3de0115239f90bea8048996a3f706972e030bf1e89d6dfc742410d4592"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "3a78f0a02c3087f17e1ed14f510fbdf931d9cf76a5d6ad19516cca0cda0573fc"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6678,
+          "sha256": "8f958d3de0115239f90bea8048996a3f706972e030bf1e89d6dfc742410d4592",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/research_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "91feecc8039a641464f1581d189c0c091caf11a40310610e26f23922ac641246",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/resource_potion",
@@ -29563,8 +29949,8 @@
       "name_en": "Resource Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/resource_potion.webp",
-      "source_display_name": "resource potion",
+      "source_path": "images/magic-items/potions/resource-potion.png",
+      "source_display_name": "resource-potion",
       "original": "originals/magic_items/resource_potion.webp",
       "web": "web/magic_items/resource_potion.webp",
       "variants": {
@@ -29572,53 +29958,53 @@
         "128": "web/magic_items/resource_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 6802,
-      "sha256": "914f3da6980718aa2a1368752522497e577104bd75b91514c4f4cfdb997c4955",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/resource_potion.webp",
+      "bytes": 45516,
+      "sha256": "4b696129ff4ce3d69b2e99b4a277549b362f0c2e019f913d93e9e22544e0122b",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/resource-potion.png",
       "full_web": "web/magic_items/resource_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -29626,13 +30012,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "914f3da6980718aa2a1368752522497e577104bd75b91514c4f4cfdb997c4955"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "4b696129ff4ce3d69b2e99b4a277549b362f0c2e019f913d93e9e22544e0122b"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 6802,
+          "sha256": "914f3da6980718aa2a1368752522497e577104bd75b91514c4f4cfdb997c4955",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/resource_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "552c60bec6cc346c22146003d7c7df53283781f349078f3c58779fcdd9d36bf6",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/rune_of_builder_elixir",
@@ -30006,71 +30413,97 @@
       "name_en": "Shovel Of Obstacles",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/shovel_of_obstacles.webp",
-      "source_display_name": "shovel of obstacles",
+      "source_path": "images/magic-items/utilities/shovel-of-obstacles.png",
+      "source_display_name": "shovel-of-obstacles",
       "original": "originals/magic_items/shovel_of_obstacles.webp",
       "web": "web/magic_items/shovel_of_obstacles.webp",
       "variants": {
-        "64": "web/magic_items/shovel_of_obstacles-64.webp"
+        "64": "web/magic_items/shovel_of_obstacles-64.webp",
+        "128": "web/magic_items/shovel_of_obstacles-128.webp"
       },
       "dimensions": [
-        94,
-        116
+        185,
+        231
       ],
-      "bytes": 4648,
-      "sha256": "2232da270679247ed2096b751f41787bec62e720942ffe7cf9e385fa3a90f00c",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/shovel_of_obstacles.webp",
+      "bytes": 32954,
+      "sha256": "dd8bdc6a3fc1ff218e2339a88c92bd11200fde8dbb019fe1402bc86258fc5b8e",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/utilities/shovel-of-obstacles.png",
       "full_web": "web/magic_items/shovel_of_obstacles-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            94,
-            116
+            185,
+            231
           ],
           "content_bbox": [
-            2,
-            2,
-            91,
-            114
+            0,
+            0,
+            185,
+            231
           ],
           "content_dimensions": [
-            89,
-            112
+            185,
+            231
           ],
-          "content_bbox_fraction": 0.91416,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            94,
-            116
+            185,
+            231
           ],
           "content_bbox": [
-            2,
-            2,
-            91,
-            114
+            0,
+            0,
+            185,
+            231
           ],
           "content_dimensions": [
-            89,
-            112
+            185,
+            231
           ],
-          "content_bbox_fraction": 0.91416,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
-            52,
+            51,
             64
+          ],
+          "128": [
+            103,
+            128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "2232da270679247ed2096b751f41787bec62e720942ffe7cf9e385fa3a90f00c"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "dd8bdc6a3fc1ff218e2339a88c92bd11200fde8dbb019fe1402bc86258fc5b8e"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            94,
+            116
+          ],
+          "bytes": 4648,
+          "sha256": "2232da270679247ed2096b751f41787bec62e720942ffe7cf9e385fa3a90f00c",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/shovel_of_obstacles.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "d811f669e345d2f23a77ab18df97ec98a1d8dffb5502bea49dec5ac714366564",
+        "source_dimensions": [
+          185,
+          231
+        ],
+        "effective_gain": 2.062,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/super_potion",
@@ -30079,8 +30512,8 @@
       "name_en": "Super Potion",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/super_potion.webp",
-      "source_display_name": "super potion",
+      "source_path": "images/magic-items/potions/super-potion.png",
+      "source_display_name": "super-potion",
       "original": "originals/magic_items/super_potion.webp",
       "web": "web/magic_items/super_potion.webp",
       "variants": {
@@ -30088,53 +30521,53 @@
         "128": "web/magic_items/super_potion-128.webp"
       },
       "dimensions": [
-        101,
-        132
+        193,
+        254
       ],
-      "bytes": 7124,
-      "sha256": "64e1b9f729a91c0f739895bdc93878134b72f4fad553854eccc0fba872ec8781",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/super_potion.webp",
+      "bytes": 47452,
+      "sha256": "ca4ea6df322b6fe45ec03ec0665fccd692be0422542d9a9f74b467f5f1bfa09f",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/potions/super-potion.png",
       "full_web": "web/magic_items/super_potion-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            101,
-            132
+            193,
+            254
           ],
           "content_bbox": [
-            3,
-            3,
-            99,
-            130
+            0,
+            0,
+            193,
+            254
           ],
           "content_dimensions": [
-            96,
-            127
+            193,
+            254
           ],
-          "content_bbox_fraction": 0.914491,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
+        "resolution_band": "128_to_255",
         "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
@@ -30142,13 +30575,34 @@
             64
           ],
           "128": [
-            98,
+            97,
             128
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "64e1b9f729a91c0f739895bdc93878134b72f4fad553854eccc0fba872ec8781"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "ca4ea6df322b6fe45ec03ec0665fccd692be0422542d9a9f74b467f5f1bfa09f"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            101,
+            132
+          ],
+          "bytes": 7124,
+          "sha256": "64e1b9f729a91c0f739895bdc93878134b72f4fad553854eccc0fba872ec8781",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/super_potion.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "8d4ccfee74deb9722e57704ca6c01069de56dadf6921a1e91235b2fdc1fde954",
+        "source_dimensions": [
+          193,
+          254
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_items/wall_ring",
@@ -30157,71 +30611,97 @@
       "name_en": "Wall Ring",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_items/wall_ring.webp",
-      "source_display_name": "wall ring",
+      "source_path": "images/magic-items/utilities/wall-ring.png",
+      "source_display_name": "wall-ring",
       "original": "originals/magic_items/wall_ring.webp",
       "web": "web/magic_items/wall_ring.webp",
       "variants": {
-        "64": "web/magic_items/wall_ring-64.webp"
+        "64": "web/magic_items/wall_ring-64.webp",
+        "128": "web/magic_items/wall_ring-128.webp"
       },
       "dimensions": [
-        111,
-        96
+        212,
+        184
       ],
-      "bytes": 5014,
-      "sha256": "8766f65d095ed47bbe5d67802e0dbcd0e54bfd9456366ca237778ec00422a932",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/wall_ring.webp",
+      "bytes": 32176,
+      "sha256": "bfe244efaaa4f70eb8e8d0cb9c20e178b8943e749c9d773abec50f8e2fadc2e6",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/utilities/wall-ring.png",
       "full_web": "web/magic_items/wall_ring-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            111,
-            96
+            212,
+            184
           ],
           "content_bbox": [
-            2,
-            2,
-            108,
-            94
+            0,
+            0,
+            212,
+            184
           ],
           "content_dimensions": [
-            106,
-            92
+            212,
+            184
           ],
-          "content_bbox_fraction": 0.915165,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            111,
-            96
+            212,
+            184
           ],
           "content_bbox": [
-            2,
-            2,
-            108,
-            94
+            0,
+            0,
+            212,
+            184
           ],
           "content_dimensions": [
-            106,
-            92
+            212,
+            184
           ],
-          "content_bbox_fraction": 0.915165,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "128_to_255",
+        "max_variant_px": 128,
         "variant_dimensions": {
           "64": [
             64,
-            55
+            56
+          ],
+          "128": [
+            128,
+            111
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "8766f65d095ed47bbe5d67802e0dbcd0e54bfd9456366ca237778ec00422a932"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "bfe244efaaa4f70eb8e8d0cb9c20e178b8943e749c9d773abec50f8e2fadc2e6"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            111,
+            96
+          ],
+          "bytes": 5014,
+          "sha256": "8766f65d095ed47bbe5d67802e0dbcd0e54bfd9456366ca237778ec00422a932",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_items/wall_ring.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "dcabe4356a4a61a118e8762705d717b232c1fa9ce4434bbcdedc282b65d4dc63",
+        "source_dimensions": [
+          212,
+          184
+        ],
+        "effective_gain": 2.0,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_snacks/2x_battle_bake",
@@ -30449,71 +30929,107 @@
       "name_en": "Builder Bite",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_snacks/builder_bite.webp",
-      "source_display_name": "builder bite",
+      "source_path": "images/magic-items/snacks/builder-bite.png",
+      "source_display_name": "builder-bite",
       "original": "originals/magic_snacks/builder_bite.webp",
       "web": "web/magic_snacks/builder_bite.webp",
       "variants": {
-        "64": "web/magic_snacks/builder_bite-64.webp"
+        "64": "web/magic_snacks/builder_bite-64.webp",
+        "128": "web/magic_snacks/builder_bite-128.webp",
+        "256": "web/magic_snacks/builder_bite-256.webp",
+        "512": "web/magic_snacks/builder_bite-512.webp"
       },
       "dimensions": [
-        102,
-        100
+        631,
+        615
       ],
-      "bytes": 3998,
-      "sha256": "03ec767edc9198da7ba58c79ffdaf2783871244f725939bfc14131db4364b1ed",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/builder_bite.webp",
+      "bytes": 229596,
+      "sha256": "6430bd55882e7d8bf86817cfb12b66050ff7d6e3b6108c2d724b2733addd61c0",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/snacks/builder-bite.png",
       "full_web": "web/magic_snacks/builder_bite-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            102,
-            100
+            631,
+            615
           ],
           "content_bbox": [
-            3,
-            3,
-            100,
-            97
+            0,
+            0,
+            631,
+            615
           ],
           "content_dimensions": [
-            97,
-            94
+            631,
+            615
           ],
-          "content_bbox_fraction": 0.893922,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            102,
-            100
+            631,
+            615
           ],
           "content_bbox": [
-            3,
-            3,
-            100,
-            97
+            0,
+            0,
+            631,
+            615
           ],
           "content_dimensions": [
-            97,
-            94
+            631,
+            615
           ],
-          "content_bbox_fraction": 0.893922,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            63
+            62
+          ],
+          "128": [
+            128,
+            125
+          ],
+          "256": [
+            256,
+            250
+          ],
+          "512": [
+            512,
+            499
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "03ec767edc9198da7ba58c79ffdaf2783871244f725939bfc14131db4364b1ed"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "6430bd55882e7d8bf86817cfb12b66050ff7d6e3b6108c2d724b2733addd61c0"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            102,
+            100
+          ],
+          "bytes": 3998,
+          "sha256": "03ec767edc9198da7ba58c79ffdaf2783871244f725939bfc14131db4364b1ed",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/builder_bite.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "ef5200ea668f20a228cbe35e74ab19e2270f1ec55d4950de640dcaf528d2ac2e",
+        "source_dimensions": [
+          631,
+          615
+        ],
+        "effective_gain": 6.505,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_snacks/clan_castle_cake",
@@ -30522,71 +31038,107 @@
       "name_en": "Clan Castle Cake",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_snacks/clan_castle_cake.webp",
-      "source_display_name": "clan castle cake",
+      "source_path": "images/magic-items/snacks/clan-castle-cake.png",
+      "source_display_name": "clan-castle-cake",
       "original": "originals/magic_snacks/clan_castle_cake.webp",
       "web": "web/magic_snacks/clan_castle_cake.webp",
       "variants": {
-        "64": "web/magic_snacks/clan_castle_cake-64.webp"
+        "64": "web/magic_snacks/clan_castle_cake-64.webp",
+        "128": "web/magic_snacks/clan_castle_cake-128.webp",
+        "256": "web/magic_snacks/clan_castle_cake-256.webp",
+        "512": "web/magic_snacks/clan_castle_cake-512.webp"
       },
       "dimensions": [
-        100,
-        104
+        620,
+        647
       ],
-      "bytes": 4360,
-      "sha256": "53b10d3db0e0c90e1b72de0a8726bd38830be42e7231079f81422162383d38bf",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/clan_castle_cake.webp",
+      "bytes": 229728,
+      "sha256": "b2d6d6a1c1f3c091e3d408e8441e6fdfc97e084bc3d2f589ce92fe72e2ce58c7",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/snacks/clan-castle-cake.png",
       "full_web": "web/magic_snacks/clan_castle_cake-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            100,
-            104
+            620,
+            647
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            101
+            0,
+            0,
+            620,
+            647
           ],
           "content_dimensions": [
-            95,
-            98
+            620,
+            647
           ],
-          "content_bbox_fraction": 0.895192,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            100,
-            104
+            620,
+            647
           ],
           "content_bbox": [
-            3,
-            3,
-            98,
-            101
+            0,
+            0,
+            620,
+            647
           ],
           "content_dimensions": [
-            95,
-            98
+            620,
+            647
           ],
-          "content_bbox_fraction": 0.895192,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            62,
+            61,
             64
+          ],
+          "128": [
+            123,
+            128
+          ],
+          "256": [
+            245,
+            256
+          ],
+          "512": [
+            491,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "53b10d3db0e0c90e1b72de0a8726bd38830be42e7231079f81422162383d38bf"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "b2d6d6a1c1f3c091e3d408e8441e6fdfc97e084bc3d2f589ce92fe72e2ce58c7"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            100,
+            104
+          ],
+          "bytes": 4360,
+          "sha256": "53b10d3db0e0c90e1b72de0a8726bd38830be42e7231079f81422162383d38bf",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/clan_castle_cake.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "a5945958e49e28e1439d51f17756c3f400eb49ce6817cfb886727bf83f1cae43",
+        "source_dimensions": [
+          620,
+          647
+        ],
+        "effective_gain": 6.526,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_snacks/clan_castle_slice",
@@ -30742,71 +31294,107 @@
       "name_en": "Mighty Morsel",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_snacks/mighty_morsel.webp",
-      "source_display_name": "mighty morsel",
+      "source_path": "images/magic-items/snacks/mighty-morsel.png",
+      "source_display_name": "mighty-morsel",
       "original": "originals/magic_snacks/mighty_morsel.webp",
       "web": "web/magic_snacks/mighty_morsel.webp",
       "variants": {
-        "64": "web/magic_snacks/mighty_morsel-64.webp"
+        "64": "web/magic_snacks/mighty_morsel-64.webp",
+        "128": "web/magic_snacks/mighty_morsel-128.webp",
+        "256": "web/magic_snacks/mighty_morsel-256.webp",
+        "512": "web/magic_snacks/mighty_morsel-512.webp"
       },
       "dimensions": [
-        105,
-        100
+        649,
+        612
       ],
-      "bytes": 3654,
-      "sha256": "61c94ab7945a463680025804979f75c9c3dd0884bcedf85ddef67af1e43bd507",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/mighty_morsel.webp",
+      "bytes": 186856,
+      "sha256": "75353c27df0b9d44f6dc8b80c7932c60a69a1683ed307506dcf22a21c5d31545",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/snacks/mighty-morsel.png",
       "full_web": "web/magic_snacks/mighty_morsel-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            105,
-            100
+            649,
+            612
           ],
           "content_bbox": [
-            2,
-            2,
-            103,
-            97
+            0,
+            0,
+            649,
+            612
           ],
           "content_dimensions": [
-            101,
-            95
+            649,
+            612
           ],
-          "content_bbox_fraction": 0.91381,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            105,
-            100
+            649,
+            612
           ],
           "content_bbox": [
-            2,
-            2,
-            103,
-            97
+            0,
+            0,
+            649,
+            612
           ],
           "content_dimensions": [
-            101,
-            95
+            649,
+            612
           ],
-          "content_bbox_fraction": 0.91381,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            61
+            60
+          ],
+          "128": [
+            128,
+            121
+          ],
+          "256": [
+            256,
+            241
+          ],
+          "512": [
+            512,
+            483
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "61c94ab7945a463680025804979f75c9c3dd0884bcedf85ddef67af1e43bd507"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "75353c27df0b9d44f6dc8b80c7932c60a69a1683ed307506dcf22a21c5d31545"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            105,
+            100
+          ],
+          "bytes": 3654,
+          "sha256": "61c94ab7945a463680025804979f75c9c3dd0884bcedf85ddef67af1e43bd507",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/mighty_morsel.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "196491a09e84a54ed85fcef898ce1696d9d8dd6496a2488d95d1a77c07012a8f",
+        "source_dimensions": [
+          649,
+          612
+        ],
+        "effective_gain": 6.426,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_snacks/power_pancakes",
@@ -30815,71 +31403,107 @@
       "name_en": "Power Pancakes",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_snacks/power_pancakes.webp",
-      "source_display_name": "power pancakes",
+      "source_path": "images/magic-items/snacks/power-pancakes.png",
+      "source_display_name": "power-pancakes",
       "original": "originals/magic_snacks/power_pancakes.webp",
       "web": "web/magic_snacks/power_pancakes.webp",
       "variants": {
-        "64": "web/magic_snacks/power_pancakes-64.webp"
+        "64": "web/magic_snacks/power_pancakes-64.webp",
+        "128": "web/magic_snacks/power_pancakes-128.webp",
+        "256": "web/magic_snacks/power_pancakes-256.webp",
+        "512": "web/magic_snacks/power_pancakes-512.webp"
       },
       "dimensions": [
-        103,
-        107
+        618,
+        652
       ],
-      "bytes": 5676,
-      "sha256": "aa120b4ae574ba98df0937c5aba95c41249cb8fbdf54df633752dbd480e2890a",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/power_pancakes.webp",
+      "bytes": 253678,
+      "sha256": "b3f9d8a521ad2e4fa151fefc1dd12419594e15e497c3043a1a22c56b5a9d7347",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/snacks/power-pancakes.png",
       "full_web": "web/magic_snacks/power_pancakes-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            103,
-            107
+            618,
+            652
           ],
           "content_bbox": [
-            3,
-            3,
-            101,
-            104
+            0,
+            0,
+            618,
+            652
           ],
           "content_dimensions": [
-            98,
-            101
+            618,
+            652
           ],
-          "content_bbox_fraction": 0.898104,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            103,
-            107
+            618,
+            652
           ],
           "content_bbox": [
-            3,
-            3,
-            101,
-            104
+            0,
+            0,
+            618,
+            652
           ],
           "content_dimensions": [
-            98,
-            101
+            618,
+            652
           ],
-          "content_bbox_fraction": 0.898104,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
-            62,
+            61,
             64
+          ],
+          "128": [
+            121,
+            128
+          ],
+          "256": [
+            243,
+            256
+          ],
+          "512": [
+            485,
+            512
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "aa120b4ae574ba98df0937c5aba95c41249cb8fbdf54df633752dbd480e2890a"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "b3f9d8a521ad2e4fa151fefc1dd12419594e15e497c3043a1a22c56b5a9d7347"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            103,
+            107
+          ],
+          "bytes": 5676,
+          "sha256": "aa120b4ae574ba98df0937c5aba95c41249cb8fbdf54df633752dbd480e2890a",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/power_pancakes.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "ddf2ae682c77caeb0acf478311463f2a8a21204db14e4dbfc75f0a20f7fcce70",
+        "source_dimensions": [
+          618,
+          652
+        ],
+        "effective_gain": 6.306,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "magic_snacks/star_bonus_snack",
@@ -30961,71 +31585,107 @@
       "name_en": "Study Soup",
       "kind": "image",
       "level": null,
-      "source_path": "assets/magic_snacks/study_soup.webp",
-      "source_display_name": "study soup",
+      "source_path": "images/magic-items/snacks/study-soup.png",
+      "source_display_name": "study-soup",
       "original": "originals/magic_snacks/study_soup.webp",
       "web": "web/magic_snacks/study_soup.webp",
       "variants": {
-        "64": "web/magic_snacks/study_soup-64.webp"
+        "64": "web/magic_snacks/study_soup-64.webp",
+        "128": "web/magic_snacks/study_soup-128.webp",
+        "256": "web/magic_snacks/study_soup-256.webp",
+        "512": "web/magic_snacks/study_soup-512.webp"
       },
       "dimensions": [
-        104,
-        84
+        699,
+        553
       ],
-      "bytes": 3858,
-      "sha256": "1299108059f95b36bc838c5646fc8e1f0ba735ffb05b4c9e335157d465bd7494",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/study_soup.webp",
+      "bytes": 179288,
+      "sha256": "6244d561c76742c931811bcfaef517188edc0fe31789617c110dfa3ea81634d4",
+      "source": "https://github.com/chiefpansancolt/clash-of-clans-data/blob/7afaa0375e5865c04021836a3a4192ffcfea092d/images/magic-items/snacks/study-soup.png",
       "full_web": "web/magic_snacks/study_soup-full.webp",
       "quality": {
         "source_format": "webp",
         "source": {
           "dimensions": [
-            104,
-            84
+            699,
+            553
           ],
           "content_bbox": [
-            2,
-            3,
-            101,
-            81
+            0,
+            0,
+            699,
+            553
           ],
           "content_dimensions": [
-            99,
-            78
+            699,
+            553
           ],
-          "content_bbox_fraction": 0.883929,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            104,
-            84
+            699,
+            553
           ],
           "content_bbox": [
-            2,
-            3,
-            101,
-            81
+            0,
+            0,
+            699,
+            553
           ],
           "content_dimensions": [
-            99,
-            78
+            699,
+            553
           ],
-          "content_bbox_fraction": 0.883929,
+          "content_bbox_fraction": 1.0,
           "has_transparency": true
         },
         "sized_source_kind": "original",
-        "resolution_band": "under_128",
-        "max_variant_px": 64,
+        "resolution_band": "512_to_1023",
+        "max_variant_px": 512,
         "variant_dimensions": {
           "64": [
             64,
-            52
+            51
+          ],
+          "128": [
+            128,
+            101
+          ],
+          "256": [
+            256,
+            203
+          ],
+          "512": [
+            512,
+            405
           ]
         },
-        "reviewed_replacement": false,
-        "source_sha256": "1299108059f95b36bc838c5646fc8e1f0ba735ffb05b4c9e335157d465bd7494"
-      }
+        "reviewed_replacement": true,
+        "source_sha256": "6244d561c76742c931811bcfaef517188edc0fe31789617c110dfa3ea81634d4"
+      },
+      "quality_upgrade": {
+        "previous": {
+          "dimensions": [
+            104,
+            84
+          ],
+          "bytes": 3858,
+          "sha256": "1299108059f95b36bc838c5646fc8e1f0ba735ffb05b4c9e335157d465bd7494",
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/magic_snacks/study_soup.webp",
+          "revision": "55d8f612a6305e5c2cd14079be1d34b52aef6133"
+        },
+        "source_sha256": "8c131f5b94b1474e6ca275e9d0309209b3e7cbc8582b5cfebc53e97c783a35e7",
+        "source_dimensions": [
+          699,
+          553
+        ],
+        "effective_gain": 7.061,
+        "source_canvas_trimmed": true
+      },
+      "reviewed_import": true,
+      "source_notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
     },
     {
       "id": "pets/angry_jelly_icon",
