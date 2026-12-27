@@ -1,0 +1,1954 @@
+[
+  {
+    "id": "battle_ui/icon_hv_clan_games_medal",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/clan_games.png",
+    "git_sha": "2eecf54f1ba62c7873fb235c6cd6444b303b1cc7",
+    "rule": "explicit UI alias",
+    "status": "candidate",
+    "original_size": [
+      46,
+      70
+    ],
+    "candidate_size": [
+      84,
+      128
+    ],
+    "original_content": [
+      46,
+      70
+    ],
+    "candidate_content": [
+      84,
+      128
+    ],
+    "gain": 1.826,
+    "visual_delta": 0.1564,
+    "sha256": "b4dea7ce844faab7cceac492e8dde17bdf3100c9e69172237e24dc8ed00ee7fd",
+    "bytes": 16280,
+    "review_number": 2,
+    "target_id": "battle_ui/icon_hv_clan_games_medal",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_base/heroes/battle_copter_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/heroes/battle-copter/icon.png",
+    "git_sha": "91a9f71e774103b940b2297d99b6e07e1b6f973c",
+    "rule": "exact builder entity",
+    "status": "candidate",
+    "original_size": [
+      1474,
+      2033
+    ],
+    "candidate_size": [
+      3684,
+      3317
+    ],
+    "original_content": [
+      1474,
+      2033
+    ],
+    "candidate_content": [
+      3684,
+      3317
+    ],
+    "gain": 1.632,
+    "visual_delta": 0.1296,
+    "sha256": "1768d86bd26eb5358fff4dcbe8e6b9f3304007ea439be2f4c2722edc2045c22e",
+    "bytes": 987664,
+    "review_number": 3,
+    "target_id": "builder_base/heroes/battle_copter_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_base/heroes/battle_machine_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/heroes/battle-machine/icon.png",
+    "git_sha": "4db12a3d55fa9d9a5a2fb82c90ac02acef8c8801",
+    "rule": "exact builder entity",
+    "status": "candidate",
+    "original_size": [
+      1786,
+      2382
+    ],
+    "candidate_size": [
+      3653,
+      3492
+    ],
+    "original_content": [
+      1786,
+      2373
+    ],
+    "candidate_content": [
+      3650,
+      3483
+    ],
+    "gain": 1.468,
+    "visual_delta": 0.151,
+    "sha256": "2c831335388483fa93aed10014130c3a773b15a70c04ce0c49e30a08ad211989",
+    "bytes": 1289912,
+    "review_number": 4,
+    "target_id": "builder_base/heroes/battle_machine_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_base/troops/drop_ship_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Drop_Ship.png",
+    "git_sha": "f65906e9dec73518916c57858918d982b87d7187",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      355,
+      409
+    ],
+    "candidate_size": [
+      480,
+      555
+    ],
+    "original_content": [
+      349,
+      404
+    ],
+    "candidate_content": [
+      480,
+      555
+    ],
+    "gain": 1.374,
+    "visual_delta": 0.0074,
+    "sha256": "8fe03d95c775283643f679e2861c1bf3f5346dd6b8d414a3cdb3c31936a74aa2",
+    "bytes": 196557,
+    "review_number": 8,
+    "target_id": "builder_base/troops/drop_ship_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_base/troops/hog_glider_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Hog_Glider.png",
+    "git_sha": "f37f1f17671996b4b373f1175a9e7ec9c9c2248d",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      487,
+      257
+    ],
+    "candidate_size": [
+      598,
+      312
+    ],
+    "original_content": [
+      481,
+      251
+    ],
+    "candidate_content": [
+      598,
+      312
+    ],
+    "gain": 1.243,
+    "visual_delta": 0.0025,
+    "sha256": "df21f9b59faa364281922f926d27ed38ece735583e94dcff88a64c54160e3ee9",
+    "bytes": 131785,
+    "review_number": 9,
+    "target_id": "builder_base/troops/hog_glider_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_base/troops/night_witch_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Night_Witch.png",
+    "git_sha": "e6ad76b560fe0f3bf687c2fdbb8df1da361f611f",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      411,
+      415
+    ],
+    "candidate_size": [
+      520,
+      526
+    ],
+    "original_content": [
+      405,
+      410
+    ],
+    "candidate_content": [
+      520,
+      526
+    ],
+    "gain": 1.283,
+    "visual_delta": 0.0072,
+    "sha256": "5a3e0f3cc227115abba460e9d0f2d7452b87b638e9b2ff8829bf00e45b9d6f6a",
+    "bytes": 173218,
+    "review_number": 10,
+    "target_id": "builder_base/troops/night_witch_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_1",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-1.png",
+    "git_sha": "b41bd72d14775a57be545e1fd8b848f44de617cf",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      201,
+      168
+    ],
+    "candidate_size": [
+      1042,
+      799
+    ],
+    "original_content": [
+      194,
+      163
+    ],
+    "candidate_content": [
+      1009,
+      786
+    ],
+    "gain": 4.822,
+    "visual_delta": 0.0518,
+    "sha256": "5657acde81db4709d9004a16e3d3a36fb24fa9681b7371917530f44878c21272",
+    "bytes": 187144,
+    "review_number": 13,
+    "target_id": "builder_halls/builder_hall_1",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_10",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-10.png",
+    "git_sha": "d7a8394136715e48afb40fa4622b83e22ed3a9f3",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      245,
+      246
+    ],
+    "candidate_size": [
+      320,
+      320
+    ],
+    "original_content": [
+      228,
+      235
+    ],
+    "candidate_content": [
+      312,
+      317
+    ],
+    "gain": 1.349,
+    "visual_delta": 0.1229,
+    "sha256": "8134067acad6b8c7f1332afa300e057b72acb6beb90cbe47ad62faf1feed5175",
+    "bytes": 38482,
+    "review_number": 14,
+    "target_id": "builder_halls/builder_hall_10",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_2",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-2.png",
+    "git_sha": "f564777cd0af2bd2df9ea7209ed081cf9f28b3c1",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      221,
+      233
+    ],
+    "candidate_size": [
+      1062,
+      849
+    ],
+    "original_content": [
+      204,
+      221
+    ],
+    "candidate_content": [
+      1007,
+      825
+    ],
+    "gain": 3.733,
+    "visual_delta": 0.1181,
+    "sha256": "a31d85f5a7936a81f55b49426ab236b9fa7abb15a005aae990561022f3e200e2",
+    "bytes": 169952,
+    "review_number": 15,
+    "target_id": "builder_halls/builder_hall_2",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_3",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-3.png",
+    "git_sha": "1923dffb902a97c57caf5d807bf9b23867b381f6",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      221,
+      238
+    ],
+    "candidate_size": [
+      1063,
+      932
+    ],
+    "original_content": [
+      204,
+      229
+    ],
+    "candidate_content": [
+      1006,
+      912
+    ],
+    "gain": 3.983,
+    "visual_delta": 0.1157,
+    "sha256": "52a40aae215008fbb72b5734d96afa031d1067b99a175791eb0c0ea17faf1ca0",
+    "bytes": 180448,
+    "review_number": 16,
+    "target_id": "builder_halls/builder_hall_3",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_4",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-4.png",
+    "git_sha": "9ef63ac18779f0d7807b8d402975a5eafec1279b",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      221,
+      242
+    ],
+    "candidate_size": [
+      1063,
+      957
+    ],
+    "original_content": [
+      204,
+      232
+    ],
+    "candidate_content": [
+      1003,
+      937
+    ],
+    "gain": 4.039,
+    "visual_delta": 0.118,
+    "sha256": "60d3c1bf49844926cb65a252e9f4deee4a8c7d0f67fbb04f2c737cf86f5b9c0b",
+    "bytes": 180046,
+    "review_number": 17,
+    "target_id": "builder_halls/builder_hall_4",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_5",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-5.png",
+    "git_sha": "a6070bde33ee4e787332014cac252da94c922203",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      219,
+      237
+    ],
+    "candidate_size": [
+      1054,
+      936
+    ],
+    "original_content": [
+      203,
+      227
+    ],
+    "candidate_content": [
+      999,
+      917
+    ],
+    "gain": 4.04,
+    "visual_delta": 0.1267,
+    "sha256": "9368ce6d6dade27c9d27581401ba5b0c849512cde766cb0e80abe71a0a9f5cdf",
+    "bytes": 186098,
+    "review_number": 18,
+    "target_id": "builder_halls/builder_hall_5",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_6",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-6.png",
+    "git_sha": "f113eec270f0ecd8ade2a031646c94e01f29ebb8",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      220,
+      238
+    ],
+    "candidate_size": [
+      1063,
+      936
+    ],
+    "original_content": [
+      203,
+      227
+    ],
+    "candidate_content": [
+      1013,
+      915
+    ],
+    "gain": 4.031,
+    "visual_delta": 0.1232,
+    "sha256": "c88e6a98d1d1ac9f815518743c9880ff855d3ba1de87baa6d8b58de48891a0ff",
+    "bytes": 182230,
+    "review_number": 19,
+    "target_id": "builder_halls/builder_hall_6",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_7",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-7.png",
+    "git_sha": "2e2f54899755b2d33f05e1e72e972f9f25ae6d6a",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      221,
+      251
+    ],
+    "candidate_size": [
+      1062,
+      936
+    ],
+    "original_content": [
+      202,
+      242
+    ],
+    "candidate_content": [
+      1015,
+      936
+    ],
+    "gain": 3.868,
+    "visual_delta": 0.1188,
+    "sha256": "4c1871c5c8814307fcb4436dfef8600a929f8be159422a2018d0bf899377d3a6",
+    "bytes": 173024,
+    "review_number": 20,
+    "target_id": "builder_halls/builder_hall_7",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-8.png",
+    "git_sha": "2ce0d8f8781c5d6fe8ade795aa502a440e851e46",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      210,
+      280
+    ],
+    "candidate_size": [
+      1062,
+      1064
+    ],
+    "original_content": [
+      195,
+      269
+    ],
+    "candidate_content": [
+      1013,
+      1064
+    ],
+    "gain": 3.955,
+    "visual_delta": 0.1116,
+    "sha256": "7fb9f1782294629be8a8fecd23fab99176430fb3618b3872973a58f6073f56e4",
+    "bytes": 167942,
+    "review_number": 21,
+    "target_id": "builder_halls/builder_hall_8",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "builder_halls/builder_hall_9",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-9.png",
+    "git_sha": "87dd48542467c2a5f85d8ade6058adfb810a7044",
+    "rule": "exact builder hall level",
+    "status": "candidate",
+    "original_size": [
+      210,
+      280
+    ],
+    "candidate_size": [
+      320,
+      320
+    ],
+    "original_content": [
+      201,
+      269
+    ],
+    "candidate_content": [
+      294,
+      310
+    ],
+    "gain": 1.152,
+    "visual_delta": 0.1224,
+    "sha256": "523c43bf99644b53b73c69e95d92f840d148091c5fa37c41a7be94502c0d2f57",
+    "bytes": 35472,
+    "review_number": 22,
+    "target_id": "builder_halls/builder_hall_9",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "capital_halls/capital_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-8.png",
+    "git_sha": "9e6cf8ba44010d95417552010b5c39dad90dea34",
+    "rule": "exact capital hall level",
+    "status": "candidate",
+    "original_size": [
+      120,
+      117
+    ],
+    "candidate_size": [
+      465,
+      455
+    ],
+    "original_content": [
+      120,
+      113
+    ],
+    "candidate_content": [
+      461,
+      428
+    ],
+    "gain": 3.788,
+    "visual_delta": 0.0458,
+    "sha256": "4b93afac697d8b4d20defb55bacc883dbab1155a97653ed2b2bf6aa3ec42ae56",
+    "bytes": 59358,
+    "review_number": 23,
+    "target_id": "capital_halls/capital_hall_8",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "clan_capital/troops/inferno_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/inferno-dragon/icon.png",
+    "git_sha": "2eb363911c42f1553c87d6d613d5a789795f12f5",
+    "rule": "exact capital troop icon",
+    "status": "candidate",
+    "original_size": [
+      250,
+      250
+    ],
+    "candidate_size": [
+      299,
+      299
+    ],
+    "original_content": [
+      250,
+      250
+    ],
+    "candidate_content": [
+      299,
+      299
+    ],
+    "gain": 1.196,
+    "visual_delta": 0.0053,
+    "sha256": "a6df0e10ac6a644571e6db59ee57fc487c78c5ede95e380d08446947963071d6",
+    "bytes": 31542,
+    "review_number": 24,
+    "target_id": "clan_capital/troops/inferno_dragon_icon",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/dark_crown",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/dark-crown/icon.png",
+    "git_sha": "77a53ebda852f4ceb656251bfef38068b12cbc7b",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      153,
+      135
+    ],
+    "candidate_size": [
+      295,
+      262
+    ],
+    "original_content": [
+      147,
+      129
+    ],
+    "candidate_content": [
+      287,
+      262
+    ],
+    "gain": 1.952,
+    "visual_delta": 0.0269,
+    "sha256": "2d0afef305830de7a5d80c9b8ee95757887936e96beb169f6f90b2d5aa11c863",
+    "bytes": 21320,
+    "review_number": 28,
+    "target_id": "equipment/dark_crown",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/electro_boots",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/electro-boots/icon.png",
+    "git_sha": "ae731f6f5c8924feafad3d1170d9af440e5d20d7",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      162,
+      161
+    ],
+    "candidate_size": [
+      332,
+      332
+    ],
+    "original_content": [
+      156,
+      156
+    ],
+    "candidate_content": [
+      332,
+      332
+    ],
+    "gain": 2.128,
+    "visual_delta": 0.0147,
+    "sha256": "004eab83b4cf6950e5223c192efb41f577bf845fe40e7e9bc98c9ade87ecb34d",
+    "bytes": 28948,
+    "review_number": 31,
+    "target_id": "equipment/electro_boots",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/frost_flake",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/frost-flake/icon.png",
+    "git_sha": "daa51313b4b3a4e501f5889c8b9a148602f3b0ca",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      154,
+      147
+    ],
+    "candidate_size": [
+      307,
+      295
+    ],
+    "original_content": [
+      148,
+      142
+    ],
+    "candidate_content": [
+      296,
+      284
+    ],
+    "gain": 2,
+    "visual_delta": 0.0199,
+    "sha256": "1ba6ff611e4986fe256033f40b70ffe0e54434c3ae7273e9a8357ee2fb8a61f7",
+    "bytes": 26348,
+    "review_number": 37,
+    "target_id": "equipment/frost_flake",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/frozen_arrow",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/frozen-arrow/icon.png",
+    "git_sha": "cba8cdb92d91fded87a1db4338054928393573c3",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      152,
+      158
+    ],
+    "candidate_size": [
+      200,
+      207
+    ],
+    "original_content": [
+      147,
+      152
+    ],
+    "candidate_content": [
+      198,
+      204
+    ],
+    "gain": 1.342,
+    "visual_delta": 0.0269,
+    "sha256": "b65d433ed45d9f48b95cfbeb046fef12182c6f9005a49d561e6c70abd1b45ed2",
+    "bytes": 11532,
+    "review_number": 38,
+    "target_id": "equipment/frozen_arrow",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/heroic_torch",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/heroic-torch/icon.png",
+    "git_sha": "c082a7c92b3d803ec8d4e4f7699384ffce598189",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      143,
+      160
+    ],
+    "candidate_size": [
+      276,
+      311
+    ],
+    "original_content": [
+      138,
+      154
+    ],
+    "candidate_content": [
+      276,
+      310
+    ],
+    "gain": 2,
+    "visual_delta": 0.0167,
+    "sha256": "8d6c34365c67eb4e716520bc7b701ae244ffe95a065ff88542be0e84b6d183bd",
+    "bytes": 17454,
+    "review_number": 45,
+    "target_id": "equipment/heroic_torch",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/lavaloon_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/lavaloon-puppet/icon.png",
+    "git_sha": "5f39f836531e10cd9ae5524169a4b3eaab0adb35",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      141,
+      169
+    ],
+    "candidate_size": [
+      332,
+      332
+    ],
+    "original_content": [
+      135,
+      164
+    ],
+    "candidate_content": [
+      270,
+      327
+    ],
+    "gain": 1.994,
+    "visual_delta": 0.0129,
+    "sha256": "6fe5df015e45d70aba53b0d0ef246feda1d47a52ce1b8c9d78faae4bb4c99bfd",
+    "bytes": 35050,
+    "review_number": 48,
+    "target_id": "equipment/lavaloon_puppet",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/monolith_arrow",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/monolith-arrow/icon.png",
+    "git_sha": "6aa228f62709ef61a5297a727e32267307dfeaa6",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      151,
+      153
+    ],
+    "candidate_size": [
+      200,
+      204
+    ],
+    "original_content": [
+      145,
+      149
+    ],
+    "candidate_content": [
+      200,
+      204
+    ],
+    "gain": 1.369,
+    "visual_delta": 0.0238,
+    "sha256": "82af7f7995f8cf9430d28549e8b3bf0e00d8754af244d1ab2c001d41c1173a12",
+    "bytes": 11916,
+    "review_number": 53,
+    "target_id": "equipment/monolith_arrow",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "equipment/portal_pendant",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/portal-pendant/icon.png",
+    "git_sha": "b5faec58e5c20ad265076c4d2e94860f84abce31",
+    "rule": "exact equipment",
+    "status": "candidate",
+    "original_size": [
+      156,
+      148
+    ],
+    "candidate_size": [
+      301,
+      286
+    ],
+    "original_content": [
+      150,
+      142
+    ],
+    "candidate_content": [
+      301,
+      286
+    ],
+    "gain": 2.007,
+    "visual_delta": 0.0106,
+    "sha256": "0a15661e5dc149437071044e2a8cc76171099d81011a8438732c92faea3e19ce",
+    "bytes": 102990,
+    "review_number": 55,
+    "target_id": "equipment/portal_pendant",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "pets/sneezy_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/sneezy/icon.png",
+    "git_sha": "b515782b138a908547ea27782bdd0fc048f10f24",
+    "rule": "exact pet and artwork type",
+    "status": "candidate",
+    "original_size": [
+      306,
+      306
+    ],
+    "candidate_size": [
+      784,
+      790
+    ],
+    "original_content": [
+      300,
+      300
+    ],
+    "candidate_content": [
+      784,
+      790
+    ],
+    "gain": 2.613,
+    "visual_delta": 0.0287,
+    "sha256": "6a4afc97b77fc01d67abb68570470e4240d5705abda049243952c4a3e146a3d1",
+    "bytes": 76028,
+    "review_number": 72,
+    "target_id": "pets/sneezy_icon",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/builder_elixir",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/elixir-b.png",
+    "git_sha": "33790af7e2075c5098f8121a3e4fa87f07a1fe10",
+    "rule": "exact resource",
+    "status": "candidate",
+    "original_size": [
+      46,
+      55
+    ],
+    "candidate_size": [
+      81,
+      99
+    ],
+    "original_content": [
+      41,
+      49
+    ],
+    "candidate_content": [
+      81,
+      99
+    ],
+    "gain": 1.976,
+    "visual_delta": 0.1688,
+    "sha256": "1c8f162bbc2f8101a25c0d02e0915ff8041e9b3b1467c21c97f2febb16b4a164",
+    "bytes": 2742,
+    "review_number": 73,
+    "target_id": "resources/builder_elixir",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/builder_gold",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gold-b.png",
+    "git_sha": "d003d8fa2f5d92d5ec39901d3a64abf68c2ac4d9",
+    "rule": "exact resource",
+    "status": "candidate",
+    "original_size": [
+      49,
+      51
+    ],
+    "candidate_size": [
+      87,
+      94
+    ],
+    "original_content": [
+      44,
+      47
+    ],
+    "candidate_content": [
+      87,
+      94
+    ],
+    "gain": 1.977,
+    "visual_delta": 0.2737,
+    "sha256": "0367f5a3bce43af179587203a03efdb43b82f18dc1861b7a428eb7d83fe93a74",
+    "bytes": 2290,
+    "review_number": 74,
+    "target_id": "resources/builder_gold",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/capital_gold",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gold-c.png",
+    "git_sha": "b1e8aa7407a4de7dc441ffa4f0ad281f2738f2d8",
+    "rule": "exact resource",
+    "status": "candidate",
+    "original_size": [
+      89,
+      81
+    ],
+    "candidate_size": [
+      132,
+      119
+    ],
+    "original_content": [
+      84,
+      76
+    ],
+    "candidate_content": [
+      132,
+      119
+    ],
+    "gain": 1.566,
+    "visual_delta": 0.1585,
+    "sha256": "e6ff75a7ec951490e26dc3811aaed9700c8811f096c1c1704280beebd2a2e38f",
+    "bytes": 18228,
+    "review_number": 75,
+    "target_id": "resources/capital_gold",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/dark_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/dark_elixir.png",
+    "git_sha": "08a597c74db324e3d97e349dc464e997b85091a0",
+    "rule": "resource alias",
+    "status": "candidate",
+    "original_size": [
+      48,
+      55
+    ],
+    "candidate_size": [
+      99,
+      99
+    ],
+    "original_content": [
+      42,
+      50
+    ],
+    "candidate_content": [
+      85,
+      99
+    ],
+    "gain": 1.98,
+    "visual_delta": 0.1735,
+    "sha256": "8520b2ec8f698cbf1df59df03e133ec097e9f06c5746e72dfcd0923c833e93a5",
+    "bytes": 17456,
+    "review_number": 77,
+    "target_id": "resources/dark_elixir",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/elixir.png",
+    "git_sha": "1064f4e3bea6b0c0a5b9241ac5fda3f11066a6c7",
+    "rule": "resource alias",
+    "status": "candidate",
+    "original_size": [
+      48,
+      55
+    ],
+    "candidate_size": [
+      99,
+      99
+    ],
+    "original_content": [
+      42,
+      49
+    ],
+    "candidate_content": [
+      85,
+      99
+    ],
+    "gain": 2.02,
+    "visual_delta": 0.1945,
+    "sha256": "6a08d2fa60546c2a16db3d5682814debec1b6e71f76f8a9028fc324ac39c0f5e",
+    "bytes": 18310,
+    "review_number": 79,
+    "target_id": "resources/elixir",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/gems",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gem.png",
+    "git_sha": "aaa988ffc0e8a774c6696e6098dd2c77a0e66090",
+    "rule": "exact resource",
+    "status": "candidate",
+    "original_size": [
+      32,
+      40
+    ],
+    "candidate_size": [
+      122,
+      136
+    ],
+    "original_content": [
+      28,
+      35
+    ],
+    "candidate_content": [
+      122,
+      136
+    ],
+    "gain": 3.886,
+    "visual_delta": 0.1724,
+    "sha256": "468da3a2a9dc042a4b144edf7de827312c7f23a8d74a8b326f53ba7a37033221",
+    "bytes": 6118,
+    "review_number": 81,
+    "target_id": "resources/gems",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/gold.png",
+    "git_sha": "2fb3ba96fc6d9c18f07db8a82f794b5077d8baa7",
+    "rule": "resource alias",
+    "status": "candidate",
+    "original_size": [
+      51,
+      55
+    ],
+    "candidate_size": [
+      99,
+      99
+    ],
+    "original_content": [
+      45,
+      49
+    ],
+    "candidate_content": [
+      91,
+      99
+    ],
+    "gain": 2.02,
+    "visual_delta": 0.2323,
+    "sha256": "2fe11ac3fcab27a162de3878e4f165e298313c6cd77bfe3e737053f3d1a2b037",
+    "bytes": 19796,
+    "review_number": 82,
+    "target_id": "resources/gold",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/league_medals",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/cwl_medal.png",
+    "git_sha": "1394f5777bb8a06e030ab556177c5e8fa66b8c10",
+    "rule": "resource alias",
+    "status": "candidate",
+    "original_size": [
+      66,
+      47
+    ],
+    "candidate_size": [
+      128,
+      94
+    ],
+    "original_content": [
+      61,
+      43
+    ],
+    "candidate_content": [
+      128,
+      88
+    ],
+    "gain": 2.047,
+    "visual_delta": 0.1463,
+    "sha256": "194e05dbc87146c258b9473085d7ae76354a8cb3b332d63da9052c491ccd298a",
+    "bytes": 17605,
+    "review_number": 84,
+    "target_id": "resources/league_medals",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "resources/raid_medals",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/raid_medal.png",
+    "git_sha": "957fb9a5e143c1ff6be920d2dec2b1a23070cf43",
+    "rule": "resource alias",
+    "status": "candidate",
+    "original_size": [
+      89,
+      87
+    ],
+    "candidate_size": [
+      128,
+      124
+    ],
+    "original_content": [
+      84,
+      82
+    ],
+    "candidate_content": [
+      126,
+      122
+    ],
+    "gain": 1.488,
+    "visual_delta": 0.161,
+    "sha256": "acf92d86e1fc097368f2da557b3de8a0bcb5008cc179f686516689c02db5ee56",
+    "bytes": 22898,
+    "review_number": 85,
+    "target_id": "resources/raid_medals",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_1",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-1.png",
+    "git_sha": "ca5f3c831a3336f30736774eb69d217e7f9f9fc0",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      183,
+      160
+    ],
+    "candidate_size": [
+      793,
+      692
+    ],
+    "original_content": [
+      174,
+      155
+    ],
+    "candidate_content": [
+      792,
+      691
+    ],
+    "gain": 4.458,
+    "visual_delta": 0.0574,
+    "sha256": "f655f8b2bdb4138fb3b56c614c0dcd9abb7d5cdc0c44a4cf445c34ef7e8d3814",
+    "bytes": 74354,
+    "review_number": 91,
+    "target_id": "town_halls/town_hall_1",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_11",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-11.png",
+    "git_sha": "647c07916e1b00c3dedb52b7e9decbb00ab7ac4b",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      187,
+      204
+    ],
+    "candidate_size": [
+      977,
+      1058
+    ],
+    "original_content": [
+      182,
+      198
+    ],
+    "candidate_content": [
+      977,
+      1058
+    ],
+    "gain": 5.343,
+    "visual_delta": 0.0718,
+    "sha256": "425319f15c893c784a31967b75f6ae40c0fe218790bd465fea231f4634ca4606",
+    "bytes": 179994,
+    "review_number": 93,
+    "target_id": "town_halls/town_hall_11",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_12",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-12.png",
+    "git_sha": "4889e572c3af161e05a2526465577fd49f39df87",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      201,
+      213
+    ],
+    "candidate_size": [
+      286,
+      321
+    ],
+    "original_content": [
+      196,
+      208
+    ],
+    "candidate_content": [
+      286,
+      315
+    ],
+    "gain": 1.459,
+    "visual_delta": 0.0793,
+    "sha256": "2b71302c89dd1f552151fa759c334188a6be189f905b770acf7452366414eb2b",
+    "bytes": 30704,
+    "review_number": 94,
+    "target_id": "town_halls/town_hall_12",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_13",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-13.png",
+    "git_sha": "b1635b6b2f5b1eb7536705ece88fd43bfae3da38",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      227,
+      219
+    ],
+    "candidate_size": [
+      400,
+      430
+    ],
+    "original_content": [
+      199,
+      205
+    ],
+    "candidate_content": [
+      384,
+      398
+    ],
+    "gain": 1.93,
+    "visual_delta": 0.0651,
+    "sha256": "883798e79b5805cfa0266f36ed9c1a2446388bc5031de9afe5a774214bf17a39",
+    "bytes": 45414,
+    "review_number": 95,
+    "target_id": "town_halls/town_hall_13",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_14",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-14.png",
+    "git_sha": "d06ebb45950243f9fba06d90233a68e01c9cc720",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      192,
+      207
+    ],
+    "candidate_size": [
+      379,
+      407
+    ],
+    "original_content": [
+      186,
+      202
+    ],
+    "candidate_content": [
+      378,
+      407
+    ],
+    "gain": 2.015,
+    "visual_delta": 0.0261,
+    "sha256": "fce4ee0478474aa87624ed6ab387a28510cf6750e083b11a4ec6e70db5fe2252",
+    "bytes": 49614,
+    "review_number": 96,
+    "target_id": "town_halls/town_hall_14",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_15",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-15.png",
+    "git_sha": "83dfdefef04ae780b5a4d108dd2e4c93793ac2bd",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      191,
+      229
+    ],
+    "candidate_size": [
+      390,
+      450
+    ],
+    "original_content": [
+      186,
+      204
+    ],
+    "candidate_content": [
+      382,
+      435
+    ],
+    "gain": 2.054,
+    "visual_delta": 0.0929,
+    "sha256": "a93c71fedc413ff46c7e87b6a65ee2a9e3d985e9372f782bac76fec48294307c",
+    "bytes": 51840,
+    "review_number": 97,
+    "target_id": "town_halls/town_hall_15",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_16",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-16.png",
+    "git_sha": "5a744ee476f310f83aef90e6aac24d203ddd326a",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      187,
+      217
+    ],
+    "candidate_size": [
+      358,
+      418
+    ],
+    "original_content": [
+      181,
+      211
+    ],
+    "candidate_content": [
+      358,
+      418
+    ],
+    "gain": 1.978,
+    "visual_delta": 0.0171,
+    "sha256": "6b3bf3dfa09e6ab7a6dae0b6b975e3db177acd69987dec0665e8402c7f9ae851",
+    "bytes": 47386,
+    "review_number": 98,
+    "target_id": "town_halls/town_hall_16",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_17",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-17.png",
+    "git_sha": "3eeaf377f35fe3eeb21e6060fe547922f487dac8",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      229,
+      258
+    ],
+    "candidate_size": [
+      447,
+      505
+    ],
+    "original_content": [
+      225,
+      254
+    ],
+    "candidate_content": [
+      447,
+      505
+    ],
+    "gain": 1.987,
+    "visual_delta": 0.0163,
+    "sha256": "c120b8fd11df85c228221fbb82c6e11d541461cdc1496ac67949a86deaa9d93f",
+    "bytes": 66342,
+    "review_number": 99,
+    "target_id": "town_halls/town_hall_17",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_18",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-18.png",
+    "git_sha": "b656a0b8679f78477b544c16a5019960c6223b6c",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      199,
+      221
+    ],
+    "candidate_size": [
+      531,
+      534
+    ],
+    "original_content": [
+      178,
+      200
+    ],
+    "candidate_content": [
+      531,
+      534
+    ],
+    "gain": 2.67,
+    "visual_delta": 0.1389,
+    "sha256": "7bb54ffa1534632ad4d060a0457aa9f5daf537f2ff99dccdc0e94fc3a2e2690a",
+    "bytes": 85266,
+    "review_number": 100,
+    "target_id": "town_halls/town_hall_18",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_2",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-2.png",
+    "git_sha": "c48757f203eb57e1dc01ec617f6490a49bf94b49",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      181,
+      166
+    ],
+    "candidate_size": [
+      792,
+      725
+    ],
+    "original_content": [
+      174,
+      161
+    ],
+    "candidate_content": [
+      790,
+      724
+    ],
+    "gain": 4.497,
+    "visual_delta": 0.0632,
+    "sha256": "0a32280421270dfd31a08dc60af564870db17a12618a80e114b3c8149f759b49",
+    "bytes": 89060,
+    "review_number": 101,
+    "target_id": "town_halls/town_hall_2",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_3",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-3.png",
+    "git_sha": "0b8cf3608cebedd1560578c892f68619ffe3c62b",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      181,
+      172
+    ],
+    "candidate_size": [
+      792,
+      784
+    ],
+    "original_content": [
+      174,
+      167
+    ],
+    "candidate_content": [
+      790,
+      783
+    ],
+    "gain": 4.54,
+    "visual_delta": 0.0852,
+    "sha256": "12dd01e9b61192eda9071b0962e9bee29116397225371a1dc349154d868fcc95",
+    "bytes": 102614,
+    "review_number": 102,
+    "target_id": "town_halls/town_hall_3",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_4",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-4.png",
+    "git_sha": "65c6b3303aad28a3d9eff69d4be01ba51d71b8b0",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      181,
+      183
+    ],
+    "candidate_size": [
+      792,
+      851
+    ],
+    "original_content": [
+      174,
+      179
+    ],
+    "candidate_content": [
+      790,
+      851
+    ],
+    "gain": 4.54,
+    "visual_delta": 0.0747,
+    "sha256": "d536acd4a6d1b658e0654518257ee90fb7e797e3dc11781fb198c5e272904e52",
+    "bytes": 112326,
+    "review_number": 103,
+    "target_id": "town_halls/town_hall_4",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_5",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-5.png",
+    "git_sha": "c6c703466c9a284d273f1eb42f9bd5739a01e564",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      181,
+      183
+    ],
+    "candidate_size": [
+      801,
+      851
+    ],
+    "original_content": [
+      176,
+      178
+    ],
+    "candidate_content": [
+      796,
+      851
+    ],
+    "gain": 4.523,
+    "visual_delta": 0.0744,
+    "sha256": "cd342c4b64f59c3f67aabbe14a3e3106cf2047f2d6b37c8bde5c06be9c4ba343",
+    "bytes": 111336,
+    "review_number": 104,
+    "target_id": "town_halls/town_hall_5",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_6",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-6.png",
+    "git_sha": "49d6ddaaea78d2fb8e75bc2d31751058d1c1a740",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      185,
+      184
+    ],
+    "candidate_size": [
+      801,
+      862
+    ],
+    "original_content": [
+      181,
+      180
+    ],
+    "candidate_content": [
+      796,
+      861
+    ],
+    "gain": 4.398,
+    "visual_delta": 0.0821,
+    "sha256": "2ba9252049000cb10c72ca141695ecfeb6bf435bd07b56ef7bb60a9def297ac4",
+    "bytes": 131752,
+    "review_number": 105,
+    "target_id": "town_halls/town_hall_6",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_7",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-7.png",
+    "git_sha": "5946ac572cd0896136259f84738dd8ac3fcf183a",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      185,
+      184
+    ],
+    "candidate_size": [
+      801,
+      883
+    ],
+    "original_content": [
+      181,
+      180
+    ],
+    "candidate_content": [
+      796,
+      881
+    ],
+    "gain": 4.398,
+    "visual_delta": 0.0872,
+    "sha256": "ff2e07cfad8047ee68617a85233906c16328c4b9175499f36875079da22b277e",
+    "bytes": 139612,
+    "review_number": 106,
+    "target_id": "town_halls/town_hall_7",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-8.png",
+    "git_sha": "75b5e70ccd7be90e05ec5ef6fde0587c79ba2930",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      184,
+      197
+    ],
+    "candidate_size": [
+      801,
+      923
+    ],
+    "original_content": [
+      180,
+      190
+    ],
+    "candidate_content": [
+      796,
+      921
+    ],
+    "gain": 4.422,
+    "visual_delta": 0.0635,
+    "sha256": "ce7f9e2dce87cda29fdda0bcf429c0502627189e275b82baf22c03d192d37ad1",
+    "bytes": 138142,
+    "review_number": 107,
+    "target_id": "town_halls/town_hall_8",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "town_halls/town_hall_9",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-9.png",
+    "git_sha": "eeba0b1ca449ff6c39ba2eb8356722adf8387d7f",
+    "rule": "exact town hall level",
+    "status": "candidate",
+    "original_size": [
+      196,
+      198
+    ],
+    "candidate_size": [
+      820,
+      918
+    ],
+    "original_content": [
+      190,
+      192
+    ],
+    "candidate_content": [
+      819,
+      916
+    ],
+    "gain": 4.311,
+    "visual_delta": 0.0817,
+    "sha256": "b7d5a2bbc671e5768701b8d07e8ca07d1373adf6def37c8b9e83bb8a93a8e708",
+    "bytes": 125800,
+    "review_number": 108,
+    "target_id": "town_halls/town_hall_9",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/dragon_rider_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Dragon_Rider.png",
+    "git_sha": "4b07ea142268661af3b193948e7672de61c792a3",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      628,
+      487
+    ],
+    "candidate_size": [
+      941,
+      727
+    ],
+    "original_content": [
+      624,
+      482
+    ],
+    "candidate_content": [
+      941,
+      727
+    ],
+    "gain": 1.508,
+    "visual_delta": 0.0043,
+    "sha256": "38d91546eb1d3c9c2338fb4007812171c3f6dd2787ef11e705fad6da8b95e231",
+    "bytes": 133993,
+    "review_number": 117,
+    "target_id": "troops/dragon_rider_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/headhunter_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Headhunter.png",
+    "git_sha": "898fc7314f60fdab871d9d3a189a7f8a4e0ced65",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      327,
+      334
+    ],
+    "candidate_size": [
+      398,
+      408
+    ],
+    "original_content": [
+      322,
+      329
+    ],
+    "candidate_content": [
+      398,
+      408
+    ],
+    "gain": 1.236,
+    "visual_delta": 0.0071,
+    "sha256": "a9e973218defe3da3e4d33e6d2c21067d0b67ab4a31f9b749f53b58aabbb879e",
+    "bytes": 136825,
+    "review_number": 125,
+    "target_id": "troops/headhunter_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/inferno_dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Inferno_Dragon.png",
+    "git_sha": "812de52bcbfa2d380457f09334fe645194da0e41",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      305,
+      305
+    ],
+    "candidate_size": [
+      374,
+      374
+    ],
+    "original_content": [
+      299,
+      300
+    ],
+    "candidate_content": [
+      374,
+      374
+    ],
+    "gain": 1.247,
+    "visual_delta": 0.0121,
+    "sha256": "ad22e4bb57ae7858dc42668be192f9ed1f866ec9bf120606e7940463e8fed645",
+    "bytes": 149031,
+    "review_number": 130,
+    "target_id": "troops/inferno_dragon_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/miner_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Miner.png",
+    "git_sha": "ea7ac21b0c144b5da166e2ffdf9f380b1313df74",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      327,
+      295
+    ],
+    "candidate_size": [
+      496,
+      446
+    ],
+    "original_content": [
+      323,
+      290
+    ],
+    "candidate_content": [
+      496,
+      446
+    ],
+    "gain": 1.536,
+    "visual_delta": 0.0037,
+    "sha256": "0f3106a5687c19c0d05c38e6a5b4dd320c33d3de501c525bc36a035aaa979f14",
+    "bytes": 158872,
+    "review_number": 133,
+    "target_id": "troops/miner_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/rocket_balloon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Rocket_Balloon.png",
+    "git_sha": "5866ec6eb183966c287a915f324e916fcf41feed",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      404,
+      375
+    ],
+    "candidate_size": [
+      711,
+      661
+    ],
+    "original_content": [
+      399,
+      370
+    ],
+    "candidate_content": [
+      711,
+      661
+    ],
+    "gain": 1.782,
+    "visual_delta": 0.0092,
+    "sha256": "30f2d327dcf72e331f4ca8b67a51956cfbad9d518970312b35e99289b74bccb3",
+    "bytes": 159260,
+    "review_number": 136,
+    "target_id": "troops/rocket_balloon_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/sneaky_goblin_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Sneaky_Goblin.png",
+    "git_sha": "7aeef5d523514b7180dcd849e3decaf8decf8f74",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      343,
+      389
+    ],
+    "candidate_size": [
+      422,
+      480
+    ],
+    "original_content": [
+      338,
+      383
+    ],
+    "candidate_content": [
+      422,
+      480
+    ],
+    "gain": 1.249,
+    "visual_delta": 0.0184,
+    "sha256": "a1347f8508faecacfa615a8fbbb10cd74459497d40f0a4b87d5c3cb88d075a0d",
+    "bytes": 170833,
+    "review_number": 139,
+    "target_id": "troops/sneaky_goblin_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/super_bowler_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Bowler.png",
+    "git_sha": "f912bf250d26e8222d737084cf88b4006c7340ef",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      342,
+      530
+    ],
+    "candidate_size": [
+      431,
+      671
+    ],
+    "original_content": [
+      336,
+      524
+    ],
+    "candidate_content": [
+      431,
+      671
+    ],
+    "gain": 1.281,
+    "visual_delta": 0.0064,
+    "sha256": "1030756fc922fe57c3a452283e675174035c7742c9408747205ed0a3210f29d5",
+    "bytes": 238978,
+    "review_number": 143,
+    "target_id": "troops/super_bowler_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  },
+  {
+    "id": "troops/super_valkyrie_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Valkyrie.png",
+    "git_sha": "835d02612fa0f9f909a298a3f3724a13e1dbedec",
+    "rule": "name and artwork type; village review required",
+    "status": "candidate",
+    "original_size": [
+      383,
+      371
+    ],
+    "candidate_size": [
+      496,
+      482
+    ],
+    "original_content": [
+      377,
+      366
+    ],
+    "candidate_content": [
+      496,
+      482
+    ],
+    "gain": 1.316,
+    "visual_delta": 0.0075,
+    "sha256": "79b08971cf90de65aac6931b9c0e8a13fe573de715946fefb2b81b08952f2a07",
+    "bytes": 169721,
+    "review_number": 146,
+    "target_id": "troops/super_valkyrie_portrait",
+    "review": "Visual comparison on dark/light backgrounds; correct identity and useful higher-resolution artwork."
+  }
+]

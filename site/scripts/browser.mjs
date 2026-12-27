@@ -133,6 +133,7 @@ try{
   }
 
   const toggle=page.locator('#category-toggle'),drawer=page.locator('#category-dialog');
+  await page.locator('.sidebar').waitFor({state:'visible'});
   assert(await page.locator('.sidebar').isVisible(),'Desktop sidebar missing');
   assert(await toggle.isHidden(),'Desktop drawer toggle should be hidden');
   await page.goto(base+'/');

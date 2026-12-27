@@ -1,0 +1,1094 @@
+[
+  {
+    "number": 1,
+    "id": "battle_ui/icon_dc_tick",
+    "decision": "keep_current",
+    "target_id": "battle_ui/icon_dc_tick",
+    "reason": "Different icon; reject."
+  },
+  {
+    "number": 2,
+    "id": "battle_ui/icon_hv_clan_games_medal",
+    "decision": "approved",
+    "target_id": "battle_ui/icon_hv_clan_games_medal",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 3,
+    "id": "builder_base/heroes/battle_copter_icon",
+    "decision": "approved",
+    "target_id": "builder_base/heroes/battle_copter_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 4,
+    "id": "builder_base/heroes/battle_machine_icon",
+    "decision": "approved",
+    "target_id": "builder_base/heroes/battle_machine_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 5,
+    "id": "builder_base/troops/beta_minion_portrait",
+    "decision": "keep_current",
+    "target_id": "builder_base/troops/beta_minion_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 6,
+    "id": "builder_base/troops/bomber_portrait",
+    "decision": "keep_current",
+    "target_id": "builder_base/troops/bomber_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 7,
+    "id": "builder_base/troops/boxer_giant_portrait",
+    "decision": "keep_current",
+    "target_id": "builder_base/troops/boxer_giant_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 8,
+    "id": "builder_base/troops/drop_ship_portrait",
+    "decision": "approved",
+    "target_id": "builder_base/troops/drop_ship_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 9,
+    "id": "builder_base/troops/hog_glider_portrait",
+    "decision": "approved",
+    "target_id": "builder_base/troops/hog_glider_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 10,
+    "id": "builder_base/troops/night_witch_portrait",
+    "decision": "approved",
+    "target_id": "builder_base/troops/night_witch_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 11,
+    "id": "builder_base/troops/raged_barbarian_portrait",
+    "decision": "keep_current",
+    "target_id": "builder_base/troops/raged_barbarian_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 12,
+    "id": "builder_base/troops/sneaky_archer_portrait",
+    "decision": "keep_current",
+    "target_id": "builder_base/troops/sneaky_archer_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 13,
+    "id": "builder_halls/builder_hall_1",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_1",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 14,
+    "id": "builder_halls/builder_hall_10",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_10",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 15,
+    "id": "builder_halls/builder_hall_2",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_2",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 16,
+    "id": "builder_halls/builder_hall_3",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_3",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 17,
+    "id": "builder_halls/builder_hall_4",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_4",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 18,
+    "id": "builder_halls/builder_hall_5",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_5",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 19,
+    "id": "builder_halls/builder_hall_6",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_6",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 20,
+    "id": "builder_halls/builder_hall_7",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_7",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 21,
+    "id": "builder_halls/builder_hall_8",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_8",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 22,
+    "id": "builder_halls/builder_hall_9",
+    "decision": "approved",
+    "target_id": "builder_halls/builder_hall_9",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 23,
+    "id": "capital_halls/capital_hall_8",
+    "decision": "approved",
+    "target_id": "capital_halls/capital_hall_8",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 24,
+    "id": "clan_capital/troops/inferno_dragon_icon",
+    "decision": "approved",
+    "target_id": "clan_capital/troops/inferno_dragon_icon",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 25,
+    "id": "equipment/action_figure",
+    "decision": "keep_current",
+    "target_id": "equipment/action_figure",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 26,
+    "id": "equipment/archer_puppet",
+    "decision": "keep_current",
+    "target_id": "equipment/archer_puppet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 27,
+    "id": "equipment/barbarian_puppet",
+    "decision": "keep_current",
+    "target_id": "equipment/barbarian_puppet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 28,
+    "id": "equipment/dark_crown",
+    "decision": "approved",
+    "target_id": "equipment/dark_crown",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 29,
+    "id": "equipment/dark_orb",
+    "decision": "keep_current",
+    "target_id": "equipment/dark_orb",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 30,
+    "id": "equipment/earthquake_boots",
+    "decision": "keep_current",
+    "target_id": "equipment/earthquake_boots",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 31,
+    "id": "equipment/electro_boots",
+    "decision": "approved",
+    "target_id": "equipment/electro_boots",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 32,
+    "id": "equipment/electro_fangs",
+    "decision": "keep_current",
+    "target_id": "equipment/electro_fangs",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 33,
+    "id": "equipment/eternal_tome",
+    "decision": "keep_current",
+    "target_id": "equipment/eternal_tome",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 34,
+    "id": "equipment/fire_heart",
+    "decision": "keep_current",
+    "target_id": "equipment/fire_heart",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 35,
+    "id": "equipment/fireball",
+    "decision": "keep_current",
+    "target_id": "equipment/fireball",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 36,
+    "id": "equipment/flame_blower",
+    "decision": "keep_current",
+    "target_id": "equipment/flame_blower",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 37,
+    "id": "equipment/frost_flake",
+    "decision": "approved",
+    "target_id": "equipment/frost_flake",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 38,
+    "id": "equipment/frozen_arrow",
+    "decision": "approved",
+    "target_id": "equipment/frozen_arrow",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 39,
+    "id": "equipment/giant_arrow",
+    "decision": "keep_current",
+    "target_id": "equipment/giant_arrow",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 40,
+    "id": "equipment/giant_gauntlet",
+    "decision": "keep_current",
+    "target_id": "equipment/giant_gauntlet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 41,
+    "id": "equipment/haste_vial",
+    "decision": "keep_current",
+    "target_id": "equipment/haste_vial",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 42,
+    "id": "equipment/healer_puppet",
+    "decision": "keep_current",
+    "target_id": "equipment/healer_puppet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 43,
+    "id": "equipment/healing_tome",
+    "decision": "keep_current",
+    "target_id": "equipment/healing_tome",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 44,
+    "id": "equipment/henchmen_puppet",
+    "decision": "keep_current",
+    "target_id": "equipment/henchmen_puppet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 45,
+    "id": "equipment/heroic_torch",
+    "decision": "approved",
+    "target_id": "equipment/heroic_torch",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 46,
+    "id": "equipment/hog_rider_puppet",
+    "decision": "keep_current",
+    "target_id": "equipment/hog_rider_puppet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 47,
+    "id": "equipment/invisibility_vial",
+    "decision": "keep_current",
+    "target_id": "equipment/invisibility_vial",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 48,
+    "id": "equipment/lavaloon_puppet",
+    "decision": "approved",
+    "target_id": "equipment/lavaloon_puppet",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 49,
+    "id": "equipment/life_gem",
+    "decision": "keep_current",
+    "target_id": "equipment/life_gem",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 50,
+    "id": "equipment/magic_mirror",
+    "decision": "keep_current",
+    "target_id": "equipment/magic_mirror",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 51,
+    "id": "equipment/metal_pants",
+    "decision": "keep_current",
+    "target_id": "equipment/metal_pants",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 52,
+    "id": "equipment/meteor_staff",
+    "decision": "keep_current",
+    "target_id": "equipment/meteor_staff",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 53,
+    "id": "equipment/monolith_arrow",
+    "decision": "approved",
+    "target_id": "equipment/monolith_arrow",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 54,
+    "id": "equipment/noble_iron",
+    "decision": "keep_current",
+    "target_id": "equipment/noble_iron",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 55,
+    "id": "equipment/portal_pendant",
+    "decision": "approved",
+    "target_id": "equipment/portal_pendant",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 56,
+    "id": "equipment/rage_gem",
+    "decision": "keep_current",
+    "target_id": "equipment/rage_gem",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 57,
+    "id": "equipment/rage_vial",
+    "decision": "keep_current",
+    "target_id": "equipment/rage_vial",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 58,
+    "id": "equipment/revenge_deck",
+    "decision": "keep_current",
+    "target_id": "equipment/revenge_deck",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 59,
+    "id": "equipment/rocket_backpack",
+    "decision": "keep_current",
+    "target_id": "equipment/rocket_backpack",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 60,
+    "id": "equipment/rocket_spear",
+    "decision": "keep_current",
+    "target_id": "equipment/rocket_spear",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 61,
+    "id": "equipment/royal_gem",
+    "decision": "keep_current",
+    "target_id": "equipment/royal_gem",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 62,
+    "id": "equipment/seeking_shield",
+    "decision": "keep_current",
+    "target_id": "equipment/seeking_shield",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 63,
+    "id": "equipment/snake_bracelet",
+    "decision": "keep_current",
+    "target_id": "equipment/snake_bracelet",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 64,
+    "id": "equipment/stun_blaster",
+    "decision": "keep_current",
+    "target_id": "equipment/stun_blaster",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 65,
+    "id": "equipment/vampstache",
+    "decision": "keep_current",
+    "target_id": "equipment/vampstache",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 66,
+    "id": "heroes/archer_queen_portrait",
+    "decision": "keep_current",
+    "target_id": "heroes/archer_queen_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 67,
+    "id": "heroes/barbarian_king_portrait",
+    "decision": "keep_current",
+    "target_id": "heroes/barbarian_king_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 68,
+    "id": "heroes/grand_warden_portrait",
+    "decision": "keep_current",
+    "target_id": "heroes/grand_warden_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 69,
+    "id": "heroes/royal_champion_portrait",
+    "decision": "keep_current",
+    "target_id": "heroes/royal_champion_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 70,
+    "id": "pets/diggy_portrait",
+    "decision": "keep_current",
+    "target_id": "pets/diggy_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 71,
+    "id": "pets/greedy_raven_icon",
+    "decision": "keep_current",
+    "target_id": "pets/greedy_raven_icon",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 72,
+    "id": "pets/sneezy_icon",
+    "decision": "approved",
+    "target_id": "pets/sneezy_icon",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 73,
+    "id": "resources/builder_elixir",
+    "decision": "approved",
+    "target_id": "resources/builder_elixir",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 74,
+    "id": "resources/builder_gold",
+    "decision": "approved",
+    "target_id": "resources/builder_gold",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 75,
+    "id": "resources/capital_gold",
+    "decision": "approved",
+    "target_id": "resources/capital_gold",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 76,
+    "id": "resources/capital_gold",
+    "decision": "keep_current",
+    "target_id": "resources/capital_gold",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 78,
+    "id": "resources/dark_elixir",
+    "decision": "keep_current",
+    "target_id": "resources/dark_elixir",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 77,
+    "id": "resources/dark_elixir",
+    "decision": "approved",
+    "target_id": "resources/dark_elixir",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 80,
+    "id": "resources/elixir",
+    "decision": "keep_current",
+    "target_id": "resources/elixir",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 79,
+    "id": "resources/elixir",
+    "decision": "approved",
+    "target_id": "resources/elixir",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 81,
+    "id": "resources/gems",
+    "decision": "approved",
+    "target_id": "resources/gems",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 83,
+    "id": "resources/gold",
+    "decision": "keep_current",
+    "target_id": "resources/gold",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 82,
+    "id": "resources/gold",
+    "decision": "approved",
+    "target_id": "resources/gold",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 84,
+    "id": "resources/league_medals",
+    "decision": "approved",
+    "target_id": "resources/league_medals",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 85,
+    "id": "resources/raid_medals",
+    "decision": "approved",
+    "target_id": "resources/raid_medals",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 86,
+    "id": "spells/angry_spell",
+    "decision": "keep_current",
+    "target_id": "spells/angry_spell",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 87,
+    "id": "spells/ice_block_spell",
+    "decision": "keep_current",
+    "target_id": "spells/ice_block_spell",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 88,
+    "id": "spells/overgrowth_spell",
+    "decision": "keep_current",
+    "target_id": "spells/overgrowth_spell",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 89,
+    "id": "spells/revive_spell",
+    "decision": "keep_current",
+    "target_id": "spells/revive_spell",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 90,
+    "id": "spells/totem_spell",
+    "decision": "keep_current",
+    "target_id": "spells/totem_spell",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 91,
+    "id": "town_halls/town_hall_1",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_1",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 92,
+    "id": "town_halls/town_hall_10",
+    "decision": "keep_current",
+    "target_id": "town_halls/town_hall_10",
+    "reason": "Stage 2 reviewed crop retained; do not invalidate historical trim in this batch."
+  },
+  {
+    "number": 93,
+    "id": "town_halls/town_hall_11",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_11",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 94,
+    "id": "town_halls/town_hall_12",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_12",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 95,
+    "id": "town_halls/town_hall_13",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_13",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 96,
+    "id": "town_halls/town_hall_14",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_14",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 97,
+    "id": "town_halls/town_hall_15",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_15",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 98,
+    "id": "town_halls/town_hall_16",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_16",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 99,
+    "id": "town_halls/town_hall_17",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_17",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 100,
+    "id": "town_halls/town_hall_18",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_18",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 101,
+    "id": "town_halls/town_hall_2",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_2",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 102,
+    "id": "town_halls/town_hall_3",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_3",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 103,
+    "id": "town_halls/town_hall_4",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_4",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 104,
+    "id": "town_halls/town_hall_5",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_5",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 105,
+    "id": "town_halls/town_hall_6",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_6",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 106,
+    "id": "town_halls/town_hall_7",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_7",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 107,
+    "id": "town_halls/town_hall_8",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_8",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 108,
+    "id": "town_halls/town_hall_9",
+    "decision": "approved",
+    "target_id": "town_halls/town_hall_9",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 109,
+    "id": "troops/archer_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/archer_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 110,
+    "id": "troops/balloon_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/balloon_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 111,
+    "id": "troops/barbarian_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/barbarian_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 112,
+    "id": "troops/battle_blimp_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/battle_blimp_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 113,
+    "id": "troops/battle_drill_icon",
+    "decision": "keep_current",
+    "target_id": "troops/battle_drill_icon",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 114,
+    "id": "troops/battle_drill_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/battle_drill_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 115,
+    "id": "troops/bowler_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/bowler_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 116,
+    "id": "troops/dragon_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/dragon_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 117,
+    "id": "troops/dragon_rider_portrait",
+    "decision": "approved",
+    "target_id": "troops/dragon_rider_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 118,
+    "id": "troops/electro_dragon_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/electro_dragon_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 119,
+    "id": "troops/electro_titan_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/electro_titan_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 120,
+    "id": "troops/flame_flinger_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/flame_flinger_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 121,
+    "id": "troops/furnace_icon",
+    "decision": "keep_current",
+    "target_id": "troops/furnace_icon",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 122,
+    "id": "troops/giant_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/giant_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 123,
+    "id": "troops/goblin_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/goblin_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 124,
+    "id": "troops/golem_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/golem_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 125,
+    "id": "troops/headhunter_portrait",
+    "decision": "approved",
+    "target_id": "troops/headhunter_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 126,
+    "id": "troops/healer_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/healer_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 127,
+    "id": "troops/hog_rider_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/hog_rider_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 128,
+    "id": "troops/ice_golem_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/ice_golem_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 129,
+    "id": "troops/ice_hound_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/ice_hound_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 130,
+    "id": "troops/inferno_dragon_portrait",
+    "decision": "approved",
+    "target_id": "troops/inferno_dragon_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 131,
+    "id": "troops/lava_hound_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/lava_hound_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 132,
+    "id": "troops/log_launcher_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/log_launcher_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 133,
+    "id": "troops/miner_portrait",
+    "decision": "approved",
+    "target_id": "troops/miner_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 134,
+    "id": "troops/minion_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/minion_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 135,
+    "id": "troops/pekka_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/pekka_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 136,
+    "id": "troops/rocket_balloon_portrait",
+    "decision": "approved",
+    "target_id": "troops/rocket_balloon_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 137,
+    "id": "troops/siege_barracks_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/siege_barracks_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 138,
+    "id": "troops/sky_wagon_icon",
+    "decision": "keep_current",
+    "target_id": "troops/sky_wagon_icon",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 139,
+    "id": "troops/sneaky_goblin_portrait",
+    "decision": "approved",
+    "target_id": "troops/sneaky_goblin_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 140,
+    "id": "troops/stone_slammer_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/stone_slammer_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 141,
+    "id": "troops/super_archer_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_archer_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 142,
+    "id": "troops/super_barbarian_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_barbarian_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 143,
+    "id": "troops/super_bowler_portrait",
+    "decision": "approved",
+    "target_id": "troops/super_bowler_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 144,
+    "id": "troops/super_dragon_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_dragon_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 145,
+    "id": "troops/super_giant_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_giant_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 146,
+    "id": "troops/super_valkyrie_portrait",
+    "decision": "approved",
+    "target_id": "troops/super_valkyrie_portrait",
+    "reason": "Visually consistent and larger useful content; source pinned."
+  },
+  {
+    "number": 147,
+    "id": "troops/super_wall_breaker_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_wall_breaker_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 148,
+    "id": "troops/super_witch_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_witch_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 149,
+    "id": "troops/super_wizard_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/super_wizard_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 150,
+    "id": "troops/troop_launcher_icon",
+    "decision": "keep_current",
+    "target_id": "troops/troop_launcher_icon",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 151,
+    "id": "troops/valkyrie_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/valkyrie_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 152,
+    "id": "troops/wall_breaker_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/wall_breaker_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 153,
+    "id": "troops/wall_wrecker_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/wall_wrecker_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 154,
+    "id": "troops/witch_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/witch_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 155,
+    "id": "troops/wizard_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/wizard_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  },
+  {
+    "number": 156,
+    "id": "troops/yeti_portrait",
+    "decision": "keep_current",
+    "target_id": "troops/yeti_portrait",
+    "reason": "No sufficiently clear improvement in this review, differing artwork/edges, or uncertain high-resolution provenance."
+  }
+]
