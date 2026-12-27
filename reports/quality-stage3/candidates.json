@@ -1,0 +1,4338 @@
+[
+  {
+    "id": "battle_ui/icon_dc_tick",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/green_tick.png",
+    "git_sha": "9a2e066cff40ab3b7c3a5080b4c0460cd207154c",
+    "rule": "explicit UI alias"
+  },
+  {
+    "id": "battle_ui/icon_hv_attack_star",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/war_star.png",
+    "git_sha": "e4c09d8b8f790e29c51abd0d6e0202fe18e4910e",
+    "rule": "explicit UI alias"
+  },
+  {
+    "id": "battle_ui/icon_hv_clan_games_medal",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/clan_games.png",
+    "git_sha": "2eecf54f1ba62c7873fb235c6cd6444b303b1cc7",
+    "rule": "explicit UI alias"
+  },
+  {
+    "id": "battle_ui/icon_hv_trophy",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/trophy.png",
+    "git_sha": "e884d72ba96eb10c0bf3e34b6bcf0d49516661e2",
+    "rule": "explicit UI alias"
+  },
+  {
+    "id": "builder_base/baby_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/baby-dragon/icon.png",
+    "git_sha": "ac7c4bfceb250fde4836ffd0af699d12d8cda77d",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/heroes/battle_copter_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/heroes/battle-copter/icon.png",
+    "git_sha": "91a9f71e774103b940b2297d99b6e07e1b6f973c",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/heroes/battle_machine_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Battle_Machine.png",
+    "git_sha": "bc4b862acb9501e19fa0ddbb11253324582190b5",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/heroes/battle_machine_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/heroes/battle-machine/icon.png",
+    "git_sha": "4db12a3d55fa9d9a5a2fb82c90ac02acef8c8801",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/heroes/battle_machine_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Battle_Machine.png",
+    "git_sha": "92c75004badb745c595c8b9e8f9c8c349dc5cb7b",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/beta_minion_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Beta_Minion.png",
+    "git_sha": "a7bbf4a027065a517e7cdabbc9116851c7059951",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/beta_minion_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/beta-minion/icon.png",
+    "git_sha": "fb8dfa3865deb2a3853e2db9ba60200cec26409a",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/beta_minion_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Beta_Minion.png",
+    "git_sha": "742a48445d45c266b99375788fad22ee5ab8116c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/bomber_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/bomber/icon.webp",
+    "git_sha": "33019a2c0cd89f246a9c07d0ba459ed07500ff03",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "builder_base/troops/bomber_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Bomber.png",
+    "git_sha": "e7c816e7101b7f4b0867263563f9a6727025b733",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/bomber_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/bomber/icon.png",
+    "git_sha": "0d01f1ff82c46ae201ad5391406afb14a9c401ab",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/bomber_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Bomber.png",
+    "git_sha": "503ee70cfc34b6072b1d2f8eab41005c96aae1f7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/boxer_giant_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Boxer_Giant.png",
+    "git_sha": "e1354d287c466ab2cf5152c42b2281f136ce7437",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/boxer_giant_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/boxer-giant/icon.png",
+    "git_sha": "2c54019d73ca22cbb4d20daa631206725188f5bf",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/boxer_giant_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Boxer_Giant.png",
+    "git_sha": "9d50101e78f6454d3e64f2c3652d30f5a1210a3d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/cannon_cart_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/cannon_cart/icon.webp",
+    "git_sha": "fd4596af700b1ed56137d1b06cb1ee3416e827b2",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "builder_base/troops/cannon_cart_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Cannon_Cart.png",
+    "git_sha": "0f468585e12f2a8b9147fdbd2348a791ccc0b157",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/cannon_cart_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/cannon-cart/icon.png",
+    "git_sha": "cf076d179a4ade2c038aae03fdb319ac36708720",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/cannon_cart_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Cannon_Cart.png",
+    "git_sha": "4255be927ab2fe66905ff480869620c99d24ee98",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/drop_ship_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Drop_Ship.png",
+    "git_sha": "73f84b89a7f5691b752b2848b0872cfdb0a5c12f",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/drop_ship_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/drop-ship/icon.png",
+    "git_sha": "bc94f680ea2129d168e8a6b5ade814678fe5c53c",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/drop_ship_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Drop_Ship.png",
+    "git_sha": "f65906e9dec73518916c57858918d982b87d7187",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/electrofire_wizard_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/electrofire-wizard/icon.png",
+    "git_sha": "45d378089c9688d14170c350dc3edd9126f3cb22",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/hog_glider_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Hog_Glider.png",
+    "git_sha": "33d3365db50cc15ae2c7af1f1df133bbbca10e92",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/hog_glider_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/hog-glider/icon.png",
+    "git_sha": "63a4c36843e6581f2c6e84a9df45137f238b4732",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/hog_glider_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Hog_Glider.png",
+    "git_sha": "f37f1f17671996b4b373f1175a9e7ec9c9c2248d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/night_witch_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/night_witch/icon.webp",
+    "git_sha": "4af54a847ea2fd561211543dbb52fb540d2da242",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "builder_base/troops/night_witch_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Night_Witch.png",
+    "git_sha": "3db593f1597d3c7c313bd02b30da52365a04051c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/night_witch_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/night-witch/icon.png",
+    "git_sha": "78d577fd5214bb4dd8785295c698e37bea0b21e4",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/night_witch_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Night_Witch.png",
+    "git_sha": "e6ad76b560fe0f3bf687c2fdbb8df1da361f611f",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/power_pekka_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/power_pekka/icon.webp",
+    "git_sha": "693f5c7bcaae3c36afacd3709a258a974fdab748",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "builder_base/troops/power_pekka_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/power-pekka/icon.png",
+    "git_sha": "6cd173dbb4f3944a64bc8a4d15d16c9cccab144a",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/raged_barbarian_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Raged_Barbarian.png",
+    "git_sha": "1f35b4b7432104d55bdbfeb6ec00c29ed11d3e1a",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/raged_barbarian_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/raged-barbarian/icon.png",
+    "git_sha": "cfbb97c4215d77cefaaab6ce72a3b66f242c979b",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/raged_barbarian_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Raged_Barbarian.png",
+    "git_sha": "ddc0c022be369e594fb230b21900010f39a341a0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/sneaky_archer_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Sneaky_Archer.png",
+    "git_sha": "0a189205d351ad86475048b864e124a3017a23fc",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_base/troops/sneaky_archer_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/troops/sneaky-archer/icon.png",
+    "git_sha": "3a43201fc9d78291585d1676451497a9b1e1c03f",
+    "rule": "exact builder entity"
+  },
+  {
+    "id": "builder_base/troops/sneaky_archer_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Sneaky_Archer.png",
+    "git_sha": "5a60145af7f069dd184e6886e346879450aa2824",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "builder_halls/builder_hall_1",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/1.png",
+    "git_sha": "92e0a756062caa1620ba58462bebddfd3336e25a",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_1",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-1.png",
+    "git_sha": "b41bd72d14775a57be545e1fd8b848f44de617cf",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_10",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-10.png",
+    "git_sha": "d7a8394136715e48afb40fa4622b83e22ed3a9f3",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_2",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/2.png",
+    "git_sha": "dee9671ab7683e520de48e28a5c0f48620ada92f",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_2",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-2.png",
+    "git_sha": "f564777cd0af2bd2df9ea7209ed081cf9f28b3c1",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_3",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/3.png",
+    "git_sha": "9e30487686b443b15afd28ebb18e2675cd72879e",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_3",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-3.png",
+    "git_sha": "1923dffb902a97c57caf5d807bf9b23867b381f6",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_4",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/4.png",
+    "git_sha": "e50fd5fbbbb53ce121a5f3abf979742a7baa9803",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_4",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-4.png",
+    "git_sha": "9ef63ac18779f0d7807b8d402975a5eafec1279b",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_5",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/5.png",
+    "git_sha": "1c7023c373847b2e185d913a8281a54f0b85f634",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_5",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-5.png",
+    "git_sha": "a6070bde33ee4e787332014cac252da94c922203",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_6",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/6.png",
+    "git_sha": "06e7ec1b55c265296cdcf13dbd1e49800c775549",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_6",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-6.png",
+    "git_sha": "f113eec270f0ecd8ade2a031646c94e01f29ebb8",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_7",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/7.png",
+    "git_sha": "bbf27d6e2a4eef999a6edfa95c9623700c9a5cbd",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_7",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-7.png",
+    "git_sha": "2e2f54899755b2d33f05e1e72e972f9f25ae6d6a",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_8",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/8.png",
+    "git_sha": "980bf6d323c6d77b24a093a1aa96f1c574844f89",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-8.png",
+    "git_sha": "2ce0d8f8781c5d6fe8ade795aa502a440e851e46",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_9",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "builderhalls/9.png",
+    "git_sha": "354a1315e16cd6cf96ecdacabe074a05264fb5ab",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "builder_halls/builder_hall_9",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/builder/builder-hall/normal/level-9.png",
+    "git_sha": "87dd48542467c2a5f85d8ade6058adfb810a7044",
+    "rule": "exact builder hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_1",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-1.png",
+    "git_sha": "d2105edfdb552463c41ec8a2694a7f5ba20e5519",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_10",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-10.png",
+    "git_sha": "c9ccb014b1ebecb9ad31592d8dc9dfe3a9b878b2",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_2",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-2.png",
+    "git_sha": "9414c27eca72289025e56b946dc4de24c833e878",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_3",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-3.png",
+    "git_sha": "2d122275df7bd16c7fc640e851d01baf7ae8368b",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_4",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-4.png",
+    "git_sha": "bbbe4eebf231cf5c3578508cf0d8f3fcee93d240",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_5",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-5.png",
+    "git_sha": "9b06cfdbc0f78a503505cda71270e030bc6d7825",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_6",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-6.png",
+    "git_sha": "26ea6da77c2a769965bd2cc3ab12412d88a81f19",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_7",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-7.png",
+    "git_sha": "0946f505cbca4b1d99f5e2e7c879f02057b7f4e4",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-8.png",
+    "git_sha": "9e6cf8ba44010d95417552010b5c39dad90dea34",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "capital_halls/capital_hall_9",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/halls/capital-hall/normal/level-9.png",
+    "git_sha": "5c0b2852e10477a6e02ddd06631422ab673e4777",
+    "rule": "exact capital hall level"
+  },
+  {
+    "id": "clan_capital/troops/battle_ram_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/battle-ram/icon.png",
+    "git_sha": "ac8bfbb31d4b0df0d66f7fea5451393760f362a9",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/flying_fortress_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/flying-fortress/icon.png",
+    "git_sha": "49a50386c6fe49666c3310b427b2296701173aa9",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/hog_raiders_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/hog-raiders/icon.png",
+    "git_sha": "f72172502adbb5f07b2df94890ca05716741500f",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/inferno_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/inferno-dragon/icon.png",
+    "git_sha": "2eb363911c42f1553c87d6d613d5a789795f12f5",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/mega_sparky_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/mega-sparky/icon.png",
+    "git_sha": "2dbeaedf41976b58624fe563634f1e1bade31f79",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/mountain_golem_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/mountain-golem/icon.png",
+    "git_sha": "0216c4184b3c6d7d1f5a96d016c63d2422e2b2ce",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/raid_cart_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/raid-cart/icon.png",
+    "git_sha": "bb6aa2a28b55377e7fede8b3927ea5a0e6612209",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/skeleton_barrels_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/skeleton-barrels/icon.png",
+    "git_sha": "538323a020b3107d36b0b7362977aa2fd7d48b4b",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/super_barbarian_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/super-barbarian/icon.png",
+    "git_sha": "f0f9f6da4e718752ee14b728b8499090f719b057",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/super_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/super-dragon/icon.png",
+    "git_sha": "863c78c0e6ab7a63a08fea9714e165a52ed0a040",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/super_giant_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/super-giant/icon.png",
+    "git_sha": "41bf8cc31f20b658720d874553596cb61a8b4a56",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/super_miner_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/super-miner/icon.png",
+    "git_sha": "05a04410b0c05664b7a0762b4e1302664c763194",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_capital/troops/super_wizard_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/clan-capital/troops/super-wizard/icon.png",
+    "git_sha": "3036718b5a960595ac69b0b853dca6bc4e601ae4",
+    "rule": "exact capital troop icon"
+  },
+  {
+    "id": "clan_labels/base_designing",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/base_designing.webp",
+    "git_sha": "4ead3655b07f0d88b293f710004cc91510c6f113",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/builder_base",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/builder_base.webp",
+    "git_sha": "eb16fb3a41222553f9024e39ac24897750ab4022",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/clan_capital",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/clan_capital.webp",
+    "git_sha": "8db831c804a210307a0034492b8cd55631e234b3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/clan_games",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/clan_games.webp",
+    "git_sha": "4ab3fa55c9dff75f61fc06d9e6f950e59f299309",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/clan_war_league",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/clan_war_league.webp",
+    "git_sha": "4e3c11e5f404c41bd2dea95732bd2eaf5a806a3a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/clan_wars",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/clan_wars.webp",
+    "git_sha": "a3c67bacb0817a5970dfa7bcc44277503cd50885",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/competitive",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/competitive.webp",
+    "git_sha": "7b7af39af2c9ade86c31b41aa5dd43b28f683692",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/donations",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/donations.webp",
+    "git_sha": "7dda6bc876214f4aa852706cb6162b1e0abae6ae",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/farming",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/farming.webp",
+    "git_sha": "23f75a3c74802971090196979b09bb693ea1e44c",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/friendly",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/friendly.webp",
+    "git_sha": "998996a4f05e6ae39ecf834bab0c9367c74a96b0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/friendly_wars",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/friendly_wars.webp",
+    "git_sha": "c6931cf207ba150cd4f2bf0eebf8ea650619ae48",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/international",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/international.webp",
+    "git_sha": "0b4418d9aba1247f3e41732437031b09ec45eab3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/newbie_friendly",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/newbie_friendly.webp",
+    "git_sha": "a9270db2f153d0da110787ca82c78e987830bc57",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/relaxed",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/relaxed.webp",
+    "git_sha": "f1a8412e55c021c7e73869e2eb08e81ffb83f3d8",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/talkative",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/talkative.webp",
+    "git_sha": "e3820e0ebcb6f676570cf7735f5a1357cf7ed6af",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/trophy_pushing",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/trophy_pushing.webp",
+    "git_sha": "780da31cc3805a500008147c636f8b13ccfe2bb5",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "clan_labels/underdog",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/clan_labels/underdog.webp",
+    "git_sha": "f4d87f9d63d570dd9d48b704c3f3cdca03973048",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/action_figure",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/action_figure.webp",
+    "git_sha": "745b0fe00e92672ba5ccb21887d2ee3f5898b955",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/action_figure",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/action-figure/icon.png",
+    "git_sha": "842a5f1821840488668ea75e6fd39c27cd8e290e",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/archer_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/archer_puppet.webp",
+    "git_sha": "92d9f94d4d22b0e0a18371d0ff75d101e0ff1769",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/archer_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/archer-puppet/icon.png",
+    "git_sha": "f5541393a7e1812669f7aaae81ae8bf10409d96e",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/barbarian_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/barbarian_puppet.webp",
+    "git_sha": "4d9ad7e383b983a57e41d220e743a0df8c71c910",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/barbarian_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/barbarian-puppet/icon.png",
+    "git_sha": "e25444c8bda081f874c6febbd6b850ed97c8ed3b",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/dark_crown",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/dark_crown.webp",
+    "git_sha": "400ff8905f82ea5c70aeda0974485dd6c9ba31d8",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/dark_crown",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/dark-crown/icon.png",
+    "git_sha": "77a53ebda852f4ceb656251bfef38068b12cbc7b",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/dark_orb",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/dark_orb.webp",
+    "git_sha": "8eec027b9bf8bb2ae3f7476ad8fda36a3d3e49e2",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/dark_orb",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/dark-orb/icon.png",
+    "git_sha": "68d369c5f9b7215d4380fd2fe25d06c4a1cb36b0",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/earthquake_boots",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/earthquake_boots.webp",
+    "git_sha": "df2b6ab1a8f6af51e8a3bc341c889e659f7d6507",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/earthquake_boots",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/earthquake-boots/icon.png",
+    "git_sha": "7e0cf02effbf848c264c7b9e7ace442a72228266",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/electro_boots",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/electro_boots.webp",
+    "git_sha": "a6ae001c6689c7c2f2c58f1d9b329bd41039c2d4",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/electro_boots",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/electro-boots/icon.png",
+    "git_sha": "ae731f6f5c8924feafad3d1170d9af440e5d20d7",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/electro_fangs",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/electro_fangs.webp",
+    "git_sha": "3139b2f2091c0b66462f1061fa20378442be7532",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/electro_fangs",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/electro-fangs/icon.png",
+    "git_sha": "c996ae5e68904620f8b3d2cd3bfc78081fea5763",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/eternal_tome",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/eternal_tome.webp",
+    "git_sha": "976d1c715fb16ab002c06eed3f84177c166c1d75",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/eternal_tome",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/eternal-tome/icon.png",
+    "git_sha": "e08ab2c197ce55e53cbd5bf0905a2856cb8ee508",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/fire_heart",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/fire_heart.webp",
+    "git_sha": "70e12cef4d96f63500674fe75a6ecb0d9b84f36f",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/fire_heart",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/fire-heart/icon.png",
+    "git_sha": "de95a689407e15a69c2cf12665fd73053923b5d6",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/fireball",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/fireball.webp",
+    "git_sha": "c29b27fdd796006f339c9367a1e0d38479b151d0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/fireball",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/fireball/icon.png",
+    "git_sha": "535022d626e84185893156e6a346db7ada134001",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/flame_blower",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/flame_blower.webp",
+    "git_sha": "0bfd357c7d86ff01ae8fbdc138bf7be008764e69",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/flame_blower",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/flame-blower/icon.png",
+    "git_sha": "6f2d5d6c99882d20febf22c66be9c9bae6295d88",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/frost_flake",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/frost_flake.webp",
+    "git_sha": "136630cc681f027c2ca13a9b94c462ce289082ec",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/frost_flake",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/frost-flake/icon.png",
+    "git_sha": "daa51313b4b3a4e501f5889c8b9a148602f3b0ca",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/frozen_arrow",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/frozen_arrow.webp",
+    "git_sha": "0df220e548d58611bd0bd96d5effe3964cbd408f",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/frozen_arrow",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/frozen-arrow/icon.png",
+    "git_sha": "cba8cdb92d91fded87a1db4338054928393573c3",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/giant_arrow",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/giant_arrow.webp",
+    "git_sha": "e7252e7005607e4c5ddd5e851ab40d64aeb37638",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/giant_arrow",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/giant-arrow/icon.png",
+    "git_sha": "bfa3a6ecc4d345a9f33817accdf7c407f23c5c3b",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/giant_gauntlet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/giant_gauntlet.webp",
+    "git_sha": "e9a839766f7ad0c38f4162a0ea6bef1230935b8d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/giant_gauntlet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/giant-gauntlet/icon.png",
+    "git_sha": "9510e86a4a6cfa8a936a29157e543f3e185d4804",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/haste_vial",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/haste_vial.webp",
+    "git_sha": "ecec1109b8c4fde73fa23973dfb23e89243f09fc",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/haste_vial",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/haste-vial/icon.png",
+    "git_sha": "e5cf69eae0fe9cf8dc9381c41ee8325947e9b368",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/healer_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/healer_puppet.webp",
+    "git_sha": "4a0f025d17607ff3f1432e38b28ad0c3f544a2f1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/healer_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/healer-puppet/icon.png",
+    "git_sha": "23aaa864ef8f74895ce67e82c398726739c8e0d3",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/healing_tome",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/healing_tome.webp",
+    "git_sha": "fd5e8421aab1005ee2d7fc3037fa9a2ddfcc258a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/healing_tome",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/healing-tome/icon.png",
+    "git_sha": "acc4ca74c9266a051a8dd4df474373ac9f3fdec2",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/henchmen_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/henchmen_puppet.webp",
+    "git_sha": "22ab11b682d1c9c33773a740a2c3064f8424fee6",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/henchmen_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/henchmen-puppet/icon.png",
+    "git_sha": "155a669a05263f6bd0ee6c9bac2d163641b44ba4",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/heroic_torch",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/heroic_torch.webp",
+    "git_sha": "79183c947a0e927d068a350313df6495466f202d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/heroic_torch",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/heroic-torch/icon.png",
+    "git_sha": "c082a7c92b3d803ec8d4e4f7699384ffce598189",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/hog_rider_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/hog_rider_puppet.webp",
+    "git_sha": "06901a6c8816a20ff47c60cc5f4c630aa99f3b18",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/hog_rider_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/hog-rider-puppet/icon.png",
+    "git_sha": "cc88f9debe7d2c7547f64dec32f7e9e1e3174208",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/invisibility_vial",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/invisibility_vial.webp",
+    "git_sha": "4292a82fcc9a38a480e74da265d811c8a19db3e2",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/invisibility_vial",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/invisibility-vial/icon.png",
+    "git_sha": "ae4d523f86985c755db2ae0349d58916668a214c",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/lavaloon_puppet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/lavaloon_puppet.webp",
+    "git_sha": "89b3ac3dee064eeb6f720353c8210bd2aa4e4ac1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/lavaloon_puppet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/lavaloon-puppet/icon.png",
+    "git_sha": "5f39f836531e10cd9ae5524169a4b3eaab0adb35",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/life_gem",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/life_gem.webp",
+    "git_sha": "ec48ac0fad5977b298d7ddb0aacf1cb1d5c364b4",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/life_gem",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/life-gem/icon.png",
+    "git_sha": "b564e81d3e8341a9cfa15c85f69bc7f1aee9a751",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/magic_mirror",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/magic_mirror.webp",
+    "git_sha": "4d5eddd66b6f9c96c8f8bdd04ecf67f66f882059",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/magic_mirror",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/magic-mirror/icon.png",
+    "git_sha": "07ee504c5d599419a02f1b224190197a0733171e",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/metal_pants",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/metal_pants.webp",
+    "git_sha": "39258c22daac18c0da67c45dda7302be3775d806",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/metal_pants",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/metal-pants/icon.png",
+    "git_sha": "ddcbcd0dd7b45f4090a4a1c0c70b54a79d96e551",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/meteor_staff",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/meteor_staff.webp",
+    "git_sha": "f7e40b3cba27899b3d37d0f6c2d1af20f2e7a1f3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/meteor_staff",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/meteor-staff/icon.png",
+    "git_sha": "20f9f06d8b5c01d9aa05584bcd225f0be95ecb5a",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/monolith_arrow",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/monolith-arrow/icon.png",
+    "git_sha": "6aa228f62709ef61a5297a727e32267307dfeaa6",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/noble_iron",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/noble_iron.webp",
+    "git_sha": "86e26502ce3dcc357095d8fc40cb442d9ee52f7e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/noble_iron",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/noble-iron/icon.png",
+    "git_sha": "6bd397232d097921d7b9d868dfe5c284ccf04604",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/portal_pendant",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/portal-pendant/icon.png",
+    "git_sha": "b5faec58e5c20ad265076c4d2e94860f84abce31",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/rage_gem",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/rage_gem.webp",
+    "git_sha": "2350f9beeebb2685a47399381684d0bdb7af9914",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/rage_gem",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/rage-gem/icon.png",
+    "git_sha": "58dbdf062fbd29aa76ef9a83a3f83a21a76aad15",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/rage_vial",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/rage_vial.webp",
+    "git_sha": "5ec933162acf04440f9db5e1bc719e2012e627b9",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/rage_vial",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/rage-vial/icon.png",
+    "git_sha": "56a9eb8d941288c60eda989f87488ed003d994b8",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/revenge_deck",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/revenge-deck/icon.png",
+    "git_sha": "5ffbe8ae2d6ebb2d584aa758ab82cafb289cd634",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/rocket_backpack",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/rocket_backpack.webp",
+    "git_sha": "289bf796a526f6a001914edaea694252fbd57d3d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/rocket_backpack",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/rocket-backpack/icon.png",
+    "git_sha": "d13c31b3bdb4621fe321da3282b463836519c3ab",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/rocket_spear",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/rocket_spear.webp",
+    "git_sha": "6b528cb7840d9ba9028ffe79f9ccbdb382cb6e51",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/rocket_spear",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/rocket-spear/icon.png",
+    "git_sha": "9c3d90a2af461b193cdd6749546103cd0459ca08",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/royal_gem",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/royal_gem.webp",
+    "git_sha": "6f80a05de0fd5f77eee00ad3e2fad6001e37e42e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/royal_gem",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/royal-gem/icon.png",
+    "git_sha": "309fc648077f23e6968eec0d30c5cc621460a0eb",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/seeking_shield",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/seeking_shield.webp",
+    "git_sha": "7291fac05e1e4efe7304c4ef3d4a90c2d6be34c0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/seeking_shield",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/seeking-shield/icon.png",
+    "git_sha": "b7f1675f1cbe84d0b1f1ebd49cd7121cf584feb4",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/snake_bracelet",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/snake_bracelet.webp",
+    "git_sha": "ed84bc0e334d21b17a6645801484896f3a228aef",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/snake_bracelet",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/snake-bracelet/icon.png",
+    "git_sha": "56facdcbe7634d3b6177707399ed2deb7ba1ab43",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/spiky_ball",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/spiky_ball.webp",
+    "git_sha": "9d2da0d98f941e89a88d8d76caa61348877ca333",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/spiky_ball",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/spiky-ball/icon.png",
+    "git_sha": "d1275be1288fdacedf0364b632fc0a2f3b58cfdd",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/stick_horse",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/stick_horse.webp",
+    "git_sha": "7272fa6683845bda2732dfb641755bef43105662",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/stick_horse",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/stick-horse/icon.png",
+    "git_sha": "da1d211095f04a223fd662b54d1cd7ea46f0a610",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/stun_blaster",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/stun_blaster.webp",
+    "git_sha": "5198d69b26919a28652f510fa072e250fda5adf0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/stun_blaster",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/stun-blaster/icon.png",
+    "git_sha": "9e16475f0f63fabf9e041c250fc4ee3a63d5c9b2",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "equipment/vampstache",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/equipment/vampstache.webp",
+    "git_sha": "b3d15db3983ef620a661856c113b78a6982b6760",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "equipment/vampstache",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/hero-equipment/vampstache/icon.png",
+    "git_sha": "5a37d9a43290ec79e5c49adf19398aff42d253c2",
+    "rule": "exact equipment"
+  },
+  {
+    "id": "guardians/logger_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/guardians/logger/icon.webp",
+    "git_sha": "346fe2b2ca58658b0f1c30f0153f0a6d7c28107c",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "guardians/longshot_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/guardians/longshot/icon.webp",
+    "git_sha": "5082ec620c9249a116819d53322d1fd77357537e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "guardians/smasher_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/guardians/smasher/icon.webp",
+    "git_sha": "e71e06d7203ad92c15f0d1ac5e575c5f462c96bc",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "helpers/alchemist",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/helpers/alchemist.webp",
+    "git_sha": "aa88977c5fc25f48890984e90ece637646130f4a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "helpers/lab_assistant",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/helpers/lab_assistant.webp",
+    "git_sha": "82e0e64ae1e29aa77216192dcc6dc9e8166624ae",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "helpers/prospector",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/helpers/prospector.webp",
+    "git_sha": "3412358e0bb994450a4d7717dfd5cdda8211cf0d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "heroes/archer_queen_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Archer_Queen.png",
+    "git_sha": "1eb9becdc9c450a660e1c59a6e384bcee2dc7603",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/archer_queen_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/archer-queen/icon.png",
+    "git_sha": "68eac897a273ae5d566629f72adac280e4401278",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/archer_queen_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Archer_Queen.png",
+    "git_sha": "42ef311fbe5fec1518fddc1eefabe97477197e1c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/barbarian_king_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Barbarian_King.png",
+    "git_sha": "fd77472e3f27db1e49374bf9cca67f2487e44cf3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/barbarian_king_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/barbarian-king/icon.png",
+    "git_sha": "189904dd8eb7c6c586c1933e1ef9fca7e1c44fd9",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/barbarian_king_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Barbarian_King.png",
+    "git_sha": "da42b161d29626236606026124b5e479100be402",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/dragon_duke_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/dragon-duke/icon.png",
+    "git_sha": "2f939a04677c791082b14b2674b0ded1c9325854",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/grand_warden_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Grand_Warden.png",
+    "git_sha": "054a11fb7b89f5e113eb5c14b2df3c6bedb90b8c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/grand_warden_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/grand-warden/icon.png",
+    "git_sha": "ea86ea3708f585aa066a5068a00ef7348b9f4547",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/grand_warden_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Grand_Warden.png",
+    "git_sha": "e24b18fefff3ab24d2db18793a839f0a66c29cfd",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/minion_prince_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/minion-prince/icon.png",
+    "git_sha": "67aa2d8ad03a119f91a7f7e1970e613bb5652248",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/royal_champion_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Royal_Champion.png",
+    "git_sha": "f5a919b591bb411c15455940cdb47b10384c4255",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "heroes/royal_champion_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/heroes/royal-champion/icon.png",
+    "git_sha": "8e2febed6429d9eae4a677674fc972922fa289ed",
+    "rule": "exact hero icon"
+  },
+  {
+    "id": "heroes/royal_champion_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Royal_Champion.png",
+    "git_sha": "3aa9f652975ba86fe7817228d4d3ef8e0703df61",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "magic_items/book_of_building",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/book_of_building.webp",
+    "git_sha": "659b4addfdfa9de1f9b1357112d349effa1b2a3d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/book_of_everything",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/book_of_everything.webp",
+    "git_sha": "599b30e950fbd462d2b90ce1e4cf57a82fedcee1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/book_of_fighting",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/book_of_fighting.webp",
+    "git_sha": "44c2c3e8f808d439efbaca723f4abcfd27c2c2df",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/book_of_heroes",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/book_of_heroes.webp",
+    "git_sha": "5f1aac229abbbf82ba2490c7a4403bd4ec93b9b6",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/book_of_spells",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/book_of_spells.webp",
+    "git_sha": "a793f4f39d2a22edb21aaf0ab2ab2bad02f96223",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/builder_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/builder_potion.webp",
+    "git_sha": "45f0be1341b3dd7ad9ca89c5800fa0a5dcc173d1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/builder_star_jar",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/builder_star_jar.webp",
+    "git_sha": "f422a2b3929bdfdbbb1a93213022694e4bbe7fe1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/clock_tower_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/clock_tower_potion.webp",
+    "git_sha": "3202da7545454a2632e3718a978d3282c0bf2044",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/hammer_of_building",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/hammer_of_building.webp",
+    "git_sha": "a90f9d7487453fed248f64213b103bb497980edb",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/hammer_of_fighting",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/hammer_of_fighting.webp",
+    "git_sha": "c1d33046eb0d53afe08abbd3145abf11e0fe2ed0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/hammer_of_heroes",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/hammer_of_heroes.webp",
+    "git_sha": "f031bc0fcfac6bcfda71944df4fca38981e4c5e3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/hammer_of_spells",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/hammer_of_spells.webp",
+    "git_sha": "3d42c71f1374b08c3db304c559013591363a096a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/hero_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/hero_potion.webp",
+    "git_sha": "f7d395ade92ded206e3aafdacf430cc5cc8c17f1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/pet_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/pet_potion.webp",
+    "git_sha": "0eb96c633e7b157f6534f090d6a757a34a938f2f",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/power_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/power_potion.webp",
+    "git_sha": "cc104c39e23b3efe28945c8b7f08b835d63a2920",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/research_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/research_potion.webp",
+    "git_sha": "f8fbacc3c2cdd4191f26236097386ca962ba8f72",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/resource_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/resource_potion.webp",
+    "git_sha": "f026b9642b79674c804d6956cb4dff497838177e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/rune_of_builder_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/rune_of_builder_elixir.webp",
+    "git_sha": "378687c9cf933a5b43d1b729e9f556e0cee4e5dd",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/rune_of_builder_gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/rune_of_builder_gold.webp",
+    "git_sha": "19a324568f8f5d5731c0997537d40594f7371c0e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/rune_of_dark_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/rune_of_dark_elixir.webp",
+    "git_sha": "ce5648398b9c20397ef0043c42bd0795b5dcbf7f",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/rune_of_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/rune_of_elixir.webp",
+    "git_sha": "dc4d400a9c0294480d1e1581d1adc8b54a15d403",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/rune_of_gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/rune_of_gold.webp",
+    "git_sha": "e0d54602ed25e39691126e053adfa56444b15843",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/shovel_of_obstacles",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/shovel_of_obstacles.webp",
+    "git_sha": "95eaccb2abc6e6d801050d02cf074e42fe870617",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/super_potion",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/super_potion.webp",
+    "git_sha": "b68df48acfe0078f8143c5873c7e6d7d8cbb59c7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_items/wall_ring",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_items/wall_ring.webp",
+    "git_sha": "ac3ba8d9c5c10aacb4c3de396f72049f87ae9052",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_snacks/clan_castle_cake",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_snacks/clan_castle_cake.webp",
+    "git_sha": "fdbbd135358e5a2756bc204193ba8e5c90b02bed",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_snacks/mighty_morsel",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_snacks/mighty_morsel.webp",
+    "git_sha": "161da7a55c5acb8f91eac1350f965339117e7dba",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_snacks/power_pancakes",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_snacks/power_pancakes.webp",
+    "git_sha": "a617a44f8886a37743f8387fbd729b9a431de0c7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "magic_snacks/study_soup",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/magic_snacks/study_soup.webp",
+    "git_sha": "6bf6ca0ffc0948da5ae7d6d570d1fe93467c08e3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/angry_jelly_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/angry_jelly/icon.webp",
+    "git_sha": "603f8e01a04c45dae28d2ffcc42203541851bd60",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/angry_jelly_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/angry-jelly/icon.png",
+    "git_sha": "b79195db06ed9126112d6829f7488db0d7de415d",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/angry_jelly_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/angry-jelly/normal.png",
+    "git_sha": "fbf69ab7bad5309b267bebf2d88b354c73641c54",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/diggy_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/diggy/icon.png",
+    "git_sha": "8209c52fc60a1732b28144092b9d644620a8676f",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/diggy_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/diggy/normal.png",
+    "git_sha": "cdd459c39511058ca1b82bce0723fedb0d465f53",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/electro_owl_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/electro_owl/icon.webp",
+    "git_sha": "8c0f7279dfd0cc4e971579733b12768b95237685",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/electro_owl_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/electro-owl/icon.png",
+    "git_sha": "20f41db17fcf532a23c05e52c437e1487bf68447",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/electro_owl_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/electro-owl/normal.png",
+    "git_sha": "845ad742256268b0f4a355f734a9c111af2bc1fb",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/frosty_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/frosty/icon.webp",
+    "git_sha": "543028575037d3828055f05f5bc3d7d1ea71d26c",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/frosty_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/frosty/icon.png",
+    "git_sha": "712d46301bb8833b9599a662597d54f83bd59078",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/frosty_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/frosty/normal.png",
+    "git_sha": "96f0a6bbb0d1df5b8cacf2ac618bc43b8bd65951",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/greedy_raven_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/greedy-raven/icon.png",
+    "git_sha": "1d8c732cec4e16c0b025e54b3454b604e0759f5d",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/greedy_raven_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/greedy-raven/normal.png",
+    "git_sha": "0ce1daa6236b0d70d998495a58d4fa0811e1817f",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/lassi_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/lassi/icon.png",
+    "git_sha": "97be165b2f28fcf6111ffc77dde50dd9136cb40b",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/lassi_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/lassi/normal.png",
+    "git_sha": "3fa65e57528f27e4e034abdbee800e285cc5cb97",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/mighty_yak_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/mighty_yak/icon.webp",
+    "git_sha": "fdcfd4fb41f35c249452a503bd91b13dd42fafa1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/mighty_yak_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/mighty-yak/icon.png",
+    "git_sha": "fa19017ae8d1cf4f21670197b9b88e9fd2382bed",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/mighty_yak_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/mighty-yak/normal.png",
+    "git_sha": "cacb89da36705360bbe3aa4c96e28d3e574a921e",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/phoenix_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/phoenix/icon.webp",
+    "git_sha": "37ab6b5df2ecb0a495636a100bdadc83932179b7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/phoenix_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/phoenix/icon.png",
+    "git_sha": "785339cd7285e6aa3a097fcdd8d723c9f2237393",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/phoenix_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/phoenix/normal.png",
+    "git_sha": "b94ad35d2b5a106b35ed1c305232f8778a0dc82d",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/poison_lizard_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/poison-lizard/icon.png",
+    "git_sha": "a4d2218d9c19f0921cede8d4f9cbfa988b51fd96",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/poison_lizard_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/poison-lizard/normal.png",
+    "git_sha": "ab6f32767fdcd81c45ac7637351451557fb68c63",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/sneezy_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/sneezy/icon.webp",
+    "git_sha": "37812c400be12da690fe494cee6c1fda237a7f52",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/sneezy_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/sneezy/icon.png",
+    "git_sha": "b515782b138a908547ea27782bdd0fc048f10f24",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/sneezy_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/sneezy/normal.png",
+    "git_sha": "0e1c277e448117ba60c2117f4c7480110b29a494",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/spirit_fox_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/spirit_fox/icon.webp",
+    "git_sha": "c3f4e3f356ce6298340c962e413af9e3e0d8d818",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/spirit_fox_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/spirit-fox/icon.png",
+    "git_sha": "488fbc309a357da95b4e9b78038bbdf0a47944d0",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/spirit_fox_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/spirit-fox/normal.png",
+    "git_sha": "e3b7353b7fb3d29d5902dc0e070bd594c59302d9",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/unicorn_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/pets/unicorn/icon.webp",
+    "git_sha": "6f49326b1d753ee1ea9abf99af43864d958ddbd4",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "pets/unicorn_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/unicorn/icon.png",
+    "git_sha": "f2feffd61dcabe055204704969362b3f4dcbf301",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "pets/unicorn_portrait",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/pets/unicorn/normal.png",
+    "git_sha": "7df167c973f2136bb2fdf08b161215952d877557",
+    "rule": "exact pet and artwork type"
+  },
+  {
+    "id": "player_labels/active_daily",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/active_daily.webp",
+    "git_sha": "b8ce0ff649c58cff18cf496eede6bb2956467540",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/active_donator",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/active_donator.webp",
+    "git_sha": "7dda6bc876214f4aa852706cb6162b1e0abae6ae",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/amateur_attacker",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/amateur_attacker.webp",
+    "git_sha": "a7027a15da469a82b5dc96353a32977d38d7bbf5",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/base_designing",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/base_designing.webp",
+    "git_sha": "4ead3655b07f0d88b293f710004cc91510c6f113",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/builder_base",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/builder_base.webp",
+    "git_sha": "eb16fb3a41222553f9024e39ac24897750ab4022",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/clan_capital",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/clan_capital.webp",
+    "git_sha": "8db831c804a210307a0034492b8cd55631e234b3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/clan_games",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/clan_games.webp",
+    "git_sha": "4ab3fa55c9dff75f61fc06d9e6f950e59f299309",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/clan_war_league",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/clan_war_league.webp",
+    "git_sha": "4e3c11e5f404c41bd2dea95732bd2eaf5a806a3a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/clan_wars",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/clan_wars.webp",
+    "git_sha": "a3c67bacb0817a5970dfa7bcc44277503cd50885",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/competitive",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/competitive.webp",
+    "git_sha": "7b7af39af2c9ade86c31b41aa5dd43b28f683692",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/farming",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/farming.webp",
+    "git_sha": "23f75a3c74802971090196979b09bb693ea1e44c",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/friendly",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/friendly.webp",
+    "git_sha": "998996a4f05e6ae39ecf834bab0c9367c74a96b0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/friendly_wars",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/friendly_wars.webp",
+    "git_sha": "c6931cf207ba150cd4f2bf0eebf8ea650619ae48",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/hungry_learner",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/hungry_learner.webp",
+    "git_sha": "9fcbce28e6973cfd8412a68bf19ce47fa56cabd4",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/newbie",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/newbie.webp",
+    "git_sha": "a9270db2f153d0da110787ca82c78e987830bc57",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/talkative",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/talkative.webp",
+    "git_sha": "e3820e0ebcb6f676570cf7735f5a1357cf7ed6af",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/teacher",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/teacher.webp",
+    "git_sha": "5061f0c7f7405078bb25935d3de2aee619c55135",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/trophy_pushing",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/trophy_pushing.webp",
+    "git_sha": "780da31cc3805a500008147c636f8b13ccfe2bb5",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "player_labels/veteran",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/player_labels/veteran.webp",
+    "git_sha": "76770dc89f6b96804d6e2d1405a083a182600a49",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/builder_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/builder_elixir.webp",
+    "git_sha": "caec89f9d6aaabee12fcab4455f7d1d616bd8fdb",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/builder_elixir",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/elixir-b.png",
+    "git_sha": "33790af7e2075c5098f8121a3e4fa87f07a1fe10",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/builder_gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/builder_gold.webp",
+    "git_sha": "b91ca84c0ad29a36be087ab669bc9b63cdca2fe9",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/builder_gold",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gold-b.png",
+    "git_sha": "d003d8fa2f5d92d5ec39901d3a64abf68c2ac4d9",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/capital_gold",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gold-c.png",
+    "git_sha": "b1e8aa7407a4de7dc441ffa4f0ad281f2738f2d8",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/capital_gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/capital_gold.png",
+    "git_sha": "32028662d096e0c96b588834beaded2d6244bde1",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/dark_elixir",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/dark-elixir.png",
+    "git_sha": "996f938dd4cb6bb1dadb64e0f0f6580edf946e89",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/dark_elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/dark_elixir.png",
+    "git_sha": "08a597c74db324e3d97e349dc464e997b85091a0",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/elixir.webp",
+    "git_sha": "d539129fdf55342a3d3c1a1e2257216436b3484c",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/elixir",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/elixir.png",
+    "git_sha": "b76a5f2041a99ecea90ef02b83f5e0a2e4083bb2",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/elixir",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/elixir.png",
+    "git_sha": "1064f4e3bea6b0c0a5b9241ac5fda3f11066a6c7",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/gems",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/gems.webp",
+    "git_sha": "c93206ced1b68027373f7b60cbccd500f2580c7a",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/gems",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gem.png",
+    "git_sha": "aaa988ffc0e8a774c6696e6098dd2c77a0e66090",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/gold.webp",
+    "git_sha": "288b11926c63f78e4c0d2ec89ba8c67e5fadeb83",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/gold",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/gold.png",
+    "git_sha": "43d4f10542e90900ca195a18fdb680aa247f9b09",
+    "rule": "exact resource"
+  },
+  {
+    "id": "resources/gold",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/gold.png",
+    "git_sha": "2fb3ba96fc6d9c18f07db8a82f794b5077d8baa7",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/league_medals",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/cwl_medal.png",
+    "git_sha": "1394f5777bb8a06e030ab556177c5e8fa66b8c10",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/raid_medals",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/raid_medals.webp",
+    "git_sha": "5a37b9aefe16473936d19db72694e06f92d30ea5",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "resources/raid_medals",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/raid_medal.png",
+    "git_sha": "957fb9a5e143c1ff6be920d2dec2b1a23070cf43",
+    "rule": "resource alias"
+  },
+  {
+    "id": "resources/sparky_stones",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/resources/sparky_stones.webp",
+    "git_sha": "4a69919d3e58d4782441c4e32205eca1b4616645",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/angry_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/angry-spell/icon.png",
+    "git_sha": "2cabe7849213ead9d9ee4bbca88d83eece6457ff",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/bat_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/bat_spell.webp",
+    "git_sha": "761b93891be117162899758aa1a2bd5274e7df99",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/bat_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Bat_Spell.png",
+    "git_sha": "b7293532c217ec4671176c7426fd830526267ec4",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/bat_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/bat-spell/icon.png",
+    "git_sha": "8b326f9d5919f44c709bd9440b4f1a58a370a061",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/clone_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/clone_spell.webp",
+    "git_sha": "56ee0a5128751568742060d27d3dfaae4f7bc6c0",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/clone_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Clone_Spell.png",
+    "git_sha": "ffeaab159a22c6bf2225ca9481858a275f78afcd",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/clone_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/clone-spell/icon.png",
+    "git_sha": "2d445aa8ca300c6b9d21347dbf13dee8ec4f3499",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/earthquake_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/earthquake_spell.webp",
+    "git_sha": "5dfbe5ced8a07ae35f9c2a52e2d48e655cc44e55",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/earthquake_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Earthquake_Spell.png",
+    "git_sha": "9214fb7b697f676a620643e5035390367db761fc",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/earthquake_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/earthquake-spell/icon.png",
+    "git_sha": "dc75d663dc3dd5cdda332b8ddfb440efe1e6f282",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/freeze_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/freeze_spell.webp",
+    "git_sha": "9ab719d230db3f352bd3f1784a8fd0fa4ca76e85",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/freeze_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Freeze_Spell.png",
+    "git_sha": "7dd198583f24940abf5beb9ea858f10341583613",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/freeze_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/freeze-spell/icon.png",
+    "git_sha": "4ecf3c04d5359b1d44444d794fd1b4c6a2aca496",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/haste_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/haste_spell.webp",
+    "git_sha": "6f9741e4b014d6dbde2ac315c98e49e7b924a6c1",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/haste_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Haste_Spell.png",
+    "git_sha": "d972b3f61137f88bd4142b64d0b4332efa4b3fc1",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/haste_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/haste-spell/icon.png",
+    "git_sha": "2cf6636f719c5f34e1cfd62066ad59cffb934e33",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/healing_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/healing_spell.webp",
+    "git_sha": "45ec72aae65e34d433f5d72fe50bf3bae04c1b9b",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/healing_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Healing_Spell.png",
+    "git_sha": "e27d25a6358d7fbb62326750d9c8eec5423adee0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/healing_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/healing-spell/icon.png",
+    "git_sha": "aa1c3d334eb6625b0d2af632241b4b6a8d30b4c6",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/ice_block_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/ice_block_spell.webp",
+    "git_sha": "429c0a921dcf08257bd5124080795bf4bfb3e0fe",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/ice_block_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/ice-block-spell/icon.png",
+    "git_sha": "621ed4228071ae5a4e05f0772b16bb1449db11e9",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/invisibility_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/invisibility_spell.webp",
+    "git_sha": "28f72573e9765b94592f0eaaecae61cf5553c15f",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/invisibility_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Invisibility_Spell.png",
+    "git_sha": "bce3cf9a2ef049749252b4414e2387f4d3bd117e",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/invisibility_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/invisibility-spell/icon.png",
+    "git_sha": "a134c65ddb9c11f8eba80f4fabf0cb82c58dbe2b",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/jump_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/jump_spell.webp",
+    "git_sha": "91ff655a7e0366e9311cc624fc7e50ee975c1ef3",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/jump_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Jump_Spell.png",
+    "git_sha": "32f5861fd84256a7b0595829c7175b5f1c795837",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/jump_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/jump-spell/icon.png",
+    "git_sha": "c1810d32ff48864ef0f42738de9eea012bc31c6f",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/lightning_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/lightning_spell.webp",
+    "git_sha": "e918c7bbc662899eed430ed8454062d34c131eb7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/lightning_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Lightning_Spell.png",
+    "git_sha": "de778419836c2ba5a40122d6e22fa065a9a30edd",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/lightning_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/lightning-spell/icon.png",
+    "git_sha": "c93bd5db43cc04af43fca15dda20aa8c95233d7b",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/overgrowth_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/overgrowth_spell.webp",
+    "git_sha": "8d6c51647b53edecdb59f6a16949297b978e5608",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/overgrowth_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/overgrowth-spell/icon.png",
+    "git_sha": "97229a01f7e32de6586b9e99e22da6832ccb0420",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/poison_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/poison_spell.webp",
+    "git_sha": "d02c66c1bc83c8a0a906c7157d3161d9ece6c084",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/poison_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Poison_Spell.png",
+    "git_sha": "89fb4b3a79f0b6a187ee968bf70108319cd23239",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/poison_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/poison-spell/icon.png",
+    "git_sha": "52d9f20d6ad5b2ab4abdb5b31afde04cf59b60d4",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/rage_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/rage_spell.webp",
+    "git_sha": "b8d7fb1bfea0a22c18afb32755db91d70f4b3ba4",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/rage_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Rage_Spell.png",
+    "git_sha": "6ff0c652da123d99966f963b419a3fff1b9d46ea",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/rage_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/rage-spell/icon.png",
+    "git_sha": "f20c79c9265502e148072b3e6f7090435332bd8b",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/recall_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/recall_spell.webp",
+    "git_sha": "7563902e32704898a4018a4d746e68fd5a792a62",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/recall_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Recall_Spell.png",
+    "git_sha": "f1675f65d9b82acb45d5400aa7e6a595fbda44e2",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/recall_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/recall-spell/icon.png",
+    "git_sha": "81061144eed867db9c622a7c90f4be9e95856695",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/revive_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/revive_spell.webp",
+    "git_sha": "80d19cdf23dd046d891741dd958d23c36590f64b",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/revive_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/revive-spell/icon.png",
+    "git_sha": "6a43764558bf3d2181dcd9c878039ece09704c7b",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/skeleton_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/skeleton_spell.webp",
+    "git_sha": "f4734d3812b8a53bbb27a81b8c47722a7fed2887",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/skeleton_spell",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Skeleton_Spell.png",
+    "git_sha": "57b545f71decc8763421af11651f8098fbeeef59",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "spells/skeleton_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/skeleton-spell/icon.png",
+    "git_sha": "0ee72a3d4ce6128c0de91795ea19905f2e7aebe5",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "spells/totem_spell",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/spells/totem_spell.webp",
+    "git_sha": "dff9f49f7bf557ee9c08766d7a63c343fd74e3c6",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "spells/totem_spell",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/spells/totem-spell/icon.png",
+    "git_sha": "14edaae98c3ce0a4ece093eacca84d22703e7ece",
+    "rule": "exact home spell"
+  },
+  {
+    "id": "town_halls/town_hall_1",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/1.png",
+    "git_sha": "6d93a9c4909ab94bc3c47a1e66d23d0c75799a20",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_1",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-1.png",
+    "git_sha": "ca5f3c831a3336f30736774eb69d217e7f9f9fc0",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_10",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/10.png",
+    "git_sha": "79bba45abc4f46c3af4b40ac6f5c68d7f1e15e62",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_10",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-10.png",
+    "git_sha": "a062daab3799073dd99d53071781493c80e6b9d6",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_11",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/11.png",
+    "git_sha": "638dfb9c137703530f4c73cfc9e3c5fe742f3cc7",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_11",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-11.png",
+    "git_sha": "647c07916e1b00c3dedb52b7e9decbb00ab7ac4b",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_12",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-12.png",
+    "git_sha": "4889e572c3af161e05a2526465577fd49f39df87",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_13",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-13.png",
+    "git_sha": "b1635b6b2f5b1eb7536705ece88fd43bfae3da38",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_14",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-14.png",
+    "git_sha": "d06ebb45950243f9fba06d90233a68e01c9cc720",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_15",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-15.png",
+    "git_sha": "83dfdefef04ae780b5a4d108dd2e4c93793ac2bd",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_16",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-16.png",
+    "git_sha": "5a744ee476f310f83aef90e6aac24d203ddd326a",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_17",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-17.png",
+    "git_sha": "3eeaf377f35fe3eeb21e6060fe547922f487dac8",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_18",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-18.png",
+    "git_sha": "b656a0b8679f78477b544c16a5019960c6223b6c",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_2",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/2.png",
+    "git_sha": "698f02b33b0a9a05a876265522bedd8d0327e8a5",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_2",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-2.png",
+    "git_sha": "c48757f203eb57e1dc01ec617f6490a49bf94b49",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_3",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/3.png",
+    "git_sha": "dddfd51cfada7b3dc48fdf421f10e5c0c60fe791",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_3",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-3.png",
+    "git_sha": "0b8cf3608cebedd1560578c892f68619ffe3c62b",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_4",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/4.png",
+    "git_sha": "3da22bdca3e64ef7a7176242adb4c0692f0db0c4",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_4",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-4.png",
+    "git_sha": "65c6b3303aad28a3d9eff69d4be01ba51d71b8b0",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_5",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/5.png",
+    "git_sha": "f74add9d5c62a1e927e757c8cebf17c0c14b80e4",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_5",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-5.png",
+    "git_sha": "c6c703466c9a284d273f1eb42f9bd5739a01e564",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_6",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/6.png",
+    "git_sha": "4fb1e2da5e9f9f6a543ffb27fcdc283b79aa7135",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_6",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-6.png",
+    "git_sha": "49d6ddaaea78d2fb8e75bc2d31751058d1c1a740",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_7",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/7.png",
+    "git_sha": "2fdc3fc9021410c25b0a0deff1245e9df1aa678c",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_7",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-7.png",
+    "git_sha": "5946ac572cd0896136259f84738dd8ac3fcf183a",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_8",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/8.png",
+    "git_sha": "1522adfd1a1049c20aee029ee4cc0ff910d215dd",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_8",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-8.png",
+    "git_sha": "75b5e70ccd7be90e05ec5ef6fde0587c79ba2930",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_9",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "townhalls/9.png",
+    "git_sha": "175976adb036c9fc11a3952c9cde028729803db6",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "town_halls/town_hall_9",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/town-hall/normal/level-9.png",
+    "git_sha": "eeba0b1ca449ff6c39ba2eb8356722adf8387d7f",
+    "rule": "exact town hall level"
+  },
+  {
+    "id": "troops/apprentice_warden_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/apprentice-warden/icon.png",
+    "git_sha": "239252f99e146b59d1d1eec5c2da3da7727b5548",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/archer_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/archer/icon.webp",
+    "git_sha": "4951c7a318439ee6fbe8a28a56d5a5243b2210dc",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/archer_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Archer.png",
+    "git_sha": "85be0a5480ec0ed4b828761c91b5dae437d1461d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/archer_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/archer/icon.png",
+    "git_sha": "d40378fbac5607fbfbe4f0bf92ee35e647e63b3a",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/archer_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Archer.png",
+    "git_sha": "70e4efd17e33ab6cdeee6e225ec7febfaf0154ce",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/baby_dragon_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/baby_dragon/icon.webp",
+    "git_sha": "2887ca485430debe001e606dfbd9772e6d913c72",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/baby_dragon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Baby_Dragon.png",
+    "git_sha": "573cee999c9820aa7a565ea45bbdb369edb542ea",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/baby_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/baby-dragon/icon.png",
+    "git_sha": "2cb78edcf383a65180db26f79b178cbca47792f9",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/baby_dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Baby_Dragon.png",
+    "git_sha": "b2215129644fe3f995d5fe979fd1d4e6fc540d6a",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/balloon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Balloon.png",
+    "git_sha": "cee5547cc035139e82ab0cf9049c078c739557b3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/balloon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/balloon/icon.png",
+    "git_sha": "6fc3267cc037c697a28bc9ceadc315bac2c9797f",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/balloon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Balloon.png",
+    "git_sha": "7598cf24194355835fb07fb33ab45376bdf5ed78",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/barbarian_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/barbarian/icon.webp",
+    "git_sha": "d05ea59dc25eca73bb0bb68adbd5ebe66c005b52",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/barbarian_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Barbarian.png",
+    "git_sha": "dabe6a57d30ee1252d5853b1241aeb36d95e7cac",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/barbarian_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/barbarian/icon.png",
+    "git_sha": "bfd27ffbae79d2cab7d4e35ccdb89e313153dc0b",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/barbarian_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Barbarian.png",
+    "git_sha": "1a0902dcbc3e0f9a022295dc5f95183802352b03",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/battle_blimp_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Battle_Blimp.png",
+    "git_sha": "e60cf914459502ad41505b4f3105ee6e492e5165",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/battle_blimp_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/battle-blimp/icon.png",
+    "git_sha": "ec03486fca538ccbc75b19b70176c0958113dd5f",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/battle_blimp_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Battle_Blimp.png",
+    "git_sha": "6d55452ee9d996af39987cad3b1533541e65fedd",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/battle_drill_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Battle_Drill.png",
+    "git_sha": "1f540fcd5733afbea1fcfa6f36fc853fc933f4c1",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/battle_drill_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/battle-drill/icon.png",
+    "git_sha": "0af0d4729feb87dff81a2a143be1d64238f9f086",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/battle_drill_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Battle_Drill.png",
+    "git_sha": "336142811a9ff6b4f613edec755fed276f223a40",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/bowler_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/bowler/icon.webp",
+    "git_sha": "48faaeaa6d3f58e7a48095e1d6b5ce1d115c1027",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/bowler_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Bowler.png",
+    "git_sha": "25a566cfc991345af309180f20dd1531fd478500",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/bowler_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/bowler/icon.png",
+    "git_sha": "482cb116d21cdffc38e42192ab5de619fe29ebd2",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/bowler_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Bowler.png",
+    "git_sha": "b2941ec4026f2bdd85eab727f0baba3cdf508a6c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/dragon_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/dragon/icon.webp",
+    "git_sha": "5ed07a1250c6314defca28771faae37625596b5b",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/dragon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Dragon.png",
+    "git_sha": "e8a379267b4d46ff21ebc3732115b97a63136a61",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/dragon/icon.png",
+    "git_sha": "8ef0c0ddd2d31c9f044c91f64cf58339ec723034",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Dragon.png",
+    "git_sha": "6e312cf290f4ea95118390b7dc30de90f845fbef",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/dragon_rider_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Dragon_Rider.png",
+    "git_sha": "775620ccb5b182614791a66b4d66dd171da21929",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/dragon_rider_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/dragon-rider/icon.png",
+    "git_sha": "983a68f420a4dc294a68e2cc198886632ee63c38",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/dragon_rider_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Dragon_Rider.png",
+    "git_sha": "4b07ea142268661af3b193948e7672de61c792a3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/druid_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/druid/icon.png",
+    "git_sha": "1b53c2b6b006ca9d23f3b6531089442081d98fdc",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/electro_dragon_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/electro_dragon/icon.webp",
+    "git_sha": "0cb388009d79c2ee3d19147bf25499d68932d1c9",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/electro_dragon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Electro_Dragon.png",
+    "git_sha": "6153202344a08dc84c6dc3f7d9691139db49f2bc",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/electro_dragon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/electro-dragon/icon.png",
+    "git_sha": "9db3c8eb374bc142c5940388bfd541478712918e",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/electro_dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Electro_Dragon.png",
+    "git_sha": "0f5b3320d416431e18cff9d5904205cbb4dc7c77",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/electro_titan_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Electro_Titan.png",
+    "git_sha": "1a4d39f59bebde0e05f139f083d95998cf13d61f",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/electro_titan_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/electro-titan/icon.png",
+    "git_sha": "7b996b849caa52e43c5c20a1626fcd882a12dffb",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/electro_titan_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Electro_Titan.png",
+    "git_sha": "02b9f5edb5dd752ec6425f0b0c3580ff7524d7f6",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/flame_flinger_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/flame_flinger/icon.webp",
+    "git_sha": "315c417510ae30903d129063656b9a0912dff14e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/flame_flinger_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Flame_Flinger.png",
+    "git_sha": "180fc21346d456bbc48fc5d089feb904d9bcb78b",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/flame_flinger_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/flame-flinger/icon.png",
+    "git_sha": "5756c78d37b6b494fa4afe9684e750ed38e68870",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/flame_flinger_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Flame_Flinger.png",
+    "git_sha": "ae551b6ee8833ba61c9bd4116937efafb886878d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/furnace_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/furnace/icon.webp",
+    "git_sha": "c26d20b7f054cd5d66383cffa7a6af7d295dfe28",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/furnace_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/furnace/icon.png",
+    "git_sha": "21cf97cb61835a593c2cd26dd950d828f2163c98",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/giant_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Giant.png",
+    "git_sha": "92b62569395acfa43785b8e241dadffd78ade55d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/giant_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/giant/icon.png",
+    "git_sha": "2bc3c12d72aea696518f68760909dc399811774e",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/giant_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Giant.png",
+    "git_sha": "9dbf9b72bdc4e23430fa2aade95d3f4826ee5c61",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/goblin_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Goblin.png",
+    "git_sha": "3b83daca19207100bbf93253a7a79f5f07a2d119",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/goblin_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/goblin/icon.png",
+    "git_sha": "aa04138861edae8c563010453d76dfb17e2c01d6",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/goblin_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Goblin.png",
+    "git_sha": "f2b63727c90c01cd3db74192371fe2c9cfec048a",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/golem_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Golem.png",
+    "git_sha": "e6fcc1969b2e1c23a45fe0c55619cc81c93595a0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/golem_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/golem/icon.png",
+    "git_sha": "ec96053c16ac7e33b3e269373f1f0211e9de803f",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/golem_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Golem.png",
+    "git_sha": "cfe1213418f37d059143e4b53bc16c945fa3e522",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/headhunter_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/headhunter/icon.webp",
+    "git_sha": "db1ebd14d3c84371c20eace30625d66a2bab50b9",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/headhunter_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Headhunter.png",
+    "git_sha": "89d0cb2fec6565e24df3bae0edf03fc2bd2b0ded",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/headhunter_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/headhunter/icon.png",
+    "git_sha": "cdec017f682f8b992a1bf7b6ce21e00ed1388976",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/headhunter_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Headhunter.png",
+    "git_sha": "898fc7314f60fdab871d9d3a189a7f8a4e0ced65",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/healer_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/healer/icon.webp",
+    "git_sha": "96b3d69fefbcb03032e34f5138a815a84f5ff712",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/healer_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Healer.png",
+    "git_sha": "6df3356760c15d03d07d666f7b03bf74f10aa33d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/healer_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/healer/icon.png",
+    "git_sha": "92a015651f75ccecc62ef0318cf06967cb9fd429",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/healer_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Healer.png",
+    "git_sha": "a6ecb62330d65683066e82b60e8fed88be46b529",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/hog_rider_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Hog_Rider.png",
+    "git_sha": "e9ef44cf061930fb3e6afe59482719943d3eb3ce",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/hog_rider_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/hog-rider/icon.png",
+    "git_sha": "b854b41b6a35c0e2e7a997759bb5670ab947eb98",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/hog_rider_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Hog_Rider.png",
+    "git_sha": "b0cf40b8ef053d9616fda9a865701ffa8b102091",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/ice_golem_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/ice_golem/icon.webp",
+    "git_sha": "abf1e94d896cb340550fb08f71f3c1c65bdde6aa",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/ice_golem_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Ice_Golem.png",
+    "git_sha": "74e325575407d0b37f8ec24c69c3853964d2864a",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/ice_golem_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/ice-golem/icon.png",
+    "git_sha": "ce72aec0755697e2edb0417468fbac62808a6b39",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/ice_golem_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Ice_Golem.png",
+    "git_sha": "8018cedbbbb2e2008168e615abce54b3074d9f98",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/ice_hound_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/ice_hound/icon.webp",
+    "git_sha": "ecb2fcacd9cc98b315877ff96f6954d4c68552e6",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/ice_hound_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Ice_Hound.png",
+    "git_sha": "0e234e9d960a8b067d62e1f728bc91444e93ab8b",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/ice_hound_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Ice_Hound.png",
+    "git_sha": "2886e409e5ef35bbdf5dc70465dd010c15937ff6",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/inferno_dragon_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/inferno_dragon/icon.webp",
+    "git_sha": "34578d38798f845589573ec45874142f70cb0c79",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/inferno_dragon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Inferno_Dragon.png",
+    "git_sha": "478b32243e437d8e29f85156e6d29b7a4434b7ad",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/inferno_dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Inferno_Dragon.png",
+    "git_sha": "812de52bcbfa2d380457f09334fe645194da0e41",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/lava_hound_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Lava_Hound.png",
+    "git_sha": "82b5625429cea5104ea5fb4fee533e59e99997f5",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/lava_hound_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/lava-hound/icon.png",
+    "git_sha": "aa0980bae471d16bb29d7d89896a5afd6e79e22c",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/lava_hound_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Lava_Hound.png",
+    "git_sha": "8f41ca90f23a9fad196afdc7a39763b4e6005e25",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/log_launcher_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Log_Launcher.png",
+    "git_sha": "f0ddf54f16f45246ea363a365ede80c506770d74",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/log_launcher_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/log-launcher/icon.png",
+    "git_sha": "21879ce0bb3ca5dfda435addf810755b5b320267",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/log_launcher_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Log_Launcher.png",
+    "git_sha": "9d4672ec3ff3f1e2a09d22d583422006ebf7558e",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/meteor_golem_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/meteor-golem/icon.png",
+    "git_sha": "babe63bcb5773151297435fcf201e7cb894e1a4e",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/miner_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/miner/icon.webp",
+    "git_sha": "3a47f9223e10caa6d7b258aeffd9f5332005a51d",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/miner_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Miner.png",
+    "git_sha": "9634b18c786d70211ecac67f53067afd6a3fe27f",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/miner_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/miner/icon.png",
+    "git_sha": "35bd768325409a4362ad752bfe0327e70b3bf846",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/miner_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Miner.png",
+    "git_sha": "ea7ac21b0c144b5da166e2ffdf9f380b1313df74",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/minion_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/minion/icon.webp",
+    "git_sha": "706c0f761e78376fa2b37a81029cb00c2534bc35",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/minion_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Minion.png",
+    "git_sha": "1ef3ea9419a958445772849c0225847406984ff7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/minion_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/minion/icon.png",
+    "git_sha": "bc816a4db53d2295598d7fd2f9a164611d9220c0",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/minion_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Minion.png",
+    "git_sha": "c24d0303a18f636d22316356b5a49e5868554cd3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/pekka_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/pekka/icon.webp",
+    "git_sha": "6e0d56605ca6694147b357bdf182a45ac1c77ba7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/pekka_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/P.E.K.K.A.png",
+    "git_sha": "4dcd7acd29c51cff75c16bd7fd8a54585319a1e3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/pekka_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/pekka/icon.png",
+    "git_sha": "a5fc1019cb5dd966bad94aa2903248894130a29f",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/pekka_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/P.E.K.K.A.png",
+    "git_sha": "35577655680af29442522ee0eb0923c7398a5287",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/rocket_balloon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Rocket_Balloon.png",
+    "git_sha": "28de4020ca0b99f8f92d1b692ce56d9af1739c45",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/rocket_balloon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Rocket_Balloon.png",
+    "git_sha": "5866ec6eb183966c287a915f324e916fcf41feed",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/root_rider_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/root-rider/icon.png",
+    "git_sha": "7bc396961274310a76b55e8e8b61313a28cddfbc",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/ruin_witch_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/ruin-witch/icon.png",
+    "git_sha": "06d63bac1a067adb19e47b144b25cb50cce74e5b",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/siege_barracks_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Siege_Barracks.png",
+    "git_sha": "c28895cba789f8572ed603921126f55d2b8eb6b8",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/siege_barracks_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/siege-barracks/icon.png",
+    "git_sha": "f01be7ba5f05f13d3729ae0e23ff3c5aa071308b",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/siege_barracks_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Siege_Barracks.png",
+    "git_sha": "9127f19aaa8ffddc2f92fb44863901307572ebf0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/sky_wagon_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/sky-wagon/icon.png",
+    "git_sha": "7a903b950cf658b2dfd9228440dec8f819dc3864",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/sneaky_goblin_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/sneaky_goblin/icon.webp",
+    "git_sha": "7b7999ba6e0f002ee519ede4c5597d878d7dc4ed",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/sneaky_goblin_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Sneaky_Goblin.png",
+    "git_sha": "e73594a4d5f323d869f5bdd31a03a6efc130f077",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/sneaky_goblin_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Sneaky_Goblin.png",
+    "git_sha": "7aeef5d523514b7180dcd849e3decaf8decf8f74",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/stone_slammer_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Stone_Slammer.png",
+    "git_sha": "3511b70b7c5a66dc70b313b5ce6ba9be79990dbb",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/stone_slammer_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/stone-slammer/icon.png",
+    "git_sha": "6b708305b82fc0f380b542b22126af8e44e9c252",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/stone_slammer_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Stone_Slammer.png",
+    "git_sha": "be391836e2537da36eaa163768e83a2b6f3d7e8b",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_archer_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_archer/icon.webp",
+    "git_sha": "347cdb247d95ab69d761f08ba4d140639eaa3287",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_archer_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Archer.png",
+    "git_sha": "3eeca2bf210c2e5bd3f6412226bb79a68ec128f0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_archer_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Archer.png",
+    "git_sha": "c294c6eb1e28010d3b253ea4b80bf740b9b788a0",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_barbarian_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_barbarian/icon.webp",
+    "git_sha": "c9d60afad7f49276f390a26b61577d0ff5c82845",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_barbarian_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Barbarian.png",
+    "git_sha": "b517dc9b05d14208487f69e107b36ff5ec6b41a7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_barbarian_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Barbarian.png",
+    "git_sha": "07e02c261dce4095a4f232c9843bc5d334cf57d2",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_bowler_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Bowler.png",
+    "git_sha": "dd75dcbd9dfe4492ce6f433226f61e2954c4c9fb",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_bowler_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Bowler.png",
+    "git_sha": "f912bf250d26e8222d737084cf88b4006c7340ef",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_dragon_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Dragon.png",
+    "git_sha": "13c8b312fa3260994cf5fe3ce06e5cf13c2421d3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_dragon_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Dragon.png",
+    "git_sha": "afb705b3b2d26948bc115c185391ad6e5e687374",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_giant_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_giant/icon.webp",
+    "git_sha": "087ea8035699087349ac7ac51862dfc5152869e6",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_giant_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Giant.png",
+    "git_sha": "8cdb7507c1935f5d812cee69edf00884ddd16eb1",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_giant_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Giant.png",
+    "git_sha": "67640809f6857a8c1e2171b8e8596f1cfbd11a76",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_hog_rider_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_hog_rider/icon.webp",
+    "git_sha": "d2ce2623982fa24d3d5806804036504d90c5e9a7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_minion_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_minion/icon.webp",
+    "git_sha": "fdde986062954e9d7999ef1604dc0d767c285668",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_minion_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Minion.png",
+    "git_sha": "8252d41d2e29aa691100ff3d0cd7f4f1e867bfa7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_minion_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Minion.png",
+    "git_sha": "c0f4f5a5bc020b75762c5b21c6fb5c79667177bc",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_valkyrie_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_valkyrie/icon.webp",
+    "git_sha": "fd10f689bf0eeb63daee749bbda51fd06cf555d7",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_valkyrie_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Valkyrie.png",
+    "git_sha": "a9e93630dd13ee37d6c5f2785f7bc598236bc4d5",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_valkyrie_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Valkyrie.png",
+    "git_sha": "835d02612fa0f9f909a298a3f3724a13e1dbedec",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_wall_breaker_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_wall_breaker/icon.webp",
+    "git_sha": "fac84c229208681e0f39707de849da5580b56a85",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/super_wall_breaker_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Wall_Breaker.png",
+    "git_sha": "415035e9dc08eb3a5604c7c53977f31ea547e609",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_wall_breaker_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Wall_Breaker.png",
+    "git_sha": "74e91ea74470a346184a95c7381778c3e361e47c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_witch_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Witch.png",
+    "git_sha": "c05afc69f95c6144d7e770707874e49817708fc2",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_witch_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Witch.png",
+    "git_sha": "3b3365c65ad98db84387450956ec2a39ff98a05d",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_wizard_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Super_Wizard.png",
+    "git_sha": "74041283a2d2bb5668963f0cfa80bec2cec967f3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_wizard_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Super_Wizard.png",
+    "git_sha": "a85e5d6564af575bf710957d3834b2bb0d99abf7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/super_yeti_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/super_yeti/icon.webp",
+    "git_sha": "e6e2c430bd058977cf1473531a16c32d3d539a1b",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/thrower_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/thrower/icon.png",
+    "git_sha": "1412f8b9d1b9c472eade0d9ab6b5e801f6897625",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/troop_launcher_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/troop-launcher/icon.png",
+    "git_sha": "4a826dc4f7be5731c7dc1f29391287388fb886ce",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/valkyrie_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Valkyrie.png",
+    "git_sha": "1e7e8eb41dd23c2de5addb78ac1096dce63cc341",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/valkyrie_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/valkyrie/icon.png",
+    "git_sha": "892d27e2673cfb352f5b6c45f3f2eb74a48e2de0",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/valkyrie_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Valkyrie.png",
+    "git_sha": "f86b71fd0e0e72c1b966f9fc808d65b8f0885e98",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wall_breaker_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/wall_breaker/icon.webp",
+    "git_sha": "d03ccfde3b95eb165cb391889c5243140e60520e",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/wall_breaker_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Wall_Breaker.png",
+    "git_sha": "3a0f88726184695991b4dd3689543d271921116c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wall_breaker_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/wall-breaker/icon.png",
+    "git_sha": "bb76f29646142d1514232894e4ef2b7e79be4d0f",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/wall_breaker_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Wall_Breaker.png",
+    "git_sha": "3c5c174cc7904868bf8561773a11134ac701c69c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wall_wrecker_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/wall_wrecker/icon.webp",
+    "git_sha": "199b0383ea4c8d441d6ecfd8e1c7c07d0469aa53",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/wall_wrecker_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Wall_Wrecker.png",
+    "git_sha": "bae5518daf752ca19e7e42c41a1ffeae09cf76b3",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wall_wrecker_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/siege-machines/wall-wrecker/icon.png",
+    "git_sha": "097bdbfb161be9583998146da33a0d2c237166d5",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/wall_wrecker_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Wall_Wrecker.png",
+    "git_sha": "e80dbb910cb081065fa4f35a375f6481ed472763",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/witch_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Witch.png",
+    "git_sha": "7459fbd8444330c6e18fbd1bcb74d4df6d69bef7",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/witch_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/witch/icon.png",
+    "git_sha": "926c1eaef32358a9405d925df8783654c19489c2",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/witch_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Witch.png",
+    "git_sha": "0835e6c2481bdfa391a85269bf50002d8245df95",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wizard_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Wizard.png",
+    "git_sha": "b3a86e53fda80983781ee5caba3a128c0ce33270",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/wizard_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/wizard/icon.png",
+    "git_sha": "bb935d17fa4846ca2caeb2680e0e53f54ee389c6",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/wizard_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Wizard.png",
+    "git_sha": "55a553780e91023e26a9e61bba80569aba43b69c",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/yeti_icon",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/troops/yeti/icon.webp",
+    "git_sha": "ac7ea9bd20be4fbb38872d3fbe8edd2152f3e443",
+    "rule": "same upstream path"
+  },
+  {
+    "id": "troops/yeti_icon",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/icons/Yeti.png",
+    "git_sha": "c7e52c881d06fdb03d11a2babb9c4cf861a2d0e2",
+    "rule": "name and artwork type; village review required"
+  },
+  {
+    "id": "troops/yeti_icon",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/home/troops/yeti/icon.png",
+    "git_sha": "88bc19e93aac45b14edbc034be8078f455d9fd42",
+    "rule": "exact home troop icon"
+  },
+  {
+    "id": "troops/yeti_portrait",
+    "repo": "Statscell/clash-assets",
+    "ref": "d9825500724f8364a4c1244b224d9850764f0063",
+    "path": "troops/models/Yeti.png",
+    "git_sha": "a8348da455185432c3c3cfd6376fab7c582cf29d",
+    "rule": "name and artwork type; village review required"
+  }
+]
