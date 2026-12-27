@@ -1,0 +1,31 @@
+{
+  "assets": 593,
+  "flag_counts": {
+    "transparent_padding": 73,
+    "contrast_fringe": 89,
+    "edge_contact": 48,
+    "small_islands": 3
+  },
+  "flagged_assets": 198,
+  "flagged_by_category": {
+    "battle_ui": 28,
+    "builder_base": 12,
+    "capital_halls": 9,
+    "chests": 2,
+    "clan_capital": 10,
+    "equipment": 5,
+    "guardians": 2,
+    "helpers": 2,
+    "heroes": 2,
+    "leagues": 70,
+    "magic_items": 9,
+    "magic_snacks": 6,
+    "pets": 5,
+    "resources": 3,
+    "town_halls": 2,
+    "troops": 31
+  },
+  "visual_review_assets": 201,
+  "sheet_count": 11,
+  "notes": "Heuristic flags are review candidates, not confirmed defects. Alpha bbox uses every nonzero alpha pixel. Edge contacts may be intentional. No images altered."
+}
