@@ -1,0 +1,27 @@
+name: Review magic item artwork (one-off)
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/review-magic-art.yml']
+permissions:
+  contents: write
+jobs:
+  scan:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python -m pip install "Pillow>=11,<13" "numpy>=2,<3" "scipy>=1.14,<2"
+      - run: python scripts/review_magic_art.py
+      - run: git diff --exit-code -- originals web manifest.json
+      - name: Save review and remove temporary workflow
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git rm .github/workflows/review-magic-art.yml
+          git add reports/quality-magic-items
+          git commit -m "Review 25 larger magic item and snack sources on light and dark backgrounds"
+          git push origin HEAD:main
