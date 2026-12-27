@@ -1,0 +1,11 @@
+{
+  "assets": 593,
+  "matched_assets": 358,
+  "candidate_paths": 542,
+  "decoded": 481,
+  "failures": 61,
+  "larger_candidates": 156,
+  "assets_with_larger_candidates": 152,
+  "sheet_count": 9,
+  "note": "Candidate only: larger alpha bounds do not prove genuine source quality. Manual visual review required."
+}
