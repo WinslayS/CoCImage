@@ -1,0 +1,227 @@
+[
+  {
+    "id": "magic_items/book_of_building",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/books/book-of-building.png",
+    "git_sha": "a287e2b1efff2d14b55fc5f4d211b123116fac02",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/book_of_everything",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/books/book-of-everything.png",
+    "git_sha": "ed929c49ff9894c8179e8063cab477dccd602009",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/book_of_fighting",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/books/book-of-fighting.png",
+    "git_sha": "e58a0cc969345bf1acc75da1725289c3fdbf8321",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/book_of_heroes",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/books/book-of-heroes.png",
+    "git_sha": "bf43e2802c98a89d2e1ce018e0d7e5d2f372d1a3",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/book_of_spells",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/books/book-of-spells.png",
+    "git_sha": "274e305710f02f95d686cfba056b79a4f64f1610",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/hammer_of_building",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/hammers/hammer-of-building.png",
+    "git_sha": "2b3ae10c6260572b4642c8ade1dd68d02574a4c0",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/hammer_of_fighting",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/hammers/hammer-of-fighting.png",
+    "git_sha": "f36a9d27830ba6504a5999feb8a4f778b4fddfc2",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/hammer_of_heroes",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/hammers/hammer-of-heroes.png",
+    "git_sha": "70fa2f4d3a215a2d879a2c91dda444cb5a8ce721",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/hammer_of_spells",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/hammers/hammer-of-spells.png",
+    "git_sha": "359978df389e5bfc124ed474f7ca71bd0c95dcc4",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_snacks/builder_bite",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/snacks/builder-bite.png",
+    "git_sha": "ed3dc230e60de29445b8c3da993de5ff124e2f96",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_snacks/clan_castle_cake",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/snacks/clan-castle-cake.png",
+    "git_sha": "c6db54ac85136291733c55a5a41b10b8ee45e863",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_snacks/mighty_morsel",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/snacks/mighty-morsel.png",
+    "git_sha": "de5e2b0eba49ad61ff7b477c4b0d728b87982e34",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_snacks/power_pancakes",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/snacks/power-pancakes.png",
+    "git_sha": "03fda7a06e5686b9929afd8125a422f1fa896c3a",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_snacks/study_soup",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/snacks/study-soup.png",
+    "git_sha": "a8cb7d7b5ca2fd2fe47b0616d08eac80e52072f3",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/wall_ring",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/utilities/wall-ring.png",
+    "git_sha": "385f9ee1f6e0996821aafe2cb69dbef320529371",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/shovel_of_obstacles",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/utilities/shovel-of-obstacles.png",
+    "git_sha": "35960bfe00bf8a09f147164308a692ceb8f0bda4",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/builder_star_jar",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/utilities/builder-star-jar.png",
+    "git_sha": "212241c86aa08f2588b4f8e700bd0961e7b56465",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/builder_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/builder-potion.png",
+    "git_sha": "df8360a627d511058c2123ff7b50a6521f96f981",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/clock_tower_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/clock-tower-potion.png",
+    "git_sha": "f6da8f7c4474edb6af29f397fb81169bbdfcc38f",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/hero_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/hero-potion.png",
+    "git_sha": "0baf15f9552b2cb0e850fc948119641f722a0c24",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/pet_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/pet-potion.png",
+    "git_sha": "441ebdd24264fc723a31ff0daf7eb91bd4a7b165",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/power_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/power-potion.png",
+    "git_sha": "596c8ff1294cddeb56d506ac97b9fe4e1fb39268",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/research_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/research-potion.png",
+    "git_sha": "57d6a7902c7cc7b165b945ddc54700d49cd39cdf",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/resource_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/resource-potion.png",
+    "git_sha": "6ffc98e92fc35d65f2bfc80ffb139a9de46fee15",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  },
+  {
+    "id": "magic_items/super_potion",
+    "replace": true,
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/magic-items/potions/super-potion.png",
+    "git_sha": "864d5a57fe7e1eb78287efc22d5cdc467d2f2f11",
+    "notes": "Visually reviewed against existing artwork on light and dark backgrounds. Higher effective resolution, no synthetic upscaling during import."
+  }
+]

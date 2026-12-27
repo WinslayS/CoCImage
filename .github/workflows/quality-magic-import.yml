@@ -1,0 +1,33 @@
+name: Apply reviewed magic artwork
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/quality-magic-import.yml']
+permissions:
+  contents: write
+jobs:
+  import:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install Pillow
+      - run: python scripts/import_magic_quality.py
+      - run: python scripts/optimize_native.py --check
+      - run: python scripts/apply_reviewed_trims.py --check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: npm ci
+        working-directory: site
+      - run: npm run test && npm run build && npm run verify
+        working-directory: site
+      - run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add originals web manifest.json reports/quality-stage4 reports/quality-magic-items
+          git rm .github/workflows/quality-magic-import.yml
+          git commit -m "Upgrade 25 visually reviewed magic item and snack artworks"
+          git push origin HEAD:main
