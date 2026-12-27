@@ -1,0 +1,152 @@
+[
+  {
+    "id": "battle_ui/icon_stat_heart",
+    "name": "Heart",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/heart.png",
+    "git_sha": "87450a28aa6154be4e32ff1464c8b4d1838e305b",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_clan_castle",
+    "name": "Clan Castle",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/clan_castle.png",
+    "git_sha": "1aca1b192b469bd24bdfbe31a63030b934caef7f",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_army",
+    "name": "Army",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/troop.png",
+    "git_sha": "724074e3340f707754137098582fe6a116133d69",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_spells",
+    "name": "Spells",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/spells.png",
+    "git_sha": "011ce00beaa223725b17abea76fcd1a298ceca32",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_pet_paw",
+    "name": "Pet Paw",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/pet_paw.png",
+    "git_sha": "c58a2cb79fe167d0e240cda0ce346626a307f2ae",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_war_preference_in",
+    "name": "War Preference In",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/opt_in.png",
+    "git_sha": "a945cf7c289b0a97b833cac334480560d9737a3b",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_war_preference_out",
+    "name": "War Preference Out",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/opt_out.png",
+    "git_sha": "ee790cb6adcfeeed89edca6e6dd505618b54d82a",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_cc_sword",
+    "name": "Capital Sword",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/thick_capital_sword.png",
+    "git_sha": "03069adbf7524c1b7001bda66d565770784f61c7",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "battle_ui/icon_hv_empty_star",
+    "name": "Empty Star",
+    "kind": "image",
+    "repo": "webbywisp/ClashKingAssets",
+    "ref": "76309b0ff339b3a2b1bb250b935dab2fbaef6b6a",
+    "path": "assets/bot/icons/no_star.png",
+    "git_sha": "63d7d1e4797149c143523489ee81f7749af87700",
+    "notes": "Game-themed UI asset from a community collection; exact current client export not independently verified."
+  },
+  {
+    "id": "clan_capital/troops/battle_ram_portrait",
+    "name": "Battle Ram",
+    "kind": "portrait",
+    "repo": "naathael/clashofclans-assets",
+    "ref": "59eca9bca864d8cb73616a769758468e82f7e0c4",
+    "path": "2024-11-25/info_battleram/0_0.png",
+    "git_sha": "8c01a6212d322305e1ebe5e099bf04f799524bb1",
+    "notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled."
+  },
+  {
+    "id": "clan_capital/troops/flying_fortress_portrait",
+    "name": "Flying Fortress",
+    "kind": "portrait",
+    "repo": "naathael/clashofclans-assets",
+    "ref": "59eca9bca864d8cb73616a769758468e82f7e0c4",
+    "path": "2024-11-25/info_flying_fortress/2_0.png",
+    "git_sha": "255d8e9cc22b2be8d012654c8ae04966c8ff59bf",
+    "notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled."
+  },
+  {
+    "id": "clan_capital/troops/mountain_golem_portrait",
+    "name": "Mountain Golem",
+    "kind": "portrait",
+    "repo": "naathael/clashofclans-assets",
+    "ref": "59eca9bca864d8cb73616a769758468e82f7e0c4",
+    "path": "2024-11-25/info_mountain_golem/0_0.png",
+    "git_sha": "3d4d680f5ce574ac13dcb8d83053b0e6a94160cb",
+    "notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled."
+  },
+  {
+    "id": "clan_capital/troops/mega_sparky_portrait",
+    "name": "Mega Sparky",
+    "kind": "portrait",
+    "repo": "naathael/clashofclans-assets",
+    "ref": "59eca9bca864d8cb73616a769758468e82f7e0c4",
+    "path": "2024-11-25/info_zappywagon/0_0.png",
+    "git_sha": "30a32b2e63b4eb7b4eac6e47241f2f238b38f5db",
+    "notes": "Full unit artwork extracted from the game info screen; historical source snapshot, not upscaled."
+  },
+  {
+    "id": "clan_capital/troops/skeleton_barrels_portrait",
+    "name": "Skeleton Barrels",
+    "kind": "portrait",
+    "repo": "naathael/clashofclans-assets",
+    "ref": "59eca9bca864d8cb73616a769758468e82f7e0c4",
+    "path": "2024-11-25/info_skeleton_barrel/0_0.png",
+    "git_sha": "60fab59e471b3d8a9c775285d8ce5fc8412cd935",
+    "notes": "Single barrel unit artwork from the game info screen, not an entire squad."
+  },
+  {
+    "id": "battle_ui/icon_hv_supercharge",
+    "name": "Supercharge",
+    "kind": "image",
+    "repo": "chiefpansancolt/clash-of-clans-data",
+    "ref": "7afaa0375e5865c04021836a3a4192ffcfea092d",
+    "path": "images/other/supercharge.png",
+    "git_sha": "52767049d3bd24fa722a383342d838363ba799f7",
+    "notes": "Game supercharge symbol; no gameplay statistics."
+  }
+]

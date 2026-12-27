@@ -95,10 +95,10 @@ export function displayGroup(a:Asset):string{
   if(c==='chests')return s.endsWith('_snack_pack')?'Snack packs':'Treasure chests';
   if(c==='magic_items')return s.startsWith('book_')?'Books':s.startsWith('hammer_')?'Hammers':s.startsWith('rune_')?'Runes':s.endsWith('_potion')?'Potions':'Other magic items';
   if(c==='resources')return /_ore$/.test(s)?'Ores':/_medals$/.test(s)?'Medals':s.startsWith('builder_')?'Builder resources':s==='capital_gold'?'Capital resources':'Other resources';
-  if(c==='battle_ui')return s.startsWith('icon_bb_')?'Builder Base UI':s.startsWith('icon_cc_')?'Clan Capital UI':s.startsWith('icon_hv_')?'Home Village UI':'Shared UI';
+  if(c==='battle_ui')return s.startsWith('icon_stat_')?'Stat icons':s.startsWith('icon_bb_')?'Builder Base UI':s.startsWith('icon_cc_')?'Clan Capital UI':s.startsWith('icon_hv_')?'Home Village UI':'Shared UI';
   return label(c);
 }
-const sectionOrder=['Regular troops','Dark troops','Super troops','Squads','Siege machines','Other troops','Builder troops','Builder heroes','Capital troops','Mega troops','Capital spells','Elixir spells','Dark Elixir spells','Other spells','Barbarian King','Archer Queen','Minion Prince','Grand Warden','Royal Champion','Other equipment','Treasure chests','Snack packs','Books','Potions','Runes','Hammers','Other magic items','Other resources','Builder resources','Capital resources','Ores','Medals','Home Village UI','Builder Base UI','Clan Capital UI','Shared UI'];
+const sectionOrder=['Regular troops','Dark troops','Super troops','Squads','Siege machines','Other troops','Builder troops','Builder heroes','Capital troops','Mega troops','Capital spells','Elixir spells','Dark Elixir spells','Other spells','Barbarian King','Archer Queen','Minion Prince','Grand Warden','Royal Champion','Other equipment','Treasure chests','Snack packs','Books','Potions','Runes','Hammers','Other magic items','Other resources','Builder resources','Capital resources','Ores','Medals','Home Village UI','Builder Base UI','Clan Capital UI','Stat icons','Shared UI'];
 const sectionRank=(s:string)=>{const i=sectionOrder.indexOf(s);return i<0?999:i;};
 const leagueOrder=['unranked','skeleton','barbarian','archer','wizard','valkyrie','witch','golem','pekka','titan','dragon','electro','legend'];
 export function compareAssets(a:Asset,b:Asset){
@@ -158,7 +158,7 @@ export function previewSet(a:Asset){
   return [...candidates].sort(([x],[y])=>x-y).map(([size,path])=>remote(path)+' '+(size/112).toFixed(4)+'x').join(',')||undefined;
 }
 export function kind(a:Asset){return a.kind==='image' ? 'Image' : a.kind.replaceAll('_',' ').replace(/^./, c=>c.toUpperCase());}
-export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}
+export function assetTitle(a:Asset){return a.name_en + (a.kind==='icon'||a.kind==='troop_icon'||a.kind==='portrait' ? ' · '+kind(a) : '');}
 const hashCache=new Map<string,string>();
 export function fileHash(path:string){
   let hash=hashCache.get(path);
