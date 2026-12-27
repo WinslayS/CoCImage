@@ -14,3 +14,19 @@ test('reject invalid paths and unknown byte sizes',()=>{assert.throws(()=>planDo
 test('full-size WebP preserves the explicit file; native fallback beats a small default',()=>{assert.equal(planDownloads([a],'full').bytes,80);assert.equal(planDownloads([{...a,defaultPixels:128}],'256').bytes,80);});
 
 test('reviewed crop preserves original and full URLs, participates in all and size fallback',()=>{const t={...a,defaultPixels:128,trim:{path:'web/troops/test-trimmed.webp',dimensions:[180,160]},sizes:{...a.sizes,'web/troops/test-trimmed.webp':75}};assert.equal(planDownloads([t],'full').bytes,80);assert.equal(planDownloads([t],'256').bytes,75);assert.equal(planDownloads([t],'all').files.size,6);});
+
+test('1024 selects the exact preset when available',()=>{
+  const path='web/troops/test-1024.webp';
+  const hd={...a,dimensions:[1800,1200],defaultPixels:128,variants:{...a.variants,1024:path},sizes:{...a.sizes,[path]:160}};
+  const plan=planDownloads([hd],'1024');
+  assert.equal(plan.substituted,0);assert.deepEqual([...plan.files.keys()],[path]);
+  assert(planDownloads([hd],'all').files.has(path));
+});
+test('1024 falls back to native size or the largest smaller variant without upscaling',()=>{
+  const path='web/troops/test-512.webp';
+  const hd={...a,dimensions:[900,600],defaultPixels:128,variants:{...a.variants,512:path},sizes:{...a.sizes,[path]:60}};
+  assert.deepEqual([...planDownloads([hd],'1024').files.keys()],[a.full_web]);
+  const bigger={...hd,dimensions:[1400,1200]};
+  assert.deepEqual([...planDownloads([bigger],'1024').files.keys()],[path]);
+  assert.equal(planDownloads([bigger],'1024').substituted,1);
+});

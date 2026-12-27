@@ -1,10 +1,20 @@
 import { readFileSync, statSync } from 'node:fs';
 import { resolve, relative, isAbsolute } from 'node:path';
 
+export interface ImageMeasurement {
+  dimensions:[number,number];content_bbox:[number,number,number,number];
+  content_dimensions:[number,number];content_bbox_fraction:number;has_transparency:boolean;
+}
+export interface ImageQuality {
+  source_format:'png'|'webp';source:ImageMeasurement;sized_source:ImageMeasurement;
+  sized_source_kind:'original'|'trimmed';resolution_band:'under_128'|'128_to_255'|'256_to_511'|'512_to_1023'|'1024_plus';
+  max_variant_px:number;variant_dimensions:Record<string,[number,number]>;
+  reviewed_replacement:boolean;source_sha256:string;
+}
 export interface Asset {
   id: string; slug: string; category: string; name_en: string; kind: string;
   level: number | null; original: string; web: string; full_web: string; variants: Record<string,string>;
-  dimensions: [number,number]; bytes: number; sha256: string; source: string;
+  dimensions: [number,number]; bytes: number; sha256: string; source: string; quality:ImageQuality;
   trim?: {path:string;dimensions:[number,number];bounds:[number,number,number,number];reason:string;source_sha256:string};
 }
 // npm --prefix site runs Astro with site/ as its working directory.

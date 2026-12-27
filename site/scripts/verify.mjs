@@ -4,9 +4,11 @@ import {resolve,join} from 'node:path';
 const root=resolve(process.cwd(),'..'),dist=resolve('dist');
 const manifest=JSON.parse(readFileSync(join(root,'manifest.json'),'utf8'));
 assert.equal(manifest.asset_count,manifest.files.length);
+assert.equal(manifest.quality_schema_version,1);
 const seen=new Set(),expected=new Set();
 const index=JSON.parse(readFileSync(join(dist,'download-index.json'),'utf8'));
 assert.equal(index.assets.length,manifest.files.length);
+assert.equal(index.quality_schema_version,1);
 const byId=new Map(index.assets.map(a=>[a.id,a]));
 assert.equal(byId.size,manifest.files.length);
 const leagueViews={'league-tier':'home_leagues','builder-base':'builder_leagues','capital-leagues':'capital_leagues','cwl':'cwl_leagues'};
@@ -28,6 +30,27 @@ for(const a of manifest.files){
     assert(/^(originals|web)\//.test(p)&&statSync(join(root,p)).isFile(),'Missing image '+p);expected.add(p);assert.equal(byId.get(a.id).sizes[p],statSync(join(root,p)).size,'Indexed size mismatch: '+p);
   }
   assert.equal(byId.get(a.id).full_web,a.full_web,'Full WebP missing from export');
+  const q=a.quality;
+  assert.deepEqual(byId.get(a.id).quality,q,'Quality metadata missing from export');
+  assert.equal(byId.get(a.id).source,a.source);
+  assert.deepEqual(q.source.dimensions,a.dimensions);
+  assert.equal(q.source_sha256,a.sha256);
+  assert.deepEqual(q.sized_source.dimensions,a.trim?.dimensions||a.dimensions);
+  for(const measured of [q.source,q.sized_source]){
+    const [l,t,r,b]=measured.content_bbox;
+    assert(l>=0&&t>=0&&r<=measured.dimensions[0]&&b<=measured.dimensions[1]&&r>l&&b>t);
+    assert.deepEqual(measured.content_dimensions,[r-l,b-t]);
+    assert(measured.content_bbox_fraction>0&&measured.content_bbox_fraction<=1);
+  }
+  assert.equal(q.max_variant_px,Math.max(0,...Object.keys(a.variants).map(Number)));
+  assert.deepEqual(Object.keys(q.variant_dimensions).sort(),Object.keys(a.variants).sort());
+  for(const [size,dim] of Object.entries(q.variant_dimensions)){
+    assert.equal(Math.max(...dim),Number(size));
+    assert(Math.max(...dim)<=Math.max(...q.sized_source.dimensions));
+  }
+  assert.equal(Boolean(a.variants['1024']),Math.max(...q.sized_source.dimensions)>=1024);
+  if(a.variants['1024'])assert(html.includes('1024 px · WebP'),'Missing 1024 option');
+  assert(html.includes('data-content-dimensions')&&html.includes('data-max-preset'),'Missing quality details');
   if(a.trim){assert.deepEqual(byId.get(a.id).trim,a.trim);assert(html.includes('WebP · trimmed'));assert.equal(a.trim.source_sha256,a.sha256);}
   assert.equal(byId.get(a.id).defaultPixels,Math.min(Math.max(...a.dimensions),128),'Unexpected default resolution: '+a.id);
   assert(html.includes('WebP · full size'),'Missing full-size option');
@@ -57,5 +80,6 @@ for(const route of ['index.html','docs/index.html','404.html']){
 }
 assert(!html.includes('Repository ZIP')&&!html.includes('Integration guide')&&!html.includes('kind-filter')&&!html.includes('load-more'),'Redundant controls');
 assert(html.includes('download-dialog')&&html.includes('asset-select'),'Missing download workspace');
+assert(html.includes('value="1024"'),'Missing 1024 bulk download option');
 assert(outputs.filter(p=>p.endsWith('.js')).every(p=>statSync(p).size<160*1024),'Oversized JS chunk');
 console.log('Verified '+seen.size+' asset pages, '+expected.size+' source files, '+outputs.length+' static output files; no raster assets served by Vercel.');

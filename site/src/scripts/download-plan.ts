@@ -2,7 +2,7 @@ export interface DownloadAsset {
   id:string;name:string;category:string;kind:string;group:string;dimensions:[number,number];defaultPixels:number;sha256:string;
   original:string;web:string;full_web:string;trim?:{path:string;dimensions:[number,number]};variants:Record<string,string>;sizes:Record<string,number>;
 }
-export type DownloadFormat='default'|'full'|'original'|'all'|'64'|'128'|'256'|'512';
+export type DownloadFormat='default'|'full'|'original'|'all'|'64'|'128'|'256'|'512'|'1024';
 export function planDownloads(assets:DownloadAsset[],format:DownloadFormat){
   const files=new Map<string,number>();
   const entries:{asset:DownloadAsset;paths:string[];fallback:boolean}[]=[];

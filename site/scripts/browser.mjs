@@ -232,6 +232,27 @@ try{
     assert.equal(await image.evaluate(el=>getComputedStyle(el).transitionProperty),'none');
     assert.deepEqual(slowErrors,[]);
   }finally{release();await slow.close();}
+  // Stage 4: actual 1024 preset, inspector facts, exact ZIP and smaller fallback.
+  const hd=manifest.files.find(a=>a.variants['1024']&&a.category==='battle_ui');
+  assert(hd,'Missing HD test asset');
+  await page.setViewportSize({width:1440,height:900});
+  await page.goto(base+'/asset/'+hd.id.split('/').map(x=>x.replaceAll('_','-')).join('/')+'/');
+  await page.locator('[data-variant]').filter({hasText:'1024 px · WebP'}).click();
+  assert.match(await page.locator('[data-current-url]').inputValue(),/-1024\.webp$/);
+  assert.equal(await page.locator('[data-content-dimensions]').textContent(),hd.quality.source.content_dimensions.join(' × ')+' px');
+  assert.equal(await page.locator('[data-max-preset]').textContent(),'1024 px');
+  await page.goto(base+'/category/battle-ui/');
+  await page.waitForSelector('#catalog-refine');
+  await page.locator('#clear-selection').click();
+  await page.locator('[data-id="'+hd.id+'"] .asset-select').check();
+  await page.locator('#zip-visible').click();
+  await page.locator('#download-format').selectOption('1024');
+  await page.waitForFunction(()=>document.querySelector('#download-summary').textContent.includes('1 files'));
+  const hdDownload=page.waitForEvent('download');await page.locator('#download-zip').click();
+  const hdZip=unzipSync(new Uint8Array(await readFile(await (await hdDownload).path())));
+  assert.deepEqual(Object.keys(hdZip),[hd.variants['1024']]);
+  assert.deepEqual(Buffer.from(hdZip[hd.variants['1024']]),await readFile(resolve(root,hd.variants['1024'])));
+  await page.locator('#close-download').click();
   assert.deepEqual(errors,[]);
   console.log('Browser smoke passed: 48 initial cards, filters, inspector, byte-exact ZIP, selection persistence, mobile layout and theme. GitHub image requests mocked with real checkout files.');
 }finally{await browser?.close();await new Promise(r=>server.close(r));}
