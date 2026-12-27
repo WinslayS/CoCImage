@@ -1,0 +1,21 @@
+{
+  "id": "clan_capital/troops/super_dragon_icon",
+  "before": [
+    336,
+    336
+  ],
+  "after": [
+    306,
+    306
+  ],
+  "source": "troops/super_dragon_icon",
+  "pixel_exact": true,
+  "updated_paths": [
+    "originals/clan_capital/troops/super_dragon_icon.png",
+    "web/clan_capital/troops/super_dragon_icon-full.webp",
+    "web/clan_capital/troops/super_dragon_icon-64.webp",
+    "web/clan_capital/troops/super_dragon_icon-128.webp",
+    "web/clan_capital/troops/super_dragon_icon-256.webp",
+    "web/clan_capital/troops/super_dragon_icon.webp"
+  ]
+}

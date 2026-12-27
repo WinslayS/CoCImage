@@ -7797,38 +7797,38 @@
         "source_format": "png",
         "source": {
           "dimensions": [
-            336,
-            336
+            306,
+            306
           ],
           "content_bbox": [
-            11,
-            17,
-            329,
-            325
+            3,
+            3,
+            303,
+            303
           ],
           "content_dimensions": [
-            318,
-            308
+            300,
+            300
           ],
-          "content_bbox_fraction": 0.86756,
+          "content_bbox_fraction": 0.961169,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            336,
-            336
+            306,
+            306
           ],
           "content_bbox": [
-            11,
-            17,
-            329,
-            325
+            3,
+            3,
+            303,
+            303
           ],
           "content_dimensions": [
-            318,
-            308
+            300,
+            300
           ],
-          "content_bbox_fraction": 0.86756,
+          "content_bbox_fraction": 0.961169,
           "has_transparency": true
         },
         "sized_source_kind": "original",
@@ -7849,7 +7849,7 @@
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "42f34c8ba4e654c312779efe4df50f887bd65eec84ffdd43d982b3c70b04de80"
+        "source_sha256": "8045b286e1bc5a5ef5ad5ad2d2f28ce81c087a3fbffe1a3837de36a234ed768c"
       },
       "variant_1024": null
     },

@@ -10959,8 +10959,8 @@
       "name_en": "Super Dragon",
       "kind": "troop_icon",
       "level": null,
-      "source_path": "assets/capital-base/troop-pics/Icon_CC_Troop_Super_Dragon.png",
-      "source_display_name": "Icon CC Troop Super Dragon",
+      "source_path": "assets/troops/super_dragon/icon.webp",
+      "source_display_name": "super dragon",
       "original": "originals/clan_capital/troops/super_dragon_icon.png",
       "web": "web/clan_capital/troops/super_dragon_icon.webp",
       "variants": {
@@ -10969,49 +10969,49 @@
         "256": "web/clan_capital/troops/super_dragon_icon-256.webp"
       },
       "dimensions": [
-        336,
-        336
+        306,
+        306
       ],
-      "bytes": 196436,
-      "sha256": "42f34c8ba4e654c312779efe4df50f887bd65eec84ffdd43d982b3c70b04de80",
-      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/troop-pics/Icon_CC_Troop_Super_Dragon.png",
+      "bytes": 179772,
+      "sha256": "8045b286e1bc5a5ef5ad5ad2d2f28ce81c087a3fbffe1a3837de36a234ed768c",
+      "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/troops/super_dragon/icon.webp",
       "full_web": "web/clan_capital/troops/super_dragon_icon-full.webp",
       "quality": {
         "source_format": "png",
         "source": {
           "dimensions": [
-            336,
-            336
+            306,
+            306
           ],
           "content_bbox": [
-            11,
-            17,
-            329,
-            325
+            3,
+            3,
+            303,
+            303
           ],
           "content_dimensions": [
-            318,
-            308
+            300,
+            300
           ],
-          "content_bbox_fraction": 0.86756,
+          "content_bbox_fraction": 0.961169,
           "has_transparency": true
         },
         "sized_source": {
           "dimensions": [
-            336,
-            336
+            306,
+            306
           ],
           "content_bbox": [
-            11,
-            17,
-            329,
-            325
+            3,
+            3,
+            303,
+            303
           ],
           "content_dimensions": [
-            318,
-            308
+            300,
+            300
           ],
-          "content_bbox_fraction": 0.86756,
+          "content_bbox_fraction": 0.961169,
           "has_transparency": true
         },
         "sized_source_kind": "original",
@@ -11032,7 +11032,25 @@
           ]
         },
         "reviewed_replacement": false,
-        "source_sha256": "42f34c8ba4e654c312779efe4df50f887bd65eec84ffdd43d982b3c70b04de80"
+        "source_sha256": "8045b286e1bc5a5ef5ad5ad2d2f28ce81c087a3fbffe1a3837de36a234ed768c"
+      },
+      "shared_artwork_id": "troops/super_dragon_icon",
+      "source_notes": "Intact matching Super Dragon icon from Home Village; replaces damaged Capital icon with irregular transparency and clipped corners. PNG is a lossless conversion of the available WebP, not a higher-resolution source.",
+      "reviewed_import": true,
+      "source_correction": {
+        "previous": {
+          "source": "https://github.com/ClashKingInc/ClashKingAssets/blob/main/assets/capital-base/troop-pics/Icon_CC_Troop_Super_Dragon.png",
+          "source_path": "assets/capital-base/troop-pics/Icon_CC_Troop_Super_Dragon.png",
+          "dimensions": [
+            336,
+            336
+          ],
+          "sha256": "42f34c8ba4e654c312779efe4df50f887bd65eec84ffdd43d982b3c70b04de80",
+          "bytes": 196436
+        },
+        "revision": "2bc4ee9be711ed12fa333160aaf30c6ab9378e36",
+        "replacement_source_sha256": "e945dc34edc514ad5e23b2b31611981ab0e9bb6c3d6bde5efc19c139b986aca1",
+        "reason": "Damaged icon transparency and cropping"
       }
     },
     {
